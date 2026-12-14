@@ -102,7 +102,7 @@
       {
         "group": "Resources",
         "pages": [
-          "resources/connections-to-related-resources",
+          "resources/connections-to-related-topics",
           "resources/glossary",
           "resources/sources-and-further-reading",
           "resources/data-tools-and-implementation-workflows"
@@ -261,7 +261,7 @@
     },
     {
       "source": "/land/resources/connections-to-money-and-organisational-reform",
-      "destination": "/resources/connections-to-related-resources"
+      "destination": "/resources/connections-to-related-topics"
     },
     {
       "source": "/land/resources/glossary",
@@ -277,7 +277,7 @@
     },
     {
       "source": "/resources/connections-to-money-and-organisational-reform",
-      "destination": "/resources/connections-to-related-resources"
+      "destination": "/resources/connections-to-related-topics"
     },
     {
       "source": "/resources/resources-and-further-reading",
@@ -290,6 +290,10 @@
     {
       "source": "/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing",
       "destination": "/background/singapore-and-hong-kong-public-land-leasing"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
     }
   ]
 }
