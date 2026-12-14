@@ -66,7 +66,7 @@
 
 ## Resources
 
-* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Connections to related topics](resources/connections-to-related-topics.md)
 * [Glossary](resources/glossary.md)
 * [Sources and further reading](resources/sources-and-further-reading.md)
 * [Data, tools and implementation workflows](resources/data-tools-and-implementation-workflows.md)
