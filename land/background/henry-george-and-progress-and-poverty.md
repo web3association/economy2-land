@@ -40,8 +40,8 @@ Fairhope began in 1894 as a community inspired by single-tax ideas. Its corporat
 
 <br>
 
-## How this resource uses George
+## How this documentation uses George
 
-The resource adopts his distinction between land and improvements and takes seriously his question about who receives the gains from progress. It examines the case for LVT through modern research, assessment practice and household impacts.
+This documentation adopts his distinction between land and improvements and takes seriously his question about who receives the gains from progress. It examines the case for LVT through modern research, assessment practice and household impacts.
 
 The stronger single-tax proposal requires separate fiscal analysis. The effects of a particular rate, tax replacement and spending programme also require evidence beyond the historical argument. George provides the central questions and a compelling proposed response; the remaining pages examine how to make that response workable.

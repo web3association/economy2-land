@@ -46,7 +46,7 @@ The benefits depend on the whole package. Adding a land charge leaves existing b
 
 <br>
 
-## What this resource examines
+## What this documentation examines
 
 The focus is physical sites, location value, secure tenure, housing, investment and public revenue. The ethical question is how location value should be shared. The economic question is how a particular charge changes incentives and who bears its cost. The practical questions concern valuation, revenue use and transition.
 
