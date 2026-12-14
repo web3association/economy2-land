@@ -6,7 +6,7 @@ description: >-
 
 # Land taxes in practice at a glance
 
-This table summarises the systems described in this resource. Each row links to the page with the detail and sources.
+This table summarises the systems described in this documentation. Each row links to the page with the detail and sources.
 
 | Place                        | What is taxed                                                             | Notable features                                                                                                                                           | Detail                                                                                                  |
 | ---------------------------- | ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |

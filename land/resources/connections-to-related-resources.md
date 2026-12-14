@@ -1,6 +1,6 @@
 # Connections to related resources
 
-Related resources examine other institutions—the wider tax system, money, organisations and self-government—that interact with land ownership and public finance. Read them alongside land value taxation where those institutional questions overlap.
+Related topics examine other institutions—the wider tax system, money, organisations and self-government—that interact with land ownership and public finance. Read them alongside land value taxation where those institutional questions overlap.
 
 <br>
 
@@ -22,4 +22,4 @@ Related resources examine other institutions—the wider tax system, money, orga
 
 ## Each case stands on its own
 
-Evidence for one reform does not show that another is right. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.
+Evidence for one reform does not show that another is right. Each topic sets out its own reasoning, evidence and limitations, and each reform can be adopted without the others.

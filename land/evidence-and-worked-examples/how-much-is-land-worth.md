@@ -8,7 +8,7 @@ description: >-
 
 Land is a major component of wealth, but there is no single estimate that answers every question. The amount depends on which places, interests and resources are counted, the valuation date and the method used.
 
-For this resource, the main concern is the value of sites excluding buildings and other qualifying improvements. A figure for all natural resources or all housing wealth measures something different.
+Here, the main concern is the value of sites excluding buildings and other qualifying improvements. A figure for all natural resources or all housing wealth measures something different.
 
 <br>
 
