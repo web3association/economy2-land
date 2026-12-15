@@ -6,10 +6,6 @@ description: >-
 
 # Common questions
 
-Short answers to frequent questions about how land value taxation works, who pays and how a reform is managed.
-
-<br>
-
 ## What exactly is taxed?
 
 The assessed value of a site, excluding buildings and qualifying improvements. It is a tax on value rather than area. See [what is taxed](../the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md).
