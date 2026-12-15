@@ -1,7 +1,3 @@
----
-description: What the documentation covers and what it leaves out.
----
-
 # Scope
 
 ## What is covered

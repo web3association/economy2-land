@@ -12,15 +12,10 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Land",
-        "pages": [
-          "overview",
-          "scope",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
