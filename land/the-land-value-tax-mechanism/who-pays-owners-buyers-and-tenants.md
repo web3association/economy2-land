@@ -46,4 +46,4 @@ Spending the receipts on better transport or lower taxes can increase demand for
 
 Analyse existing owners, future buyers and tenants separately, test more than one price-adjustment scenario and measure rents independently of sale prices.
 
-The standard reasoning is well established, but the size of actual effects is disputed: the [Danish studies](denmark-conflicting-evidence-on-incidence-and-capitalisation.md) reach conflicting estimates. [Transition protections](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) address debt and cash flow, and [common questions](../introduction-and-scope/common-questions.md) give shorter answers.
+The standard reasoning is well established, but the size of actual effects is disputed: the [Danish studies](denmark-conflicting-evidence-on-incidence-and-capitalisation.md) reach conflicting estimates. [Transition protections](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) address debt and cash flow, and [common questions](../introduction/common-questions.md) give shorter answers.

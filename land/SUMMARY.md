@@ -1,13 +1,14 @@
 # Table of contents
 
 * [Overview](README.md)
+* [Scope](scope.md)
 * [Foreword and disclaimers](foreword-and-disclaimers.md)
 
-## Introduction <a href="#introduction-and-scope" id="introduction-and-scope"></a>
+## Introduction
 
-* [Land value taxation at a glance](introduction-and-scope/proposal-and-scope.md)
-* [A simple worked example](introduction-and-scope/a-simple-worked-example.md)
-* [Common questions](introduction-and-scope/common-questions.md)
+* [The argument in brief](introduction/the-argument-in-brief.md)
+* [A simple worked example](introduction/a-simple-worked-example.md)
+* [Common questions](introduction/common-questions.md)
 
 ## Land and ownership
 

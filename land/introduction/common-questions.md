@@ -44,7 +44,7 @@ A higher owner cost does not automatically change what tenants will pay. The sta
 
 ## What if my assessment rises but my income does not?
 
-Value is not cash flow. Deferral, targeted assistance and phasing address different difficulties and need clear terms and funding. See the transition page.
+Value is not cash flow. Deferral, targeted assistance and phasing address different difficulties and need clear terms and funding. See [transition](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md).
 
 <br>
 

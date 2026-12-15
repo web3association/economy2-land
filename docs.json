@@ -12,20 +12,16 @@
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Land",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction-and-scope/proposal-and-scope",
-          "introduction-and-scope/a-simple-worked-example",
-          "introduction-and-scope/common-questions"
+          "introduction/the-argument-in-brief",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
         ]
       },
       {
@@ -125,15 +121,15 @@
     },
     {
       "source": "/land/introduction-and-scope/proposal-and-scope",
-      "destination": "/introduction-and-scope/proposal-and-scope"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/land/introduction-and-scope/a-simple-worked-example",
-      "destination": "/introduction-and-scope/a-simple-worked-example"
+      "destination": "/introduction/a-simple-worked-example"
     },
     {
       "source": "/land/introduction-and-scope/common-questions",
-      "destination": "/introduction-and-scope/common-questions"
+      "destination": "/introduction/common-questions"
     },
     {
       "source": "/land/land-and-ownership/land-improvements-and-site-rent",
