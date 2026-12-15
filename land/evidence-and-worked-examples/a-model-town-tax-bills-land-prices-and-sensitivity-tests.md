@@ -6,7 +6,7 @@ description: >-
 
 # A model town: tax bills, land prices and sensitivity tests
 
-The [introductory example](../introduction-and-scope/a-simple-worked-example.md) compares three equally valuable sites: a home, an apartment building and an empty plot. This page extends the arithmetic to show which assumptions drive the results, and then follows four households through one reform.
+The [introductory example](../introduction/a-simple-worked-example.md) compares three equally valuable sites: a home, an apartment building and an empty plot. This page extends the arithmetic to show which assumptions drive the results, and then follows four households through one reform.
 
 All figures are illustrative. The model is a tool for reasoning, not evidence of how an actual town will respond.
 

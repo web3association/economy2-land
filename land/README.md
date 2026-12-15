@@ -6,28 +6,24 @@ People create buildings, businesses and improvements. They do not create the loc
 
 Land value taxation proposes a different balance between private use and shared benefit. It would collect a recurring contribution from site value, leave buildings outside that charge, and use the receipts for public purposes or to reduce other taxes.
 
-This documentation explains the reasoning behind that proposal, the choices needed to make it workable, and the evidence for its expected effects. The argument builds on Henry George's distinction between land and improvements, while its practical conclusions depend on contemporary evidence and the design of each reform.
+The argument builds on Henry George's distinction between land and improvements, while its practical conclusions depend on contemporary evidence and the design of each reform.
 
 <br>
 
-## What is covered
+## Outcomes
 
-* **Introduction:** The proposal at a glance and its six-step argument, a simple worked example and answers to common questions.
-* **Land and ownership:** The difference between land and the buildings on it, why locations have value, and what secure ownership should still protect.
-* **The problem and the response:** Who receives the gains from progress, how current taxes favour holding land over work and building, and the effects on housing, inequality and economic stability.
-* **The land value tax mechanism:** What is taxed, how annual rent, sale value and tax rates relate, who ends up paying, and the conflicting evidence from Denmark.
-* **Valuing land:** How owners are identified, how site values are assessed and kept up to date, and how appeals work.
-* **Policy design and transition:** Setting rates, choosing which taxes to replace and how to use the revenue, protecting existing owners and low incomes, special cases such as agriculture, regional differences and building lasting reform.
-* **Evidence and worked examples:** What the evidence establishes and what remains uncertain, how much land is worth, examples behind the land problem, and a model town showing tax bills, land prices and sensitivity tests.
-* **Land tax systems and proposals:** Land taxes in practice in Pennsylvania, Estonia, Baden-Württemberg, New South Wales, the ACT and South Korea, plus current proposals and enabling legislation.
-* **Background:** Henry George's ideas, and public land leasing, community land trusts and value capture.
-* **Resources:** Connections to related topics, a glossary, sources and further reading, and data and tools for implementation.
+* Communities share in the location value that nature, public investment and surrounding activity create, rather than it staying with whoever holds the site.
+* People keep more of the rewards from their work, building and improvements.
+* Valuable locations are put to good use rather than held idle or underused.
+* Households, businesses and farms keep secure use of their land, with title and day-to-day control unchanged.
 
 <br>
 
-## What is not covered
+## Recommendations
 
-* A specific tax rate, complete budget or single ownership system.
-* Natural resources other than sites, such as minerals, oil and water, which the [Tax documentation](https://tax.economy2.org) covers.
-* Planning and housing policy beyond how they interact with land value taxation.
-* Legal guidance on introducing a land value tax in any particular country.
+* **Tax site value, not buildings:** charge a recurring tax on each site's assessed value, excluding buildings and other improvements, or use a [split rate](the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md) as a step towards a land-only base.
+* **Replace named taxes:** set the rate from a stated revenue objective and [use the receipts](policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md) to reduce named taxes on buildings, transactions or earnings, or to fund services and transfers, as part of the wider shift described in the [Tax documentation](https://tax.economy2.org).
+* **Value land accurately and keep it current:** build a reliable [parcel register and valuation method](valuing-land/identifying-owners-and-assessing-site-value.md), revalue on a published schedule and offer [accessible appeals](valuing-land/revaluation-assessment-quality-and-appeals.md) with independent review.
+* **Phase the change in with protection:** publish the transition sequence, reduce the replaced taxes as the land charge rises, and use [deferral, income-related support and temporary credits](policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) for people facing hardship.
+* **Share revenue between areas:** where land values differ widely, combine local collection with [equalisation transfers](policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md) so that areas with weaker bases can still fund essential services.
+* **Pilot and evaluate:** test data and valuation methods before full charges depend on them, and [set evaluation measures](evidence-and-worked-examples/evidence-register-and-research-priorities.md) such as construction, rents, prices, arrears and appeals before implementation.
