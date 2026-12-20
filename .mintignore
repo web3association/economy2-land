@@ -1,4 +1,0 @@
-# Exclude GitBook source directory and repo tooling from Mintlify publishing.
-land/
-gitbook-docs.yaml
-.github/
