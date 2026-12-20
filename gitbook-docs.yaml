@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Land
+  structure:
+    - type: space
+      key: space-1
+      title: Land
+      path: land
+      default: true
+      content:
+        directory: ./land
