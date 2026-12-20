@@ -1,0 +1,295 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Land",
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#346DDB",
+    "light": "#346DDB",
+    "dark": "#346DDB"
+  },
+  "appearance": {
+    "default": "dark"
+  },
+  "navigation": {
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
+      {
+        "group": "Introduction",
+        "pages": [
+          "introduction/the-argument-in-brief",
+          "introduction/a-simple-worked-example",
+          "introduction/common-questions"
+        ]
+      },
+      {
+        "group": "Land and ownership",
+        "pages": [
+          "land-and-ownership/land-improvements-and-site-rent",
+          "land-and-ownership/why-locations-have-value",
+          "land-and-ownership/ownership-secure-possession-and-public-responsibilities"
+        ]
+      },
+      {
+        "group": "The problem and the response",
+        "pages": [
+          "problems-with-current-land-arrangements/who-receives-the-gains-from-progress",
+          "problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality",
+          "problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding",
+          "problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability"
+        ]
+      },
+      {
+        "group": "The land value tax mechanism",
+        "pages": [
+          "the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates",
+          "the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates",
+          "the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants",
+          "the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation"
+        ]
+      },
+      {
+        "group": "Valuing land",
+        "pages": [
+          "valuing-land/identifying-owners-and-assessing-site-value",
+          "valuing-land/revaluation-assessment-quality-and-appeals"
+        ]
+      },
+      {
+        "group": "Policy design and transition",
+        "pages": [
+          "policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue",
+          "policy-design-and-transition/revenue-potential-and-the-single-tax-proposal",
+          "policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks",
+          "policy-design-and-transition/agriculture-conservation-and-restricted-uses",
+          "policy-design-and-transition/local-revenue-regional-inequality-and-equalisation",
+          "policy-design-and-transition/land-rights-political-resistance-and-durable-reform"
+        ]
+      },
+      {
+        "group": "Evidence and worked examples",
+        "pages": [
+          "evidence-and-worked-examples/evidence-register-and-research-priorities",
+          "evidence-and-worked-examples/how-much-is-land-worth",
+          "evidence-and-worked-examples/examples-behind-the-land-problem",
+          "evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests"
+        ]
+      },
+      {
+        "group": "Land tax systems and proposals",
+        "pages": [
+          "real-world-land-tax-systems/land-taxes-in-practice-at-a-glance",
+          "real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development",
+          "real-world-land-tax-systems/estonia-and-baden-wurttemberg-land-based-tax-systems",
+          "real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition",
+          "real-world-land-tax-systems/south-korea-assessing-land-at-scale",
+          "real-world-land-tax-systems/current-proposals-and-enabling-legislation"
+        ]
+      },
+      {
+        "group": "Background",
+        "pages": [
+          "background/henry-george-and-progress-and-poverty",
+          "background/singapore-and-hong-kong-public-land-leasing"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/connections-to-related-topics",
+          "resources/glossary",
+          "resources/sources-and-further-reading",
+          "resources/data-tools-and-implementation-workflows"
+        ]
+      }
+    ]
+  },
+  "redirects": [
+    {
+      "source": "/land",
+      "destination": "/overview"
+    },
+    {
+      "source": "/land/overview",
+      "destination": "/overview"
+    },
+    {
+      "source": "/land/foreword-and-disclaimers",
+      "destination": "/foreword-and-disclaimers"
+    },
+    {
+      "source": "/land/introduction-and-scope/proposal-and-scope",
+      "destination": "/introduction/the-argument-in-brief"
+    },
+    {
+      "source": "/land/introduction-and-scope/a-simple-worked-example",
+      "destination": "/introduction/a-simple-worked-example"
+    },
+    {
+      "source": "/land/introduction-and-scope/common-questions",
+      "destination": "/introduction/common-questions"
+    },
+    {
+      "source": "/land/land-and-ownership/land-improvements-and-site-rent",
+      "destination": "/land-and-ownership/land-improvements-and-site-rent"
+    },
+    {
+      "source": "/land/land-and-ownership/why-locations-have-value",
+      "destination": "/land-and-ownership/why-locations-have-value"
+    },
+    {
+      "source": "/land/land-and-ownership/ownership-secure-possession-and-public-responsibilities",
+      "destination": "/land-and-ownership/ownership-secure-possession-and-public-responsibilities"
+    },
+    {
+      "source": "/land/problems-with-current-land-arrangements/who-receives-the-gains-from-progress",
+      "destination": "/problems-with-current-land-arrangements/who-receives-the-gains-from-progress"
+    },
+    {
+      "source": "/land/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality",
+      "destination": "/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality"
+    },
+    {
+      "source": "/land/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding",
+      "destination": "/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding"
+    },
+    {
+      "source": "/land/problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability",
+      "destination": "/problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability"
+    },
+    {
+      "source": "/land/the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates",
+      "destination": "/the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates"
+    },
+    {
+      "source": "/land/the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates",
+      "destination": "/the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates"
+    },
+    {
+      "source": "/land/the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants",
+      "destination": "/the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants"
+    },
+    {
+      "source": "/land/the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation",
+      "destination": "/the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation"
+    },
+    {
+      "source": "/land/valuing-land/identifying-owners-and-assessing-site-value",
+      "destination": "/valuing-land/identifying-owners-and-assessing-site-value"
+    },
+    {
+      "source": "/land/valuing-land/revaluation-assessment-quality-and-appeals",
+      "destination": "/valuing-land/revaluation-assessment-quality-and-appeals"
+    },
+    {
+      "source": "/land/policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue",
+      "destination": "/policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue"
+    },
+    {
+      "source": "/land/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal",
+      "destination": "/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal"
+    },
+    {
+      "source": "/land/policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks",
+      "destination": "/policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks"
+    },
+    {
+      "source": "/land/policy-design-and-transition/agriculture-conservation-and-restricted-uses",
+      "destination": "/policy-design-and-transition/agriculture-conservation-and-restricted-uses"
+    },
+    {
+      "source": "/land/policy-design-and-transition/local-revenue-regional-inequality-and-equalisation",
+      "destination": "/policy-design-and-transition/local-revenue-regional-inequality-and-equalisation"
+    },
+    {
+      "source": "/land/policy-design-and-transition/land-rights-political-resistance-and-durable-reform",
+      "destination": "/policy-design-and-transition/land-rights-political-resistance-and-durable-reform"
+    },
+    {
+      "source": "/land/evidence-and-worked-examples/evidence-register-and-research-priorities",
+      "destination": "/evidence-and-worked-examples/evidence-register-and-research-priorities"
+    },
+    {
+      "source": "/land/evidence-and-worked-examples/how-much-is-land-worth",
+      "destination": "/evidence-and-worked-examples/how-much-is-land-worth"
+    },
+    {
+      "source": "/land/evidence-and-worked-examples/examples-behind-the-land-problem",
+      "destination": "/evidence-and-worked-examples/examples-behind-the-land-problem"
+    },
+    {
+      "source": "/land/evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests",
+      "destination": "/evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/land-taxes-in-practice-at-a-glance",
+      "destination": "/real-world-land-tax-systems/land-taxes-in-practice-at-a-glance"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development",
+      "destination": "/real-world-land-tax-systems/pennsylvania-split-rate-taxation-and-development"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/estonia-and-baden-wurttemberg-land-based-tax-systems",
+      "destination": "/real-world-land-tax-systems/estonia-and-baden-wurttemberg-land-based-tax-systems"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition",
+      "destination": "/real-world-land-tax-systems/new-south-wales-and-the-act-valuation-and-tax-transition"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/south-korea-assessing-land-at-scale",
+      "destination": "/real-world-land-tax-systems/south-korea-assessing-land-at-scale"
+    },
+    {
+      "source": "/land/real-world-land-tax-systems/current-proposals-and-enabling-legislation",
+      "destination": "/real-world-land-tax-systems/current-proposals-and-enabling-legislation"
+    },
+    {
+      "source": "/land/background-and-related-reforms/henry-george-and-progress-and-poverty",
+      "destination": "/background/henry-george-and-progress-and-poverty"
+    },
+    {
+      "source": "/land/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing",
+      "destination": "/background/singapore-and-hong-kong-public-land-leasing"
+    },
+    {
+      "source": "/land/resources/connections-to-money-and-organisational-reform",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/land/resources/glossary",
+      "destination": "/resources/glossary"
+    },
+    {
+      "source": "/land/resources/resources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/land/resources/data-tools-and-implementation-workflows",
+      "destination": "/resources/data-tools-and-implementation-workflows"
+    },
+    {
+      "source": "/resources/connections-to-money-and-organisational-reform",
+      "destination": "/resources/connections-to-related-topics"
+    },
+    {
+      "source": "/resources/resources-and-further-reading",
+      "destination": "/resources/sources-and-further-reading"
+    },
+    {
+      "source": "/background-and-related-reforms/henry-george-and-progress-and-poverty",
+      "destination": "/background/henry-george-and-progress-and-poverty"
+    },
+    {
+      "source": "/background-and-related-reforms/singapore-and-hong-kong-public-land-leasing",
+      "destination": "/background/singapore-and-hong-kong-public-land-leasing"
+    },
+    {
+      "source": "/resources/connections-to-related-resources",
+      "destination": "/resources/connections-to-related-topics"
+    }
+  ]
+}
