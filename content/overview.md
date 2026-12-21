@@ -8,7 +8,7 @@ Land value taxation proposes a different balance between private use and shared 
 
 The argument builds on Henry George's distinction between land and improvements, while its practical conclusions depend on contemporary evidence and the design of each reform.
 
-## Outcomes
+## Desired outcomes
 
 * Communities share in the location value that nature, public investment, planning rules and surrounding activity create, rather than it staying with whoever holds the site.
 * Public revenue is raised without penalising work, building and improvements, so people keep more of the rewards from what they create.
