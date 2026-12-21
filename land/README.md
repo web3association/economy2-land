@@ -10,7 +10,7 @@ The argument builds on Henry George's distinction between land and improvements,
 
 <br>
 
-## Outcomes
+## Desired outcomes
 
 * Communities share in the location value that nature, public investment, planning rules and surrounding activity create, rather than it staying with whoever holds the site.
 * Public revenue is raised without penalising work, building and improvements, so people keep more of the rewards from what they create.
