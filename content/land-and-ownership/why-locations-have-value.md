@@ -1,7 +1,5 @@
 ---
-description: >-
-  Why scarcity of access, natural features, surrounding communities and public
-  investment create site value and location rent.
+description: "See how transport, neighbours and the supply of suitable alternatives affect what people will pay for a site."
 ---
 
 # Why locations have value
@@ -12,7 +10,7 @@ A location is valuable because of what it makes accessible. A small site near jo
 
 A business may need passing customers and delivery routes. A household may need work, schools, family and manageable travel times.
 
-More homes can be built and infrastructure can improve other places. Neither creates a second site at exactly the same address with the same relationship to everything around it. That is what fixed location supply means; the supply of housing and serviced sites can still grow.
+We cannot make a second plot at exactly the same address. But a family seeking a home within half an hour of work might find twenty more suitable locations if a bus route opens. A second flat on the original plot can give another household access too. The supply that matters to the family can expand even when the physical area stays fixed.
 
 ## Several sources create site value
 
@@ -26,10 +24,14 @@ An owner can contribute to these advantages as a resident, employer or investor.
 
 Where one location gives better access to customers, businesses can gain more there and will bid more to use it. Competition turns part of that advantage into a location premium.
 
-A new station works the same way. It can improve access while raising surrounding site rents and prices, so travellers and landowners benefit together.
+Suppose a new station saves a commuter £1,000 a year in time and fares. If a landlord can raise the rent by £700, the commuter keeps £300 of the gain. At £1,000 the saving passes entirely to the landlord. Someone who works from home could face the same rise with no travel saving. An owner-occupier enjoys the better journey but cannot count both the full saving and the [higher value it gives the home](../choosing-land-arrangements/paying-for-a-new-station.md) as independent gains.
+
+A useful way to separate the gains is to compare a shop that changes its equipment with a similar shop that does not, then compare both with shops beyond the reach of a new station. [The bakery example](who-should-receive-site-rent.md) shows why the gain attributable to a project can be considerably smaller than the change in rent.
 
 ## From value creation to distribution
 
-These shared sources explain why site value is a candidate for public collection. A further ethical principle completes the step: benefits arising from nature and collective activity should contribute to common purposes.
+A shortage can also raise rents. Closing the second route could leave the few remaining accessible sites more valuable while making the community worse off. Where opening another route would help people, count the access gained even if the town collects less rent.
+
+Shared sources of value give a reason to consider a contribution towards common purposes. [Who should receive site rent?](who-should-receive-site-rent.md) weighs that claim against the work, risks and earlier commitments of people who bought the site.
 
 [Land-value evidence](../evidence-and-worked-examples/how-much-is-land-worth.md) and [real-world examples](../evidence-and-worked-examples/examples-behind-the-land-problem.md) provide the supporting detail.

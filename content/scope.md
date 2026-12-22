@@ -2,20 +2,23 @@
 
 ## What is covered
 
-* **Introduction:** The six-step argument for the proposal, a simple worked example and answers to common questions.
-* **Land and ownership:** The difference between land and the buildings on it, why locations have value, and what secure ownership should still protect.
-* **The problem and the response:** Who receives the gains from progress, how current taxes favour holding land over work and building, and the effects on housing, inequality and economic stability.
-* **The land value tax mechanism:** What is taxed, how annual rent, sale value and tax rates relate, who ends up paying, and the conflicting evidence from Denmark.
-* **Valuing land:** How owners are identified, how site values are assessed and kept up to date, and how appeals work.
-* **Policy design and transition:** Setting rates, choosing which taxes to replace and how to use the revenue, protecting existing owners and low incomes, special cases such as agriculture, regional differences and building lasting reform.
-* **Evidence and worked examples:** What the evidence establishes and what remains uncertain, how much land is worth, examples behind the land problem, and a model town showing tax bills, land prices and sensitivity tests.
-* **Land tax systems and proposals:** Land taxes in practice in Pennsylvania, Estonia, Baden-Württemberg, New South Wales, the ACT and South Korea, plus current proposals and enabling legislation.
-* **Background:** Henry George's ideas, and public land leasing, community land trusts and value capture.
-* **Resources:** Connections to related topics, a glossary, sources and further reading, and data and tools for implementation.
+* **Introduction** follows a baker and a family near a new station, compares three neighbours' tax bills and answers common questions.
+* **Land and ownership** distinguishes sites from improvements, explains why locations have value and considers who may use them and who should receive the rent.
+* **The problem and the response** examines who receives gains from progress, whether rent can buy more land, what prevents access and how taxes and mortgage credit affect people's choices.
+* **Choosing land arrangements** compares selling with leasing and examines access to affordable homes, funding for public works and control of essential routes.
+* **The land value tax mechanism** explains combined, split and land-only taxes, how rent relates to price and who bears a change in the bill.
+* **Valuing land** tests whether the site can be assessed separately and shows how to challenge a mistaken bill.
+* **Policy design and transition** covers rates, who receives the money, tax replacement, low incomes, debt, farming, conservation, regional inequality and restoring rights.
+* **Superintelligence** examines whether households and businesses benefit from cheaper construction, how to challenge an automated assessment and who gains from early forecasts. It also asks [what P = NP could change for land](superintelligence-and-land/who-gains-from-cheaper-building.md) if building gets cheaper while ownership becomes harder to establish.
+* **Evidence and worked examples** separates observations from projections and tests how changes in assumptions affect a model town.
+* **Land tax systems and proposals** compares practice in Pennsylvania, Estonia, Baden-Württemberg, New South Wales, the ACT and South Korea, alongside proposals and enabling legislation.
+* **Background** introduces Henry George and compares public leasing, community land trusts and ways to recover value from development.
+* **Choosing a reform** brings the options together, including retaining a working system, and sets out how to judge results.
+* **Resources** brings together related topics, a glossary, sources, data and practical tools.
 
 ## What is not covered
 
-* A specific tax rate, complete budget or single ownership system.
-* Natural resources other than sites, such as minerals, oil and water, which the [Tax documentation](https://tax.economy2.org) covers.
-* Planning and housing policy beyond how they interact with land value taxation.
-* Legal guidance on introducing a land value tax in any particular country.
+* A single ownership model, tax rate or complete budget for every place.
+* The full design of housing, transport and planning systems beyond the decisions that affect land access, use and value.
+* Charges for extracting minerals, oil or water and the wider choice of taxes, covered in the [Tax documentation](https://tax.economy2.org).
+* Legal advice about a particular claim or the powers of an authority in a specific jurisdiction.

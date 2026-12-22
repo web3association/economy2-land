@@ -1,38 +1,54 @@
 ---
-description: >-
-  Why two major studies of Denmark's municipal land-tax reform reach opposing
-  conclusions on sale-price capitalisation and what that means for policy
-  design.
+description: "Why two studies of the same Danish reform reach different conclusions about the price a buyer will pay for a home."
 ---
 
 # Denmark: conflicting evidence on incidence and capitalisation
 
-Denmark provides an important test of a central LVT prediction: whether a persistent change in land-tax liability is reflected in the price buyers pay. Studies using the Danish municipal reform reach different conclusions.
+Two neighbouring areas join a single municipality. Before the merger they charged different rates of land tax. Bringing the rates together can mean an increase on one side and a reduction on the other. What happens to sale prices?
 
-That disagreement belongs in the account of the evidence, alongside the standard economic model.
+Denmark's municipal mergers took effect in 2007. Buyers could respond earlier, as soon as they believed the change would happen. The hard part is establishing how the two housing markets would have moved in its absence.
 
 ## The prediction being tested
 
-If a site yields the same benefits but carries a higher expected permanent charge, a buyer may offer less for it. Full capitalisation means the sale-price adjustment reflects the present value of the changed liability under the specified assumptions.
+A buyer who expects to pay an extra £1,000 at the end of every year forever, with no other change, might offer £25,000 less at a 4% discount rate. That is full capitalisation in this illustrative case. It assumes a fixed annual difference. A tax tied to future sale values requires [a different calculation](annual-rent-sale-value-and-tax-rates.md).
 
-This is a prediction about asset prices. A study of sale prices does not automatically identify the change in tenants' rents or the complete distribution of gains and losses.
+A price change of £10,000 could reflect partial adjustment, a shorter expected duration, different discounting or offsetting benefits. A study of prices cannot alone establish what landlords charged or what households received in services.
 
 ## The 2018 finding
 
-[Høj, Jørgensen and Schou's Land Tax Changes and Full Capitalisation](https://onlinelibrary.wiley.com/doi/full/10.1111/1475-5890.12163) reports evidence consistent with full capitalisation at reasonable discount rates. It supports the asset-price channel in its setting and informs the treatment of existing owners and future buyers.
+[Høj, Jørgensen and Schou](https://onlinelibrary.wiley.com/doi/full/10.1111/1475-5890.12163) studied single-family house prices around the reform, using observations from 2001 to 2008. They found lower prices associated with higher land tax liabilities, consistent with full capitalisation at plausible discount rates. The comparison uses differences in how the reform affected places brought into the same new municipality.
+
+How large was the effect? [Table 4 of the paper](https://gwern.net/doc/economics/georgism/2018-hoj.pdf) works backwards from the estimated price difference to the discount rate that would make it equal to the value of the future tax difference. The authors regarded 2% to 3% as plausible. Their main estimates implied 2.9% for 2005, 2.7% for 2006 and 2.3% for 2007. The smaller estimated price effect in 2008 implied 4.1%, outside their preferred range. They discuss a change in land assessments that year.
+
+The comparison within a new municipality is stronger than contrasting a high-tax city with a low-tax rural area. It still requires a judgement about other reasons why prices in the former municipalities might have followed different paths.
 
 ## The 2024 challenge
 
-[Nielsson, Wroblewski and Yding's November 2024 working paper](https://ckwroblewski.github.io/research/LVT_draft.pdf) instead estimates no residential sale-price effect and rejects full capitalisation under its main assumptions. It also reports null development effects. The authors discuss regulated rents with permitted tax pass-through as a possible explanation, not a direct experiment measuring tenant-rent increases. Their owner-occupied results make a simple rental-only explanation incomplete.
+[Nielsson, Wroblewski and Yding's November 2024 working paper](https://ckwroblewski.github.io/research/LVT_draft.pdf) follows repeat sales, examines areas near former boundaries and uses a longer period. It uses variation predicted by the reform to help distinguish the effect of the tax from other changes. The authors find no detectable residential sale-price effect in their main analysis and reject the size of fall implied by full capitalisation under their assumptions. They also find little evidence of a development response.
+
+Their Table 1 makes the comparison sharper. In the main analysis, even the largest price fall within the 95% confidence interval would require a discount rate of about 8% for full capitalisation. That is well above the rates the earlier authors considered plausible. The range widens in some alternative tests. The result weighs against a large fall on the earlier assumptions while allowing a smaller response.
+
+The authors also follow sites that were empty in 1995. [Figure 10A](https://ckwroblewski.github.io/research/LVT_draft.pdf#page=46) measures the change in the number still undeveloped. The estimate is close to zero and compatible with either a small fall or a rise in that number. Converting it into a change in the share of all land developed would require the starting count and the population of sites to which that share refers. A town removing a building tax at the same time would be changing a second incentive.
+
+They explore whether rent regulation allowing certain tax increases to feed into rent could change the prediction. This is a possible mechanism. The paper does not directly measure an equivalent increase in rents paid by tenants. Its owner-occupied results also need an explanation.
 
 ## How to read the disagreement
 
-Do not select a paper solely because its result matches the preferred story. Compare the policy variation used, the identifying assumptions, the years observed, the properties included and the way future liabilities are discounted. Ask how public spending and other taxes are treated, and whether the estimate concerns gross charges or net fiscal benefits.
+The most revealing check is in [Appendix C, figures A3 to A5](https://ckwroblewski.github.io/research/LVT_draft.pdf). Places where rates fell tended to have more holiday homes. If demand for holiday homes grew independently, prices in those places could rise relative to the others even if the tax had no effect.
 
-A useful comparison should separate three questions: whether the studies estimate the same object, why their estimates differ, and how far either result travels to other housing institutions. The linked 2024 paper is the November working-paper version.
+The later authors changed two features of their own comparison.
+
+* Including holiday homes and omitting the adjustment for the area's previous share of holiday homes produced a large, persistent price response resembling the earlier finding around the reform.
+* Removing holiday homes and adjusting for their previous local share brought the estimated response back close to zero.
+
+Why do both? Removing holiday homes still leaves ordinary homes in areas affected by demand for holiday property. Adjusting for that exposure may matter even when following the same house across sales. Changing both features together does not identify which matters more. And comparing permanent homes in similar areas need not answer what the reform did to holiday homes themselves.
+
+This check weakens the case for treating the earlier estimate as a general rule. It also gives a local researcher a specific test. Compare trends before the change, separate housing markets with different sources of demand and show how the estimate changes as each group and adjustment is added.
 
 ## Implications for policy design
 
-Use alternative capitalisation scenarios when modelling transition. A proposal should show who bears the cost if prices adjust substantially and who may bear it if they do not. Collect rental evidence separately instead of treating an asset-price result as proof of pass-through or its absence.
+A small price response would also change [what retained rents can buy](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). If the town takes half the annual rent but prices fall by only a quarter, an owner's savings from 25 sites buy £150,000 ÷ £225,000, or two thirds of another site. That compares with a whole site if prices halve. Treat the smaller fall as a possible adjustment path. At £225,000 the annual £6,000 left on a site yields only 2⅔%, so a buyer requiring 4% would need some other benefit or expect the terms to change.
 
-The standard model remains a useful explanation. The evidence makes an unconditional promise that owners always absorb the entire burden too strong. Continue with [Who pays: owners, buyers and tenants](who-pays-owners-buyers-and-tenants.md).
+Model both substantial and limited price adjustment. If prices fall sharply, check owners' equity and the security behind their loans. If prices barely move, a new buyer can face the higher annual bill without receiving much discount on the purchase. Measure rents, lease renewals and public benefits separately.
+
+A town can [protect households during transition](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) under either scenario. It should avoid funding the reform on the assumption that receiving a smaller mortgage always makes a home easier to afford. [Who pays](who-pays-owners-buyers-and-tenants.md) also depends on the rest of the package.

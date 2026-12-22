@@ -15,13 +15,24 @@
 * [Land, improvements and site rent](content/land-and-ownership/land-improvements-and-site-rent.md)
 * [Why locations have value](content/land-and-ownership/why-locations-have-value.md)
 * [Ownership, secure possession and public responsibilities](content/land-and-ownership/ownership-secure-possession-and-public-responsibilities.md)
+* [Who should receive site rent?](content/land-and-ownership/who-should-receive-site-rent.md)
+* [When the register misses a right](content/land-and-ownership/when-the-register-misses-a-right.md)
 
 ## The problem and the response
 
 * [Who receives the gains from progress?](content/problems-with-current-land-arrangements/who-receives-the-gains-from-progress.md)
 * [Land prices, inequality and housing access](content/problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md)
+* [What keeps people out of a neighbourhood?](content/problems-with-current-land-arrangements/what-keeps-people-out-of-a-neighbourhood.md)
 * [Taxing work and improvement while favouring land holding](content/problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md)
+* [When should an empty site cost more?](content/problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md)
 * [Land, mortgage credit and economic instability](content/problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability.md)
+
+## Choosing land arrangements
+
+* [Should a town sell a site or lease it?](content/choosing-land-arrangements/sell-a-site-or-lease-it.md)
+* [Who gets the next affordable home?](content/choosing-land-arrangements/who-gets-the-next-affordable-home.md)
+* [Who should pay for a new station?](content/choosing-land-arrangements/paying-for-a-new-station.md)
+* [When one owner can block a town](content/choosing-land-arrangements/when-one-owner-can-block-a-town.md)
 
 ## The land value tax mechanism
 
@@ -33,16 +44,28 @@
 ## Valuing land
 
 * [Identifying owners and assessing site value](content/valuing-land/identifying-owners-and-assessing-site-value.md)
+* [When an improvement enters the land bill](content/valuing-land/when-an-improvement-enters-the-land-bill.md)
 * [Revaluation, assessment quality and appeals](content/valuing-land/revaluation-assessment-quality-and-appeals.md)
 
 ## Policy design and transition
 
 * [Setting rates, replacing taxes and using revenue](content/policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md)
+* [Who benefits from the revenue?](content/policy-design-and-transition/who-benefits-from-the-revenue.md)
 * [Revenue potential and the single-tax proposal](content/policy-design-and-transition/revenue-potential-and-the-single-tax-proposal.md)
 * [Transition: phasing, existing owners and low incomes](content/policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md)
+* [Can the resident stay and the town still pay?](content/policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md)
 * [Agriculture, conservation and restricted uses](content/policy-design-and-transition/agriculture-conservation-and-restricted-uses.md)
 * [Local revenue, regional inequality and equalisation](content/policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md)
 * [Land rights, political resistance and durable reform](content/policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md)
+
+## Superintelligence
+
+* [Why land matters more as work and building get cheaper](content/superintelligence-and-land/who-gains-from-cheaper-building.md)
+* [Can a model value the land separately?](content/superintelligence-and-land/valuing-sites.md)
+* [Why did my assessment change?](content/superintelligence-and-land/checking-an-assessment.md)
+* [Which uses would serve the community best?](content/superintelligence-and-land/comparing-land-uses.md)
+* [Who can buy before the town sees the gain?](content/superintelligence-and-land/early-access-to-forecasts.md)
+* [Would a land value tax still be needed?](content/superintelligence-and-land/sharing-site-value.md)
 
 ## Evidence and worked examples
 
@@ -64,6 +87,12 @@
 
 * [Henry George and Progress and Poverty](content/background/henry-george-and-progress-and-poverty.md)
 * [Public land leasing, community land trusts and value capture](content/background/singapore-and-hong-kong-public-land-leasing.md)
+
+## Choosing a reform
+
+* [Which land arrangements fit?](content/choosing-a-reform/which-land-arrangements-fit.md)
+* [Should the town change its tax?](content/choosing-a-reform/should-the-town-change-its-tax.md)
+* [How would we know it worked?](content/choosing-a-reform/how-would-we-know-it-worked.md)
 
 ## Resources
 

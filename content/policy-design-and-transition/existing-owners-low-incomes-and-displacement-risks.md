@@ -18,7 +18,15 @@ Gradual introduction spreads bill changes but also delays the full incentive cha
 
 Buyers can reflect a credible future tax change in today's offers, so phasing payments may not postpone price adjustment. An existing owner can face a change in wealth before the full annual charge is payable, while mortgage debt stays the same.
 
+Suppose a permanent increase of £1,000 a year is fully reflected in what buyers offer. With year-end payments and a 4% discount rate, its value today is £25,000. Now introduce the increase in annual steps of £200. In the first four years the buyer saves £800, £600, £400 and £200 compared with an immediate switch. From year five the bills match.
+
+Discount those four savings to today by dividing each by 1.04 raised to the number of years until payment. Together they are worth about £1,851. The price could still fall by about £23,149 on announcement. A slower start eases the first bills but does little for someone who must refinance immediately. [The Danish evidence](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md) gives reasons to test smaller price movements too.
+
+If the town wants to recognise reliance on the old rules, compare a temporary credit for the original household with a lower charge for everyone who keeps the same property. A credit that travels with the household allows a move. A concession lost on sale can keep a family in the wrong home. Budget for the credit until it expires, including payments to people who move. [Compensating the full loss](../choosing-land-arrangements/sell-a-site-or-lease-it.md#what-if-existing-owners-receive-the-same-protection) can absorb the entire return available to fund other changes.
+
 ## Coordinate the taxes being replaced
+
+The [five-year deferral example](can-the-resident-stay-and-the-town-still-pay.md) follows the same £1,000 annual increase through borrowing, interest and a sale with too little equity. It distinguishes a delay in payment from a transfer to the household.
 
 If one tax rises before another falls, an eventual offset may not prevent an immediate affordability problem. People who recently paid a transaction duty may also face a new recurring charge, so decide explicitly whether temporary credits recognise that overlap.
 
@@ -44,7 +52,9 @@ Age and tenure alone are incomplete measures of need. Some older owners have sub
 
 ## Include tenants and security of occupation
 
-Redevelopment and changing demand can put pressure on tenants. Tenant protections, support and the availability of alternative housing need consideration alongside owner relief.
+If redevelopment requires a move, give tenants notice, a way to challenge it and a funded offer of suitable temporary accommodation. State what a right to return will cost at the new rent. An offer at a rent the household cannot pay provides little security. [Compare renewal rights, limits on increases and support](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-tenants-stay-through-the-change) for those who stay and those still looking.
+
+A household may qualify for relief and miss the payment deadline while waiting for a decision. Offer help before the first bill, accept applications without an internet connection and protect eligible applicants from enforcement while they wait. Compare take-up with an independent estimate of need and publish the time to payment. If the authority cannot bridge the delay, scale back the next increase.
 
 ## Show the trade-offs
 

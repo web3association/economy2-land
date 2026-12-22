@@ -6,9 +6,11 @@ description: >-
 
 # Public land leasing, community land trusts and value capture
 
-An annual LVT is one way to distribute location value. Public leasing, community land trusts and development-related charges can pursue related objectives through different ownership, contractual and fiscal arrangements.
+An annual land value tax (LVT) is one way to distribute location value. Public leasing, community land trusts and development-related charges can pursue related objectives through different ownership, contractual and fiscal arrangements.
 
 Comparing them requires asking who holds the land, who may use it, how value is collected and who benefits.
+
+Work through [the sale and lease of one plot](../choosing-land-arrangements/sell-a-site-or-lease-it.md), [a trust home at resale](../choosing-land-arrangements/who-gets-the-next-affordable-home.md), [a station contribution](../choosing-land-arrangements/paying-for-a-new-station.md) and [a dispute over control](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) to compare the choices with the same people and sites in view. The examples below show how actual institutions differ.
 
 ## Public land leasing
 
@@ -48,14 +50,20 @@ The [OECD and Lincoln Institute compendium](https://www.oecd.org/en/publications
 
 [Posner and Weyl's proposal](https://academic.oup.com/jla/article/9/1/51/3572441) combines an owner-declared value, a recurring tax and an obligation to sell at that price to a willing buyer. It changes possession rights and creates a trade-off between allocation and investment incentives. It can cover produced assets as well as land.
 
-This is a distinct mechanism, not simply an easier way to assess an ordinary LVT. A comparison must consider forced sale, improvements and the security of homes or businesses.
+Suppose a workshop holder declares £200,000 at an illustrative rate of 5% a year. The bill is £10,000. Declaring £300,000 to discourage buyers costs another £5,000 each year. A bidder willing to pay £240,000 could acquire the workshop under the first declaration. Under the second, the holder keeps the workshop unless a higher bidder appears. A low declaration now has a cost and the holder has to weigh the annual bill against the risk of losing the premises.
+
+It can be worth paying to retain a place because moving would break up a team or strand specialised equipment. A buyer with better access to finance can afford to wait while the current user struggles with the annual payment. A bid alone tells us little about those losses. The declaration will depend on the risk of a sale as well as the holder's valuation.
+
+The authors consider crediting observable improvements to protect investment. That strengthens the case where improvements can be verified, although it brings back [the problem of separating site and building value](../valuing-land/when-an-improvement-enters-the-land-bill.md). A grace period for relocation and compensation for independently verified costs can protect the holder further. Each makes immediate transfer harder.
+
+The strongest case is a transferable commercial right whose present holder can block a much more valuable use at little cost, where relocation is cheap and the terms are known before investment. Compare periodic competitive renewal of that right. A fixed term gives the holder time to recoup investment and the public a date to reconsider use. Prefer predictable renewal or [a narrower access right](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) when maintaining a home, livelihood or community is central.
 
 ## Compare the mechanisms
 
 | Arrangement                                 | Who holds title or control?                                   | How value is collected                                 | Main design question                                          |
 | ------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------- |
 | Recurring LVT                               | Existing land interest usually continues                      | Periodic charge on assessed site value                 | Assessment, incidence, rate and transition                    |
-| Public land leasing                         | Public body retains title; leaseholder has defined use rights | Rent, premium or both                                  | Lease security, review of rents and treatment of improvements |
+| Public land leasing                         | Public body retains title and leaseholder has defined use rights | Rent, premium or both                                  | Lease security, review of rents and treatment of improvements |
 | Community land trust                        | Trust retains land within its portfolio                       | Lease and resale arrangements                          | Stewardship, affordability and the cost of expanding coverage |
 | Infrastructure or development value capture | Depends on the instrument                                     | Charge linked to investment, permission or development | Attribution of gains, timing and project finance              |
 | Harberger arrangement                       | Holder must accept sale at the declared value                 | Recurring charge on self-assessment                    | Forced sale and investment incentives                         |
@@ -63,3 +71,5 @@ This is a distinct mechanism, not simply an easier way to assess an ordinary LVT
 These arrangements can be compared against [the objectives for reform](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md). Useful criteria include security of occupation, treatment of improvements, public revenue, financing, administration, accountability and transition. A mechanism that works well on newly acquired public land may be harder to apply to established private interests.
 
 The options can also coexist. Their interaction needs care so that intended benefits are not counted twice and overlapping charges do not produce an unintended result.
+
+A trust may give residents time to respond to [an early bid](../superintelligence-and-land/early-access-to-forecasts.md). Compare [effective control after allocation](../superintelligence-and-land/sharing-site-value.md) with the rent collected. One leaseholder can control several sites the public still owns.

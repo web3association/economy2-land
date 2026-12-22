@@ -14,15 +14,17 @@ Here, the main concern is the value of sites excluding buildings and other quali
 
 [Albouy, Ehrlich and Shin's Metropolitan Land Values](https://doi.org/10.1162/rest_a_00710), published in 2018, estimates US urban land at more than twice annual GDP in 2006. This is a dated estimate of a stock of urban assets, not current annual rental income or a measure of every kind of American land.
 
-The [FHFA's residential land research and data](https://www.fhfa.gov/research/papers/wp1901) provide another perspective, separating residential land from structures across geographic areas. Such estimates are useful for comparisons; they are not ready-made assessments of each taxable parcel.
+The [US Federal Housing Finance Agency](https://www.fhfa.gov/blog/statistics/land-price-appreciation-during-the-covid-19-pandemic) used appraisals of single-family homes to estimate the share of home value attributable to land. Its aggregate estimate rose from 37.0% in 2012 to 39.9% in 2022. An appraisal of the typical home in a district is still a weak basis for billing an individual plot with unusual restrictions.
 
-In the UK, the Office for National Statistics [national balance sheet](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) put land at over 60% of the country's £11.8 trillion net worth in 2021.
+The [UK Office for National Statistics](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/2026) put the value of land at £6.9 trillion in 2025, about 51% of national net worth of £13.5 trillion. In this balance sheet the category called non-produced assets is land. The earlier [2021 release](https://www.ons.gov.uk/economy/nationalaccounts/uksectoraccounts/bulletins/nationalbalancesheet/1995to2021) put the share above 60%. Use the same vintage of the whole series to estimate a trend. Later releases can revise earlier values as well as add another year.
+
+The UK share and the US residential share answer different questions. National net worth includes other assets and deducts liabilities. A share of home value uses the combined value of land and buildings as its denominator. The gap between the figures cannot show which country's housing costs owe more to land.
 
 The important starting point is scale and variation. Site value can account for a large share of property value in a desirable location and much less elsewhere. A national average hides the differences a tax system must actually administer.
 
 ## Land prices and the growth of housing wealth
 
-[Knoll, Schularick and Steger](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) study 14 advanced economies and attribute about 80% of the postwar house-price boom to rising land prices. Their historical decomposition makes land central to the housing-price story; it is not an estimate of the effects of LVT.
+[Knoll, Schularick and Steger](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) study 14 advanced economies and attribute about 80% of the postwar house-price boom to rising land prices. They separate changes in land prices from changes in the cost of replacing buildings. A historical breakdown of prices cannot estimate how much a new site tax would change them.
 
 ## The range of US estimates
 
@@ -34,7 +36,9 @@ This is a useful illustration of economic scale and measurement disagreement. It
 
 One approach estimates total property value and subtracts the depreciated replacement cost of buildings. Errors in either component affect the land residual. Another uses land transactions, which may be sparse and may not represent developed sites. Statistical models also depend on their geographic coverage, permitted uses and treatment of unusual parcels.
 
-Compare like with like: residential versus all urban land, private versus public interests, the same year, and the same treatment of infrastructure and improvements. Different definitions can explain part of a large range.
+Suppose a property is worth £500,000 and the building's contribution is estimated at £400,000. That leaves £100,000 of land. Raising the building estimate by 10% to £440,000 cuts the land estimate by 40% to £60,000. The smaller the residual, the more important it is to [test it independently](../superintelligence-and-land/valuing-sites.md).
+
+Compare residential land with residential land, and match public and private interests, dates and treatment of infrastructure. Different definitions can explain part of a large range.
 
 ## Asset value is not annual tax capacity
 

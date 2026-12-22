@@ -1,12 +1,10 @@
 ---
-description: >-
-  How property payments separate produced buildings and improvements from
-  location value and economic site rent.
+description: "Separate the return on a building from the annual value of using its location."
 ---
 
 # Land, improvements and site rent
 
-A property payment usually buys a package: access to a location, use of a building and sometimes maintenance or other services. Understanding land taxation begins by separating those elements.
+The rent on a shop pays for the use of a building in a particular place. It may cover maintenance and other services too. How much would the location alone command each year?
 
 ## What people produce
 
@@ -20,14 +18,20 @@ A site offers a particular position in relation to jobs, customers, transport an
 
 ## The location part of rent
 
-Two similar shops can command different rents because one has more passing customers. After allowing for differences in buildings and services, the premium for the better location is site rent.
+Take two identical shops. Their annual rents are £36,000 beside a station and £26,000 on a quieter road. Suppose £20,000 a year in each case would cover the building, including upkeep, replacement, services and a normal return on the investment. Assume the shops could both be let on these terms today and there are no land charges.
+
+That leaves **site rent** of £16,000 a year by the station and £6,000 on the quiet road. The £10,000 difference tells us how much more one location commands. Knowing that difference alone would leave us unable to say what either site was worth on its own.
+
+The calculation assumes a shop is the most valuable use each site can lawfully and practically support. If a builder could offer £12,000 a year for the quiet site to build flats, its use as a shop yields less than that alternative. Allow for demolition, delay and the rights of the existing tenant before treating the higher offer as available.
 
 In economics, rent means a return above what is needed to keep a resource in use. It is not a judgement that everyone receiving a property payment contributes nothing. Builders, managers and maintainers supply useful services.
 
 The key difference is in supply. Reducing the return to producing a building can discourage people from building it. Reducing the private return from an existing location does not make that location disappear.
 
+A right can be valuable even if its holder never collects cash. Someone living in their own flat receives the use of a location they would otherwise have to rent. A group sharing pasture can receive a benefit without any single member being entitled to sell it. Before estimating the rent, identify [which uses each person can rely on](when-the-register-misses-a-right.md).
+
 ## Why the distinction matters
 
-A combined property tax falls on both components. LVT excludes qualifying improvements and collects from site value. That is the foundation of its incentive argument.
+A combined property tax falls on both components. A land value tax (LVT) excludes qualifying improvements. If £2,000 of the extra annual rent from a new shopfront is mistakenly attributed to the site, a tax intended to spare improvements can still [reduce the return to building](../valuing-land/when-an-improvement-enters-the-land-bill.md).
 
-Separating the values is an assessment task, explained in [Valuing land](../valuing-land/identifying-owners-and-assessing-site-value.md). The [glossary](../resources/glossary.md) and evidence page provide definitions and supporting analysis.
+[Valuing land](../valuing-land/identifying-owners-and-assessing-site-value.md) explains how to estimate the split. [Annual rent and sale value](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md) explains how a stream of payments relates to a purchase price.

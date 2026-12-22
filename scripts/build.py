@@ -17,6 +17,7 @@ CONTENT = ROOT / "content"
 SETTINGS = ROOT / "publishing"
 # Keep the existing GitBook section fragments independently of the folder names.
 FRAGMENTS = {
+    "Superintelligence": "superintelligence-and-land",
     "The problem and the response": "problems-with-current-land-arrangements",
     "Land tax systems and proposals": "real-world-land-tax-systems",
 }
