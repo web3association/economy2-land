@@ -4,7 +4,7 @@ description: >-
   alongside Detroit's unpassed land value tax proposal.
 ---
 
-# Current proposals and enabling legislation
+# Land tax powers and proposals in the United States
 
 A city can calculate a projected bill before it has power to issue one. After authority is granted, a council must still decide whether to use it, under what terms and from which date. Each step supports a different claim.
 

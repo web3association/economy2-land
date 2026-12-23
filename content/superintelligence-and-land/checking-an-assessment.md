@@ -2,7 +2,7 @@
 description: "How residents can tell market movements, changed permissions, new information and model errors apart in their bills."
 ---
 
-# Why did my assessment change?
+# Checking and challenging a land assessment
 
 An assessment notice should let the occupant reproduce the previous estimate and see which change affected the new bill. A higher valuation can leave the bill unchanged. A neighbour's successful appeal can raise it.
 

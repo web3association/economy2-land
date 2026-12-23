@@ -2,7 +2,7 @@
 description: "Trace a construction saving through bids for land, prices of finished homes and what a household can pay."
 ---
 
-# Why land matters more as work and building get cheaper
+# Who gains from cheaper construction?
 
 Cheaper construction can make a scarce site more valuable. How much a household saves depends on how many extra homes can be built where it wants to live.
 
@@ -45,15 +45,13 @@ The tax does not make the 20 flats cheaper. If the land could otherwise fetch £
 
 Suppose a family has £25,000 saved and a lender in this example will advance up to four times annual earnings. Ignore fees and assume the family can meet the repayments. At £57,000 of earnings it can pay up to £253,000, enough for a £250,000 flat. If automation cuts its earnings to £50,000, its limit falls to £225,000. Even at £235,000 after the price cut, the family is £10,000 short. It needs £52,500 of qualifying annual income to buy at that price with the same deposit.
 
-If the family has access to a secure tenancy instead, compare rent, service charges and travel costs against the income it still receives. A household can benefit from a better home or shorter journey without buying the property. Track who occupies the additional homes, including those whose earnings fell most.
+If the family has access to a secure tenancy instead, compare rent, service charges and travel costs against the income it still receives. A household can benefit from a better home or shorter journey without buying the property. Track who occupies the additional homes, including those whose earnings fell most. [Compare the cost of replacing lost income with the extra site rent](access-when-earnings-fall.md) before counting on it to close the gap.
 
 For a workshop the benefit could take a different form. Suppose cheaper fit-out saves £6,000 a year after maintenance and replacement. If the landlord can raise the rent by £4,000 on renewal, the business keeps £2,000. A lease excluding the tenant's own work from review can protect that return. Another workshop with a cheaper fit-out may also give the tenant a reason to move, provided it has the necessary power supply and [access](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md).
 
-## What could P = NP change for this plot?
+## What if the land transfer becomes harder to verify?
 
-[P versus NP](https://www.claymath.org/millennium/p-vs-np/) is an unsolved question in mathematics. It asks whether every problem whose answer is quick to check is also quick to solve. If the two turned out to be equal and someone found a practical method, it could help a team find designs that use less steel. It could also [break the codes that protect digital records](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf#page=6), including the signatures on a transfer of land.
-
-Superintelligence might find such a method if one exists. The example matters for land because it pulls in two directions: building gets cheaper while ownership becomes harder to prove. A mathematical proof alone would leave the scale and timing of both effects open.
+Faster design can coincide with a loss of confidence in a register. A disputed set of transfers might affect many developments together. Even if a builder can now put up flats for less, lenders may insist on independent checks or refuse to advance money against a disputed claim.
 
 Keep the 20 flats and £5 million in receipts. Suppose delays, an independent check of title and a guarantee together add £250,000 when the transfer is disputed. These are illustrative costs for the whole development.
 
@@ -82,4 +80,4 @@ In England and Wales, [HM Land Registry's guidance on mistakes in the register](
 
 Track accepted quotes, wages, supplier fees, completions, rents and site sales around each change. Compare nearby sites where building rights stayed the same. A sale price can reflect years of expected rent. Adding the price increase to that same stream would count the gain twice.
 
-Compare total annual site rent with total income over the same region and period. A few spectacular sales can coexist with a falling share. A district losing office rents may need help funding services even as a neighbour prospers. [Sharing location gains](sharing-site-value.md) and deciding how regions fund common services are separate choices.
+Compare total annual site rent with total income over the same region and period. A few spectacular sales can coexist with a falling share. A district losing office rents may need help funding services even as a neighbour prospers. [Sharing location gains](sharing-site-value.md) and deciding [how regions fund common services](../policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md) are separate choices.

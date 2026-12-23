@@ -4,7 +4,7 @@ description: >-
   existing owners, future buyers or tenants bear a land value tax.
 ---
 
-# Who pays: owners, buyers and tenants
+# Who bears a land value tax?
 
 The person legally responsible for a tax is not necessarily the person who ultimately bears its cost. Trace who receives the bill, whose cash flow changes and whose asset value changes.
 

@@ -1,84 +1,50 @@
 ---
-description: >-
-  How public land leasing in Singapore and Hong Kong, community land trusts and
-  development value capture compare with an annual land value tax.
+description: "How two governments collect and spend land receipts, and what the evidence says about incentives to keep sites scarce."
 ---
 
-# Public land leasing, community land trusts and value capture
+# Public land leasing in Singapore and Hong Kong
 
-An annual land value tax is one way to distribute location value. Public leasing, community land trusts and development-related charges can pursue related objectives through different ownership, contractual and fiscal arrangements.
+A government can keep title to a site, grant a lease for decades and collect most of the price at the beginning. If a new station then doubles the value of living there, who gets the increase?
 
-Comparing them requires asking who holds the land, who may use it, how value is collected and who benefits.
+Look at the term, the payments still due and the next occasion on which the government can change them. Public ownership gives a government a future interest in the land. The lease determines how much of the gain it receives in the meantime.
 
-Work through [the sale and lease of one plot](../choosing-land-arrangements/sell-a-site-or-lease-it.md), [a trust home at resale](../choosing-land-arrangements/who-gets-the-next-affordable-home.md), [a station contribution](../choosing-land-arrangements/paying-for-a-new-station.md) and [a dispute over control](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) to compare the choices with the same people and sites in view. The examples below show how actual institutions differ.
+## Singapore's proceeds and reserves
 
-## Public land leasing
+[Singapore's Ministry of Finance](https://www.mof.gov.sg/news-resources/newsroom/impact-from-sale-of-state-land-on-reserves-and-accounting-treatment-of-cost-of-state-land-for-public-housing/) explains the exchange using a 99-year lease. The state gives up the use of land for that term in exchange for financial assets. It keeps the right to regain possession afterwards, the **reversion**. Counting the full site again as a new gain at expiry would count the interest the state held all along.
 
-A public body can retain title and grant occupation or development rights under a lease. Revenue may be collected through recurring rent, an upfront payment or a combination. Lease length, renewal, rent reviews and treatment of improvements shape the incentives.
+Under [Singapore's reserves framework](https://www.mof.gov.sg/policies/reserves/what-are-the-reserves-used-for/), proceeds from disposing of state land, including grants of leases lasting at least ten years, go into reserves. The government invests the proceeds and can spend a share of investment returns through the budget. The ministry identifies two risks in using land sales directly for spending. Receipts fluctuate with the market and the government could acquire an interest in high land prices.
 
-Retaining public title does not automatically ensure ongoing public collection of changing site value. A long lease paid upfront can allocate substantial future gains to the leaseholder, depending on its terms.
+Suppose a lease is prepaid and transferable and neither the payment nor the terms change when the station opens. A buyer may pay the leaseholder more for the remaining years. The government gains from any higher value of its reversion. It may also receive taxes. It gets no extra payment under that lease for the intervening years. If the railway was already expected, bids at the original sale could have reflected part of the gain.
 
-**Singapore.** The [Ministry of Finance](https://www.mof.gov.sg/news-resources/newsroom/impact-from-sale-of-state-land-on-reserves-and-accounting-treatment-of-cost-of-state-land-for-public-housing/) explains that granting a long lease exchanges a land interest for financial assets, while the state retains a reversionary interest. Land-sale proceeds are protected within reserves rather than treated as ordinary revenue available for immediate budget spending. An upfront receipt for a long-lived asset interest is different from a recurring claim on its current rental value.
+Investing the proceeds can preserve benefits for later generations even when the leaseholder keeps an unexpected rise. Whether that performs better than [collecting and reviewing a ground rent](../choosing-land-arrangements/sell-a-site-or-lease-it.md) depends on the returns, risks and cost of administering each arrangement.
 
-**Hong Kong.** The system includes land leases and government-rent obligations. The [Lands Department](https://www.landsd.gov.hk/en/dev-control-compliance/gov-rent.html) explains that liabilities differ between lease categories and legal arrangements, and government rent should not be assumed to equal the full rental value of the bare site. [Official discussion of land-grant policy](https://www.info.gov.hk/gia/general/202503/26/P2025032600566.htm) distinguishes upfront premiums from periodic rental payments.
+## Hong Kong's premiums and recurring rent
 
-| Design choice                        | Why it matters                                                 |
-| ------------------------------------ | -------------------------------------------------------------- |
-| Upfront premium or recurring payment | Allocates market risk and determines when revenue is received. |
-| Lease duration and renewal           | Shapes security, investment horizons and the public reversion. |
-| Rent review and permitted uses       | Determines how later changes in opportunity affect payments.   |
-| Treatment of improvements            | Determines whether investment rewards are protected.           |
-| Use of receipts                      | Connects collection to sustainable public benefit.             |
+In [a March 2025 reply to the Legislative Council](https://www.info.gov.hk/gia/general/202503/26/P2025032600566.htm), Hong Kong's government described two choices for business sites.
 
-These are complete land, housing and fiscal systems. Their growth or affordability outcomes cannot be attributed to public title alone, or transferred directly to an annual tax on privately held sites.
+* For commercial or industrial sites suited to long-term development, it normally offered 50-year leases by open tender with a premium payable upfront. A direct grant for a specified purpose could have a shorter term.
+* Short-term tenancies normally had a fixed period of up to seven years. Tenants paid recurring rent subject to review. These tenancies let the government use a site while its longer-term purpose remained open.
+
+A firm bringing in portable machinery might value the smaller initial commitment. A firm building a factory may pay more upfront for time to recover the cost. Both the duration and the payment schedule differ, so comparing the bids alone cannot tell us which payment method firms prefer.
+
+There is also **government rent**. The [Lands Department](https://www.landsd.gov.hk/en/dev-control-compliance/gov-rent.html) distinguishes categories of lease, including leases with an annual rent of 3% of the rateable value. The [Rating and Valuation Department](https://www.rvd.gov.hk/en/faqs/rates.html) explains that rateable value estimates the property's annual open-market rental value. For a flat, features such as size and finish matter.
+
+For example, if that rate applies to a property with a rateable value of HK$240,000, the annual payment is HK$7,200. The calculation tells us neither the rent of the bare site nor what share of that rent the government already collected through a premium. Adding the payment to the premium requires valuing them over the same period.
 
 ## Could a government gain from keeping land scarce?
 
-A public body that lives on site rent has a reason to want rent to be high. Suppose a town can lease 10 sites at £12,000 a year each, or 20 at £5,000 because the extra sites bring rents down. Releasing all 20 cuts its income from £120,000 to £100,000, even though twice as many people gain a place at less than half the rent. The same conflict can affect a land value tax when one authority grants permission to build and also receives the money.
+Hong Kong's [Legislative Council Secretariat](https://www.legco.gov.hk/research-publications/english/1314fs04-major-sources-of-government-revenue-20140728-e.pdf) recorded HK$69.6 billion in land premiums in 2012–13, 15.7% of government revenue. The amounts can also disappoint. In [the revised estimates for 2024–25](https://www.budget.gov.hk/2025/eng/budget44.html), premium revenue of HK$13.5 billion was HK$19.5 billion below the original estimate.
 
-Hong Kong is the usual example, and its evidence is mixed. Payments for land provided 15.7% of government revenue in 2012–13, and critics blamed a policy of high land prices for expensive homes. [Leung and Tang](https://mpra.ub.uni-muenchen.de/58770/) found that government land sales did not help predict later house prices or completed homes, while accepting that too few homes might still be built. [An earlier study by Tse](https://econpapers.repec.org/RePEc:sae:urbstu:v:35:y:1998:i:8:p:1377-1392) concluded that the government acted to maximise land revenue but found no causal link from the supply of land to house prices. Neither result shows that the motive is harmless elsewhere.
+A public landlord may gain by releasing fewer sites if the increase in bids for the remaining sites more than offsets the lost payments. A government short of money could also bring sales forward. There are other reasons to delay, including incomplete services or a future public use. A large budget share establishes a financial interest. It cannot tell us which motive determined a release.
 
-Keep the decision apart from the money. Publish how many sites will be released and why, let an independent body review refusals and avoid giving the receipts to the department that decides. Judge a release by the access people gain. A town that opens up good alternatives may collect less rent and be doing its job well.
+[Raymond Tse's 1998 study](https://journals.sagepub.com/doi/abs/10.1080/0042098984411) interpreted Hong Kong's annual sales as consistent with maximising land revenue. He also found no causal relationship between land supply and house prices in his analysis and argued that maximising receipts could be consistent with efficient use.
 
-## Community land trusts
+[Charles Leung and Edward Tang](https://mpra.ub.uni-muenchen.de/58770/1/MPRA_paper_58770.pdf) tested whether past changes in the area of land sold helped predict later private housing completions or real house prices. In their tests of quarterly fluctuations from late 1980 to early 2013, they found no clear predictive effect in that direction. See tables 2a and 4. An area sold can accommodate very different numbers of homes. A test of fluctuations can also miss a restriction that persists for decades. These findings weaken a simple story in which each cut in sales drives up prices. They leave the effect of a sustained increase in buildable capacity open.
 
-Community land trusts can retain land while households or other occupiers hold rights to buildings and use the site through long-term leases. Resale restrictions can preserve affordability across successive occupiers.
+## How should another town judge its releases?
 
-[Grounded Solutions Network](https://groundedsolutions.org/strengthening-neighborhoods/community-land-trusts/) explains this separation of land, improvements and stewardship. The model can support secure occupation and community objectives, but its coverage is limited to the land acquired and governed under the arrangement.
+Publish the sites available, permitted floor space, service connections, proposed release dates and reasons for delay. Follow the sites through to occupancy. If leases have been granted and homes remain unbuilt, check finance, construction costs and [who controls the rights to develop](../superintelligence-and-land/sharing-site-value.md). Releasing another unconnected site may achieve little.
 
-Its lease payments need not equal full market site rent. It is a tenure and affordability institution, not a general land value tax.
+Keep the budget of the body deciding whether to release land independent of the receipts it secures. Allow an independent challenge to refusals. The wider government can still benefit from scarcity, so report rents, waiting times, occupied homes and access for new firms alongside receipts. An authority that collects a land value tax and also grants permission can face a similar conflict. Opening good alternatives may reduce receipts and serve residents well.
 
-## Development and infrastructure value capture
-
-Charges connected to permissions, development or infrastructure can collect part of a specific gain. [A tax on the gain at sale](../the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md#why-not-wait-and-tax-the-gain-on-sale) waits until the owner has received it. Both differ in timing from a land value tax, which falls due every year on all covered sites.
-
-The [OECD and Lincoln Institute compendium](https://www.oecd.org/en/publications/global-compendium-of-land-value-capture-policies_4f9559ee-en.html) compares these instruments. Upfront charges can fund investment but may also affect project finance and the timing of development. Their effects depend on the base, trigger and surrounding rules.
-
-## Self-assessed and Harberger arrangements
-
-[Posner and Weyl's proposal](https://academic.oup.com/jla/article/9/1/51/3572441) combines an owner-declared value, a recurring tax and an obligation to sell at that price to a willing buyer. It changes possession rights and creates a trade-off between allocation and investment incentives. It can cover produced assets as well as land.
-
-Suppose a workshop holder declares £200,000 at an illustrative rate of 5% a year. The bill is £10,000. Declaring £300,000 to discourage buyers costs another £5,000 each year. A bidder willing to pay £240,000 could acquire the workshop under the first declaration. Under the second, the holder keeps the workshop unless a higher bidder appears. A low declaration now has a cost and the holder has to weigh the annual bill against the risk of losing the premises.
-
-It can be worth paying to retain a place because moving would break up a team or strand specialised equipment. A buyer with better access to finance can afford to wait while the current user struggles with the annual payment. A bid alone tells us little about those losses. The declaration will depend on the risk of a sale as well as the holder's valuation.
-
-The authors consider crediting observable improvements to protect investment. That strengthens the case where improvements can be verified, although it brings back [the problem of separating site and building value](../valuing-land/when-an-improvement-enters-the-land-bill.md). A grace period for relocation and compensation for independently verified costs can protect the holder further. Each makes immediate transfer harder.
-
-The strongest case is a transferable commercial right whose present holder can block a much more valuable use at little cost, where relocation is cheap and the terms are known before investment. Compare periodic competitive renewal of that right. A fixed term gives the holder time to recoup investment and the public a date to reconsider use. Prefer predictable renewal or [a narrower access right](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) when maintaining a home, livelihood or community is central.
-
-## Compare the mechanisms
-
-| Arrangement                                 | Who holds title or control?                                   | How value is collected                                 | Main design question                                          |
-| ------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------ | ------------------------------------------------------------- |
-| Land value tax                              | Existing land interest usually continues                      | Periodic charge on assessed site value                 | Assessment, incidence, rate and transition                    |
-| Public land leasing                         | Public body retains title and leaseholder has defined use rights | Rent, premium or both                                  | Lease security, review of rents and treatment of improvements |
-| Community land trust                        | Trust retains land within its portfolio                       | Lease and resale arrangements                          | Stewardship, affordability and the cost of expanding coverage |
-| Infrastructure or development value capture | Depends on the instrument                                     | Charge linked to investment, permission or development | Attribution of gains, timing and project finance              |
-| Tax on gains at sale                        | Existing land interest usually continues                      | Charge on the increase in value at transfer            | Owners who hold on to avoid the bill, and rent that goes untaxed |
-| Harberger arrangement                       | Holder must accept sale at the declared value                 | Recurring charge on self-assessment                    | Forced sale and investment incentives                         |
-
-These arrangements can be compared against [the objectives for reform](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md). Useful criteria include security of occupation, treatment of improvements, public revenue, financing, administration, accountability and transition. A mechanism that works well on newly acquired public land may be harder to apply to established private interests.
-
-The options can also coexist. Their interaction needs care so that intended benefits are not counted twice and overlapping charges do not produce an unintended result.
-
-A trust may give residents time to respond to [an early bid](../superintelligence-and-land/early-access-to-forecasts.md). Compare [effective control after allocation](../superintelligence-and-land/sharing-site-value.md) with the rent collected. One leaseholder can control several sites the public still owns.
+Both places illustrate ways to grant rights and manage revenue. Their overall housing costs also reflect decisions about building, transport, finance and eligibility for housing. Neither case isolates what changing title alone would achieve elsewhere.

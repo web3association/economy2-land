@@ -39,13 +39,13 @@ At 1% the £240,000 sale price implies a £2,400 annual tax. That leaves £9,600
 
 ## Which base should a town use?
 
-Either base can collect the same money. Choose annual site rent when the town intends to collect a large share of it. Sale value is a workable base for a modest share.
+Either base can collect the same amount below full rent in the model. For a large share, prefer a direct annual rent estimate where the evidence supports it. It expresses the intended share clearly and still works as the price of the remaining claim approaches zero.
 
-The reason is how mistakes grow. Suppose a valuer wrongly counts £10,000 of a building as land. At a 1% rate on sale value the holder pays an extra £100 a year. At 16%, the rate needed to collect 80% of the rent, the same mistake costs £1,600. On an annual rent base the £10,000 mistake becomes about £400 a year of site rent at a 4% return, and collecting 80% of it adds £320. A base of annual rent also has a rate for every share up to the whole, while the rate on sale value rises without limit as the price approaches zero.
+A £10,000 overstatement of sale value adds £100 a year at 1% and £1,600 at 16%. An independently observed rental error of £400 adds only £320 at 80%. But estimating rent from the same overstated price can reproduce the entire £1,600 error. [Compare how the two estimates were made](../valuing-land/high-rates-and-valuation-errors.md) before deciding which protects improvements better.
 
 Sale value has advantages of its own. Sales are often easier to observe than site rents, and many places already assess property that way. A town taking a small share can keep a base people understand and avoid building a second valuation system.
 
-Site rent usually has to be estimated. Ground leases provide direct evidence where they exist. Elsewhere a valuer can start from sale prices, add back the tax buyers already expect to pay and apply the return they require. Publish that return and each step, because an error in it changes every bill.
+Site rent usually has to be estimated. Ground leases provide direct evidence where they exist. Elsewhere a valuer can multiply the sale price by the annual return buyers require and add the annual tax buyers already expect to pay, assuming constant rents. Publish that return and each step, because an error in it changes every bill.
 
 There is no exact share at which every town should switch. Compare the errors that survive appeal under each base at the rate proposed. Whichever is used, state the share of annual site rent collected. A rate of 4% on sale value sounds small and takes half the rent in the table above.
 

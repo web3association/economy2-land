@@ -2,7 +2,7 @@
 description: "Recalculate the rate after prices change and compare the bills and borrowing needs of four households."
 ---
 
-# A model town: tax bills, land prices and sensitivity tests
+# Tax bills and land prices in a model town
 
 The [introductory example](../introduction/a-simple-worked-example.md) compares a home, an apartment building and an empty plot on equally valuable sites. Changing the budget rule or updating prices can change how much each holder owes. A separate example follows four households through one reform.
 
@@ -106,7 +106,7 @@ These are alternative estimates for the same buyer. If the town resets the rate 
 
 All the receipts here replace an existing tax. Funding another tax cut or extra services requires a larger contribution, savings elsewhere or another source of funds. Work out who pays before adding benefits to any household's account.
 
-Returning to the smaller three-site town, the [extension comparison](../valuing-land/when-an-improvement-enters-the-land-bill.md) varies the assessment of a single improvement while the annual budget stays at £21,000. [Should the town change its tax?](../choosing-a-reform/should-the-town-change-its-tax.md) takes the further step of checking which changes would actually cause the work to go ahead.
+Returning to the smaller three-site town, the [extension comparison](../valuing-land/when-an-improvement-enters-the-land-bill.md) varies the assessment of a single improvement while the annual budget stays at £21,000. [Comparing a land value tax with the alternatives](../choosing-a-reform/should-the-town-change-its-tax.md) takes the further step of checking which changes would actually cause the work to go ahead.
 
 ## Use the model to reveal uncertainty
 

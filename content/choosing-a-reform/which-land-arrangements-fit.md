@@ -2,7 +2,7 @@
 description: "Decide when to protect existing rights, change access, retain public land or share the value of privately held sites."
 ---
 
-# Which land arrangements fit?
+# Choosing ownership, access and funding rules
 
 A town has money for one major change. Residents say homes are unaffordable, builders blame the landowner beside the station and the treasurer wants to shift tax off buildings. Each could be right. Which decision comes first?
 
@@ -12,7 +12,7 @@ A family whose tenancy someone else can cancel without warning cannot depend on 
 
 Give people dependable possession for the uses agreed, a way to establish earlier and overlapping claims, and recourse when those terms are breached. Where a public body controls allocation, require published terms and independent review as well. If the [register misses an existing right](../land-and-ownership/when-the-register-misses-a-right.md), settle the claim before using the register to dispose of the site. Continue work on uncontested sites.
 
-Secure possession can take several forms. An owner building a workshop may need a transferable title to borrow. A tenant with a renewable lease, stable rent terms and compensation for remaining improvements may be just as willing to build. Seasonal users of a shared pasture could all lose access under either exclusive arrangement. [Common management](../land-and-ownership/when-the-register-misses-a-right.md#when-should-land-remain-in-common) can protect their use if the group can limit overuse, admit new users and resolve disputes. If the central wrong was dispossession, compare [restoration, shared rights and compensation](../policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md#when-should-the-land-change-hands) directly.
+Secure possession can take several forms. An owner building a workshop may need a transferable title to borrow. A tenant with a renewable lease, stable rent terms and compensation for remaining improvements may be just as willing to build. Seasonal users of a shared pasture could all lose access under either exclusive arrangement. [Common management](../land-and-ownership/when-the-register-misses-a-right.md#when-should-land-remain-in-common) can protect their use if the group can limit overuse, admit new users and resolve disputes. If the central wrong was dispossession, compare [restoration, shared rights and compensation](../policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md#when-should-the-land-change-hands) directly. [Compare ownership models for the same harbour](../ownership-and-tenure/comparing-ownership-models.md) to see which decisions can be separated.
 
 ## What blocks the next person?
 
@@ -26,6 +26,12 @@ Secure possession can take several forms. An owner building a workshop may need 
 | A charge on buildings stops worthwhile projects | Compare relief, a partial shift and [a land value tax](should-the-town-change-its-tax.md) | If the projects would proceed anyway, defend the change on other grounds or retain the present tax |
 
 The best first step may change the case for the second. Opening the road could make several services viable and raise site rents. Allowing more locations to compete could lower rents in the original district. Estimate what remains to collect after the access changes.
+
+## Which claims should survive a change of owner?
+
+If the bakery needs ten years to recover its fit-out, compare a [business tenancy](../access-to-land/commercial-and-industrial-premises.md) with buying the freehold. If a farmer needs a return on drainage that lasts beyond the agreement, settle [what the successor pays for the remaining improvement](../access-to-land/farmland-and-agricultural-tenancies.md). When the land itself was wrongfully taken, protect the people using it now while [earlier claimants seek restoration](../ownership-and-tenure/restitution-and-land-reform.md).
+
+For a household facing immediate displacement, compare [renewal rights and funded support](../access-to-land/renting-and-displacement.md). Where homes are persistently missing even at rents that cover the building, [a secure rental provider](../access-to-land/social-and-affordable-rental-housing.md) may need to acquire land or receive a continuing subsidy. For a scarce place, specify who decides, [how applicants qualify](../planning-and-development/allocating-scarce-sites.md) and who can review a refusal.
 
 ## What should the community retain?
 
@@ -56,5 +62,7 @@ Keep a portion of existing revenue or secure a wider contribution where a credib
 Take three plots beside the station. The town leases the first for the full annual site rent. A trust receives the second for less in exchange for keeping homes affordable. A private builder buys the third and pays a land value tax. The first plot has no further rent left for the town to claim. On the second it has given up income for a defined benefit. On the third the buyer's offer should reflect the tax. Put each contribution in a single account.
 
 If an additional station levy is necessary, show whether it reduces the lease bid, breaks the affordability promise or changes what the builder can build. One extra payment might be affordable separately and impossible alongside the others. If the council also controls access, who can hear a challenge to a refusal from which the council benefits?
+
+[Put the sale, lease and trust under one budget](comparing-land-reforms-in-one-town.md). Test all three with the same protection for occupants, including a sale with an enforceable condition. If the town releases more land, [allow for lower income from existing sites](../sharing-land-value/public-revenue-and-scarcity.md).
 
 A town can do much of this without wider reforms. It can secure rights, open a route, choose the terms of its own leases or improve a local valuation roll within its powers. Where records are weak or appeals depend on the authority being challenged, begin with those weaknesses. Keep a working tax in place until [a better option can meet the same commitments](how-would-we-know-it-worked.md).

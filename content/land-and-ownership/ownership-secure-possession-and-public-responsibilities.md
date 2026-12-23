@@ -1,51 +1,52 @@
 ---
-description: "Decide who can use, improve or sell a site and which rights others should keep when it changes hands."
+description: "Who can occupy a site, change its use, borrow against it or sell it, and which rights should survive a change of owner."
 ---
 
 # Ownership, secure possession and public responsibilities
 
-Land ownership is a bundle of rights and obligations. It can provide occupation, control over use, income, transfer and inheritance, subject to other people's rights and the law.
+A farmer buys a field. Can she choose the next crop? Fence off the path to the well? Drain the wetland? Promise the whole field to a lender? Each decision affects different people. There are good reasons to let her make the first decision even if she needs agreement for the other three.
 
-Those rights can be held separately. A household can have a secure right to live in a home even when a trust decides who may buy it next. A landlord can own a field while other households have a right to cross it.
+**Tenure** means the terms on which people hold and use land. **Secure possession** means people can count on staying for the period and purposes agreed, with a way to enforce that promise. Even a brief right can be secure. A herder may need to cross the field for only a week each year, but losing that week could mean losing a whole season's grazing.
 
-## Why secure tenure matters
+## What does an owner own?
 
-A household needs dependable access to its home. A business needs time to organise activity and recover investment. A farmer plans across seasons.
+A title identifies an interest in land. The rights that go with it depend on the law, earlier claims and agreements. Start with what each person can do.
 
-People are more willing to maintain and improve premises when they expect to benefit from doing so. Secure rights also leave many decisions with the people who have local knowledge. These benefits can exist under ownership, protected leases and other legitimate tenure arrangements.
+| Power | A possible division of rights in the field |
+| --- | --- |
+| Occupy and use | A tenant plants and harvests for six seasons. Other households draw water from the well. |
+| Admit or exclude others | The tenant can exclude strangers but must keep the agreed route to the well open. |
+| Change the use | The tenant chooses crops. The farmer must agree to a new building. Downstream neighbours can challenge drainage that would flood their homes. |
+| Receive income | The tenant sells the crop. The farmer collects the agreed rent and pays any tax she owes. |
+| Transfer or borrow | The farmer can sell or pledge her interest. The tenant can pass on the remaining seasons only on the terms of the tenancy. |
+| Make or change the rules | The well users agree on maintenance and drought limits. No single user can sell the group's right. |
 
-## Occupation and ownership can differ
-
-An occupier may rent from an owner. A leaseholder can hold long-term rights while another party retains the freehold. Easements, planning rules and conservation obligations can limit use.
-
-A land value tax must therefore identify who is liable. It cannot assume that the person living or working on a site owns it.
+These are possible terms for an agreement. Even a detailed register of owners may say little about [who can reach the well after a sale](when-the-register-misses-a-right.md).
 
 ## Who should decide when circumstances change?
 
-Outright ownership gives the holder discretion over uses that nobody thought to put in a contract. If a farmer discovers a better crop, having to renegotiate every change with a landlord could let the landlord claim much of the gain. With secure title, the farmer can act and can sell the improved farm to someone better placed to run it. The ability to pass it on can make work whose benefits arrive decades later worthwhile.
+Suppose a new crop thrives on the farm. A contract written twenty years ago may never have mentioned it. If the tenant needs permission to switch, the farmer could demand most of the expected gain. The prospect of that demand gives the tenant less reason to experiment in the first place.
 
-The same discretion can be costly where one user's decision affects others. A farmer who drains a wetland might increase crop yields while making flooding worse downstream. A [restriction or agreement about drainage](../policy-design-and-transition/agriculture-conservation-and-restricted-uses.md) could protect the neighbours while leaving crop choice with the farmer. Where every holding depends on the same water system, users may need [continuing joint decisions](when-the-register-misses-a-right.md) about withdrawals and repairs.
+One attraction of [owning the land outright](../ownership-and-tenure/private-ownership-and-freehold.md) is discretion over decisions nobody thought to specify. A [lease](../ownership-and-tenure/leasehold-and-secure-possession.md) can give the cultivator similar freedom by reserving only a few decisions for the landlord. Give day-to-day choices to the people with the knowledge to make them and the most to gain or lose from the results.
 
-Start by leaving decisions with the people who have the information and bear the consequences. Separate a particular power when others repeatedly bear costs they cannot avoid. Switching the entire title to a public body is harder to justify if a narrow right or rule solves the problem equally well.
+Drainage is different. Higher yields for the farmer can mean a flooded home downstream. A [restriction on drainage](../policy-design-and-transition/agriculture-conservation-and-restricted-uses.md) could protect the neighbours while leaving crop choice alone. If each holding depends on the same water system and the safe withdrawal changes every season, the users may need a [way to make repeated decisions together](../ownership-and-tenure/common-and-customary-land.md).
+
+## How much security is enough?
+
+A family may depend on a home for as long as it lives there. A farmer planting fruit trees needs time to benefit from later harvests, or someone willing to pay for the orchard when the farmer leaves. An enforceable payment for an improvement can protect the investment. It does much less for a family that needs to stay near someone it cares for.
+
+Follow the right through a sale, a death and a missed payment. Can the next owner raise the rent to include work the tenant paid for? Can the family stay if the named holder dies? Which rights would survive a lender's sale? An appeal that concludes after eviction and the loss of a harvest may come too late. Agree what continues during a dispute and who can order an urgent remedy.
 
 ## Who controls the only road?
 
-Forty builders can each own a plot and still depend on one person for access. A land value tax on the road can share some of its value while leaving its owner free to refuse passage. Before buying the road, compare [a second route, an agreed crossing and regulated access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md). Who pays for repairs, who can challenge a refusal and will the next owner have to honour the agreement?
+Forty builders can each own a plot and still depend on one person for access. Collecting every pound of site rent from the owner of the road could still leave that person able to refuse passage. Compare [a second route, an agreed crossing and regulated access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) before buying the road. Who pays for repairs, who can challenge a refusal and will the next owner have to honour the agreement?
 
-## Buying a claim and creating value
+A council or a community can also exclude people. Where it allocates a scarce site, applicants need to know the criteria for admission and how to challenge a refusal. Those already in possession have a strong interest in security. Giving them a permanent veto over every new use can deny the next household any place at all.
 
-Someone may work and save for years to buy land. A purchase transfers an existing claim to future benefits. The effort of earning the purchase price is real even though the location already existed.
+## What can the community ask in return?
 
-How should future site value be shared? And how should a reform treat commitments people made under the previous rules? Existing mortgages and low cash incomes make the second question important.
+Someone may work and save for years to buy a claim to future rents. The effort of earning the purchase price is real even though the location already existed. Consider both [who should receive future site rent](who-should-receive-site-rent.md) and [how to treat commitments made under earlier rules](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md).
 
-A long lease can protect the same investment as outright ownership if rent reviews exclude the tenant's improvements and the lease lasts long enough. A short term with uncertain renewal can make even a useful upgrade a bad investment. [The heating decision](../choosing-land-arrangements/sell-a-site-or-lease-it.md#what-happens-to-the-building) puts a price on the difference.
+A community can collect a contribution from valuable locations while leaving day-to-day choices with the holder. It must identify who owes the payment, protect the return to improvements and hear challenges to the amount. Occupation alone is a poor guide to liability. Even a tax that leaves title unchanged can force a sale if the person liable cannot pay.
 
-A shared right can be just as important as an individual title. A family that loses a seasonal route to water may lose the use of a whole pasture. [When the register misses a right](when-the-register-misses-a-right.md) follows the claim through a proposed sale.
-
-## What reform should preserve
-
-A land value tax can leave title and day-to-day use with the existing holder, changing only the public contribution. Secure possession and private retention of all location rent are separable choices.
-
-The objective is dependable access and rewards for useful work alongside a fair contribution from valuable locations. That needs predictable rules, defensible assessments, accessible appeals and safeguards against avoidable hardship. Formal title also leaves customary, collective and restitution claims to be resolved separately.
-
-[Transition arrangements](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) and [land rights and durable reform](../policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md) develop the practical implications.
+Where the dispute concerns whose land it is, investigate [the underlying claim and what would repair the loss](../ownership-and-tenure/restitution-and-land-reform.md). Where the question is how to allocate future powers, [compare ownership models](../ownership-and-tenure/comparing-ownership-models.md) on the same site.

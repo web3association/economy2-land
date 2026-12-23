@@ -2,9 +2,9 @@
 description: "Why sharing site rent still matters when productive systems and land can concentrate in the same hands."
 ---
 
-# Would a land value tax still be needed?
+# Sharing location value when work is automated
 
-Yes, for as long as scarce sites earn rent. Superintelligence can make buildings cheaper, but it cannot add sites beside the station. A land value tax shares part of that advantage every year, even if the site stays empty.
+If superintelligence makes building cheap, the advantage of a site beside the station may persist. Where private sites still earn measurable rent, an annual land value tax can share it even while a site stands empty. Where a lease already returns that rent, the community has already secured the income. Where access no longer commands a money price, the question becomes who gets to choose.
 
 It does not solve everything. If the same bill falls due before and after building, [the reason to wait](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) may survive. A profitable owner may still buy the whole district and pay every bill.
 
@@ -29,7 +29,7 @@ Now suppose the operator can sell the connection separately. The plot may be ass
 
 So find out who can keep a rival out and which right people are paying for. Where a scarce connection can be sold separately, compare open access, published rules for allocating it and rights that are put out to competition every few years. Part of any payment covers the real cost of providing capacity. Deduct that before treating the rest as a return to scarcity.
 
-An owner can keep buying land too. If private rent and site prices fall in proportion, [retained rent buys as many sites as before](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). Collecting more of the rent [weakens that source of funds](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#how-much-rent-would-stop-the-expansion). An owner with income from automated production can still buy sites even where the town collects every pound of site rent. Check where the money came from before blaming the return on land.
+An owner can keep buying land too. If private rent and site prices fall in proportion, [retained rent buys as many sites as before](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). Collecting a higher share can [slow purchases where the owner has to spend part of the income](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#how-much-rent-would-stop-the-expansion). An owner with income from automated production can still buy sites even where the town collects every pound of site rent. Check where the money came from before blaming the return on land.
 
 ## Decide what to keep
 
@@ -53,7 +53,7 @@ Suppose a community can supply a standard home to every household with little pa
 
 Where similar leases still change hands for money, estimate the premium for the location separately from the home and its upkeep. If the community already receives the full premium through a public lease, leave it out of any land value tax bill. Where no reliable prices remain, do not turn an old valuation into a demand for cash that the occupant has no practical way to find.
 
-For homes the community already controls, compare three ways to choose who lives there. It can allocate secure tenancies by need, draw lots among households in similar positions or lease the homes and use the proceeds to support residents elsewhere. A parent who makes frequent journeys may need the place more than someone who wins a draw. A lease can shut that parent out if they have no cash income. Meet urgent needs first, then allow voluntary swaps that keep the agreed terms. Review the rules for passing on a tenancy, or a scarce place can become a permanent family privilege even when nobody pays rent.
+For homes the community already controls, compare [three ways to choose who lives there](../planning-and-development/allocating-scarce-sites.md). It can allocate secure tenancies by need, draw lots among households in similar positions or lease the homes and use the proceeds to support residents elsewhere. A parent who makes frequent journeys may need the place more than someone who wins a draw. A lease can shut that parent out if they have no cash income. Meet urgent needs first, then allow voluntary swaps that keep the agreed terms. Review the rules for passing on a tenancy, or a scarce place can become a permanent family privilege even when nobody pays rent.
 
 Existing private rights need protection as well. Let people stay and appeal during a reassessment. Deferral can help, but a bill without good evidence does harm if it keeps growing. Where there is no defensible valuation, leave the disputed amount out of the spending budget and find fresh evidence before collecting it. Changing who may live there needs its own legal authority and a fair hearing.
 

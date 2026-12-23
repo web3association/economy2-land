@@ -4,7 +4,7 @@ description: >-
   how a land value tax compares with transaction, vacancy and development charges.
 ---
 
-# What is taxed: land, buildings and split rates
+# Taxes on land, buildings and transfers
 
 A land value tax applies to the assessed value of a site, excluding buildings and other qualifying improvements. A small valuable location can attract a higher bill than a large low-value one.
 
@@ -37,6 +37,8 @@ A split rate keeps a lower charge on buildings and can serve as a transition or 
 * A **tax on the gain at sale** falls due when the owner has the money. It misses the rent enjoyed each year and can reward holding on, as the next section explains.
 
 Separate the effects of each charge if several change together.
+
+For the same site under different taxes, [compare building now with waiting](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md#compare-building-now-with-waiting).
 
 ## Why not wait and tax the gain on sale?
 

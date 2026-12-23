@@ -2,7 +2,7 @@
 description: "Compare the gains from a new railway with what a town can collect and how other policies affect building."
 ---
 
-# Examples behind the land problem
+# Transport, housing and the cost of improving a site
 
 What changes after a station opens? How much does one acre contribute to local services? A change in site value, an actual tax receipt and a forecast of future bills provide different kinds of evidence.
 
@@ -38,7 +38,9 @@ Those are model outputs for a particular proposed reform. They are not observed 
 
 Research by Carozzi, Hilber and Yu found that [Help to Buy](https://doi.org/10.1016/j.jue.2023.103611) raised house prices without a detectable increase in construction in Greater London, where supply was tight. Near the English–Welsh border, the same study found more construction and no clear price increase.
 
-The comparison shows why the local ability to build matters. The study measures house prices and construction. The share of a price increase that goes to land, and the effect of a land value tax, are separate questions.
+The [subsequent evaluation of the scheme, chapters 5 and 7](https://www.gov.uk/government/publications/evaluation-of-the-help-to-buy-scheme/evaluation-of-the-help-to-buy-scheme-evaluation-findings-report) also found no clear rise in London supply from raising the loan limit. It found the size of the price effect sensitive to the statistical choices, including how transactions were linked to property records. Near the Welsh border, it estimated that prices across new and existing homes on the English side were around 2% higher than if the two sides had continued on similar paths. Different changes in demand on either side could also affect the comparison.
+
+The strongest conclusion concerns the local ability to build. A higher loan limit cannot be counted as extra supply. How much of the payment passes into higher prices is less certain. The study measures house prices and construction. The share of a price increase that goes to land, and the effect of a land value tax, are separate questions.
 
 The policy question is how purchasing support, feasible supply and collection of location value interact.
 

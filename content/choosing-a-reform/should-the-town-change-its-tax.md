@@ -2,7 +2,7 @@
 description: "Compare five ways to finance the same services with each other and with a tax on earnings, and see when a smaller change is enough."
 ---
 
-# Should the town change its tax?
+# Comparing a land value tax with the alternatives
 
 A town wants people to make worthwhile improvements while keeping its services funded. It can update its present tax, exempt new work, tax buildings more lightly, move entirely to land or leave the system alone. Which choice would change what actually gets built?
 
@@ -110,17 +110,19 @@ Take a separate town with 100 sites, each worth £12,000 a year in site rent. Se
 
 **Work.** Someone is offered an extra shift worth £1,000. The time and travel are worth £850 to them. Under the income tax they keep £800 and turn it down. Under the land value tax they keep £1,000 and gain £150. A land value tax bill stays the same whether they take the shift or not.
 
-**Buying more sites.** If the households that rent can save £6,000 a year while paying income tax, they can save £12,000 without it. The price of a site falls from £300,000 to £150,000, so it takes 12½ years of saving instead of 50. The large owner can [still buy one site a year](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site) unless the town collects more of the rent or the owner spends some of it.
+**Buying more sites.** If the households that rent can save £6,000 a year while paying income tax, they can save £12,000 without it. The price of a site falls from £300,000 to £150,000, so it takes 12½ years of saving instead of 50. The large owner can [still buy one site a year](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site) from the original holding at any uniform share below 100%, provided the owner saves every pound of retained rent and prices adjust in full. Spending some of the rent, or changing the terms for [the next purchase](../ownership-and-power/progressive-rates-and-ownership-limits.md), changes that calculation.
 
 **Cost.** Suppose the income tax costs £6,000 a year to run while valuations, appeals and collection for the land value tax cost £20,000. The extra £14,000 is £140 for each household. If work were the only benefit, the land value tax would need 94 extra shifts a year like the one above to repay it, or about one for each household. With fewer, the case rests on sharing site rent and on newcomers' chances of buying.
 
-**Who loses.** A homeowner who has retired on £10,000 a year would pay about £2,000 under the income tax and £6,000 under the land value tax. Every homeowner also sees the value of their site fall by £150,000 in this model, even those whose yearly bill is unchanged. [Deferral and relief](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) cost money that has to be found within the same budget.
+**Equal funding after costs.** The table compares gross bills. To spend £600,000 after the costs just assumed, the town must collect £606,000 on £3 million of earnings or £620,000 on £1.2 million of site rent. Those rates are 20.2% and 51⅔% respectively. A household with £30,000 in earnings and one site now pays £6,060 through earnings or £6,200 through land. The household that rents still owes no direct land value tax. At 4% the £5,800 left on each site supports a price of £145,000. Keep those administrative costs separate from the gains from extra work, which do not arrive in the town's bank account.
+
+**Who loses.** Return to the original equal-cost comparison. A homeowner who has retired on £10,000 a year would pay about £2,000 under the income tax and £6,000 under the land value tax. Every homeowner also sees the value of their site fall by £150,000 in this model, even those whose yearly bill is unchanged. [Deferral and relief](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) cost money that has to be found within the same budget.
 
 The rival can be improved. If the income tax also covered the landlord's £300,000 of rental income, the rate for the same revenue would fall to about 18.2%. The landlord would pay about £54,500 and each household about £5,450. That closes part of the gap without valuing a single site. The worker would keep £818 from the extra shift and still turn it down. Homeowners would pay nothing for the use of their own sites, however valuable.
 
 Rents may not stay the same either. If the landlord could pass on half the £6,000 for each site, a renting household would pay £3,000 more in rent and still be £3,000 a year better off than under the tax on earnings. [Who pays](../the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants.md) sets out when that could happen.
 
-Prefer the land value tax for as much of the budget as site rent can reliably support, where valuations hold up and people with little cash are protected. It leaves the reward for work intact and draws on an advantage that nobody has to be paid to supply. Keep the income tax for spending beyond that. This town's sites yield £1.2 million a year in all, so they could never fund services costing £1.5 million. Keep it too where valuations are unreliable or where matching each bill to current income matters more than these gains.
+Prefer the land value tax while [an additional share of rent](../the-land-value-tax-mechanism/how-much-site-rent-to-collect.md) justifies the costs, valuations hold up and people with little cash are protected. It leaves the reward for work intact and draws on an advantage that nobody has to be paid to supply. Keep the income tax for spending beyond that. This town's sites yield £1.2 million a year in all, so they could never fund services costing £1.5 million. Keep it too where valuations are unreliable or where matching each bill to current income matters more than these gains.
 
 National law usually decides whether a town can make this swap. A town without that power can still use the comparison to argue for it. The [Tax documentation](https://tax.economy2.org) covers the wider choice of taxes.
 

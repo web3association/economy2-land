@@ -2,7 +2,7 @@
 description: "How automated appraisal could keep site estimates current and how valuers can test the land component independently."
 ---
 
-# Can a model value the land separately?
+# Automated land valuation
 
 A model can estimate thousands of site values together and still count the cost of a new kitchen as land. Test the land estimate separately before using it.
 

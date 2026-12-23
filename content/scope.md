@@ -2,19 +2,22 @@
 
 ## What is covered
 
-* **Introduction:** The argument through a baker and a family near a new station, three neighbours' tax bills and answers to common questions.
-* **Land and ownership:** What separates a site from its improvements, why locations have value, who may use them and who should receive the rent.
-* **The problem and the response:** Who receives gains from progress, whether rent can buy more land, what prevents access and how taxes and mortgage credit affect people's choices.
-* **Access, leases and public works:** Selling compared with leasing, access to affordable homes, funding for public works, control of essential routes and what public leases and community land trusts can achieve.
-* **The land value tax mechanism:** How a land value tax compares with taxes on whole properties, split rates and gains at sale, how rent relates to price and who bears a change in the bill.
-* **Valuing land:** Whether a site can be assessed separately from its building and how to challenge a mistaken bill.
-* **Policy design and transition:** Rates, use of the receipts, tax replacement, low incomes, debt, farming, conservation, regional inequality and restoring rights.
-* **Superintelligence:** Whether households and businesses benefit from cheaper construction, how to challenge an automated assessment and who gains from early forecasts. It also covers [what a breakthrough in mathematics known as P = NP](superintelligence-and-land/who-gains-from-cheaper-building.md) could do to building costs and to the digital records that prove who owns land.
-* **Choosing a reform:** How the options compare, including keeping a system that works and taxing earnings instead, and how to judge the results.
-* **Evidence and worked examples:** What has been observed, what is projected and how changes in assumptions affect a model town.
-* **Land tax systems and proposals:** Practice in Denmark, Taiwan, Pennsylvania, Estonia, Baden-Württemberg, New South Wales, the ACT and South Korea, alongside proposals and enabling legislation.
-* **Background:** Henry George and the history of the idea.
-* **Resources:** Related topics, a glossary, sources, data and practical tools.
+* **Introduction** follows a baker, a family and a town through the choices about a site, its use and its value.
+* **Understanding land** separates what people produce from what a place offers and shows how future rent becomes a price.
+* **Ownership and tenure** compares private, public, common and cooperative arrangements, including rights missing from the register and claims for restitution.
+* **Land ownership and economic power** examines inheritance, credit, incentives to build or hold land, the ability to exclude others and the case for limiting control.
+* **Land allocation, planning and development** compares ways to choose users, grant permission, connect and assemble sites, protect valuable uses and address vacancy.
+* **Access to homes and productive land** covers renting, buying, secure affordable homes, business premises and farmland.
+* **Sharing land value** compares premiums, rents, taxes, development rights and contributions towards public works, including the incentive to keep land scarce.
+* **Land value taxation** examines what to tax, how much rent to collect, who bears the cost, incentives to improve land and the claim that one tax could replace the rest.
+* **Valuing land** covers evidence, errors, automated estimates, reassessment and appeals.
+* **Policy design and transition** tests budgets, existing obligations, relief, regional differences and political durability.
+* **Superintelligence and land** considers cheaper construction, falling earnings, early information, changing demand for locations and places with few monetary prices.
+* **Evidence and worked examples** distinguishes observations from forecasts and tests a model town under changing assumptions.
+* **Land systems around the world** compares practical experience of rights, allocation, public leasing, land taxation and proposals for change.
+* **Choosing a land system** compares combinations of reforms with keeping existing arrangements and making smaller repairs, then tests what would justify a change of course.
+* **Background** traces Henry George's argument about progress, poverty and rent.
+* **Resources** brings together related topics, a glossary, sources, data and practical tools.
 
 ## What is not covered
 

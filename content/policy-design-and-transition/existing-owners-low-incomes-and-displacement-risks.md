@@ -4,7 +4,7 @@ description: >-
   manage cash-flow and asset-value adjustments during transition.
 ---
 
-# Transition: phasing, existing owners and low incomes
+# Phasing in a land value tax and protecting existing residents
 
 A long-run improvement can create difficult adjustments for people with existing commitments. Valuable land is wealth, but it is not necessarily cash income, and a larger annual bill can be difficult for someone with little income, substantial debt or limited ability to move. Transition determines when liabilities change, when old taxes disappear and who receives protection.
 
@@ -52,7 +52,7 @@ Age and tenure alone are incomplete measures of need. Some older owners have sub
 
 ## Include tenants and security of occupation
 
-If redevelopment requires a move, give tenants notice, a way to challenge it and a funded offer of suitable temporary accommodation. State what a right to return will cost at the new rent. An offer at a rent the household cannot pay provides little security. [Compare renewal rights, limits on increases and support](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-tenants-stay-through-the-change) for those who stay and those still looking.
+If redevelopment requires a move, give tenants notice, a way to challenge it and a funded offer of suitable temporary accommodation. State what a right to return will cost at the new rent. An offer at a rent the household cannot pay provides little security. [Compare renewal rights, limits on increases and support](../access-to-land/renting-and-displacement.md#can-tenants-stay-through-the-change) for those who stay and those still looking.
 
 A household may qualify for relief and miss the payment deadline while waiting for a decision. Offer help before the first bill, accept applications without an internet connection and protect eligible applicants from enforcement while they wait. Compare take-up with an independent estimate of need and publish the time to payment. If the authority cannot bridge the delay, scale back the next increase.
 

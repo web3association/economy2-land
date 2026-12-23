@@ -1,30 +1,28 @@
 ---
-description: >-
-  How rising land prices and mortgage lending reinforce each other in credit
-  cycles and how a land value tax interacts with financial stability.
+description: "Trace how borrowing can raise land prices, who loses when prices fall and which safeguards address each risk."
 ---
 
 # Land, mortgage credit and economic instability
 
-Land prices and mortgage credit can reinforce each other. Higher prices support more borrowing, while more borrowing supports higher bids. If the process reverses, asset prices can fall while debts remain.
+Land prices and mortgage credit can reinforce each other. Higher prices can support more borrowing and more borrowing can support higher bids. When prices fall, the debts remain. How far the damage spreads depends on who needs to sell, who can keep paying and which losses lenders can absorb.
 
 ## The feedback loop
 
-Where access to desirable locations is constrained:
+A mortgage is a loan secured against property. The property serves as collateral, meaning the lender can seek repayment from its sale if the borrower defaults. A lender has reason to check both what the property might fetch and what the borrower can pay from income.
 
-1. Easier credit increases buyers' bidding capacity.
-2. Additional purchasing power raises bids for existing property.
-3. Higher prices increase the collateral value of property already held.
-4. That collateral can support further borrowing.
-5. Expectations of rising prices encourage additional purchases.
+Suppose a home worth £300,000 secures a £240,000 loan. The lender will advance up to 80% of the current value. A rise to £350,000 takes that ceiling to £280,000. The owner could borrow a further £40,000 if income is sufficient. A new buyer under the same rule now needs a £70,000 deposit instead of £60,000.
 
-The strength of the loop depends on lending rules, interest rates, expectations and the ability to supply additional housing.
+The owner could put the £40,000 towards a second property. Where space is scarce, higher bids raise prices and allow more owners to borrow. Buyers who expect prices to keep rising may bring purchases forward. If lenders include all the buyer's debts in their [income and repayment checks](../access-to-land/buying-a-home.md), or builders can supply more homes at the old price, the process can stop much sooner.
 
-[Jordà, Schularick and Taylor](https://www.nber.org/papers/w20501) traced mortgage lending across 17 advanced economies back to 1870. Their study associates mortgage credit booms with worse subsequent downturns. Mortgage lending covers buildings as well as land, and a credit boom can accompany other changes. That history is a reason to examine leverage. It does not identify how much a land value tax would prevent.
+Reverse the change after the owner draws the extra £40,000. A return to £300,000 leaves only £20,000 of equity in the first home, the value left after the debt. A new lender applying the original 80% rule would still advance only £240,000. The owner would need £40,000 from somewhere else to replace the whole loan even though the property is worth more than the debt. Check what the second purchase is now worth and whether its rent covers its own borrowing.
 
-## Buying land is different from building
+[Jordà, Schularick and Taylor](https://www.nber.org/papers/w20501) traced mortgage lending across 17 advanced economies back to 1870. Their study associates mortgage credit booms with worse subsequent downturns. Mortgage lending covers buildings as well as land, and a credit boom can accompany other changes. That history gives reason to examine how much buyers borrow. How far a land value tax would dampen the cycle remains open.
 
-A loan to buy an existing site transfers control. A loan to fund a new building can add useful space. Rising land prices can increase wealth and collateral without any additional building or machine.
+## What does the loan finance?
+
+A loan to buy an existing site transfers control. A new use may follow, but the higher bid alone adds no useful space. A loan to fund an extension can add rooms. Both may be secured against the same land. Classifying every mortgage as unproductive would miss the extension. Counting every rise in collateral as new productive capacity would credit the higher bid with rooms nobody built.
+
+If lenders retrench after a fall, an unfinished development may lose the funding it needs to connect homes to water and power. A firm borrowing against its premises may lose a line of credit for wages. Check which advances are committed, which can be withdrawn and how much depends on one local property market.
 
 ## What changes when holding money costs something?
 
@@ -49,9 +47,19 @@ Compare the same loan applications under each rule. A restriction on deposit cre
 
 ## How much equity is at risk?
 
-Imagine a buyer pays £300,000 with a £270,000 mortgage. A 10% fall in the whole property's value wipes out the £30,000 of equity before any principal repayment. If the land accounts for only half the purchase price and only its value falls by 10%, £15,000 of equity remains. A percentage change in land prices cannot be applied to the whole home without checking the split.
+Now take a buyer who pays £300,000 with a £270,000 mortgage. A 10% fall in the whole property's value wipes out the £30,000 of equity before any principal repayment. This is the effect of leverage. A modest percentage change in the price produces a much larger percentage change in the owner's stake. If land accounts for only half the purchase price and only its value falls by 10%, £15,000 of equity remains.
 
-The payment due on the mortgage need not change on either day. A forced move or a lender's refusal to refinance can make the loss urgent. [Follow a claim through a sale](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) to see why earlier debt matters when the town offers to postpone a bill.
+The payment due on the mortgage can stay the same in either case. A forced move or a lender's refusal to refinance can make the loss urgent. [Follow a claim through a sale](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) to see why earlier debt matters when the town offers to postpone a bill.
+
+Suppose instead the whole property falls by 20% to £240,000. The debt now exceeds the home's value by £30,000. This is negative equity. If the property sells at that price and the lender can recover nothing else, it loses £30,000 before expenses. A claim on the former owner or a guarantee shifts some of that loss to someone else. Having a hundred such loans creates £3 million of shortfalls against collateral. If only ten end in sales with no other recovery and the rest are repaid in full, the lender loses £300,000 on principal.
+
+What makes the larger loss plausible is a shared shock. A large employer could close, leaving borrowers out of work at the same time as potential buyers leave the area. Forced sales may then depress prices further. A lender with too little capital to absorb losses may curtail new loans even to households and firms that can repay. Compare lenders' exposure to the same employers, locations and refinancing dates, including any guarantees the town has given.
+
+## Keeping up payments or moving home
+
+Where a short interruption to income threatens a forced sale, compare postponing payments with extending the loan term. Show when unpaid interest is added to the balance and what the later payments will be. Where the income loss is permanent, extending a loan can simply leave the household owing more at the next crisis. Compare a reduction in the debt, a voluntary sale with an agreement on the shortfall and a move to [secure rental housing](../access-to-land/social-and-affordable-rental-housing.md). Resolve what happens to any tenants before a lender takes possession.
+
+[Ganong and Noel](https://doi.org/10.1257/aer.20181243) studied changes to distressed US mortgages during the Great Recession. They found no clear effect on default from cutting principal while leaving immediate payments unchanged. Around an eligibility threshold, borrowers whose monthly payments fell more, largely through longer terms, defaulted less often. The comparison helps when the urgent problem is making the next payment. Someone who must sell for £240,000 and clear a £270,000 debt still needs an answer to the £30,000 shortfall.
 
 ## Why this matters for a land value tax
 
@@ -61,6 +69,6 @@ The original owner with the £270,000 mortgage is in a different position. The p
 
 If the purpose is to prevent excessive borrowing, compare a direct loan limit. Requiring a 20% deposit on the original £300,000 home would leave £30,000 of equity after a 10% fall. It would also double the cash needed to buy, favouring people with family wealth. A limit tied to income or a repayment test at a higher interest rate tackles a different risk. Check whether borrowers take on unsecured debt to bridge the gap.
 
-A predictable land value tax can share rent even if it does little to stabilise credit. Use lending safeguards where repayment risk warrants them and test the effect on people excluded from ownership. A town with no power over lenders can still check for exposed borrowers and agree how deferred bills rank at sale.
+Where the danger is a common loss across many otherwise sound loans, require lenders to have capital available to absorb it. This can leave room to lend to a household with a small deposit and reliable income. It can also increase the cost of credit and leaves that household exposed to a loss on sale. Choose the safeguard according to the risk and check who can still buy or build afterwards.
 
-An abrupt fall in collateral values could also leave existing borrowers exposed, so [transition design](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) matters. [The evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) separates research on property-credit cycles from the question of how a particular land value tax would affect them.
+A predictable land value tax can share rent even if it does little to stabilise credit. A town with no power over lenders can still [plan the transition](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md), check for exposed borrowers and agree how deferred bills rank at sale. [Evidence on property and credit cycles](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) leaves open how much any particular tax change would dampen them.

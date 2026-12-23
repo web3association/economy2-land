@@ -2,7 +2,7 @@
 description: "See how transport, neighbours and the supply of suitable alternatives affect what people will pay for a site."
 ---
 
-# Why locations have value
+# Location value and economic rent
 
 A location is valuable because of what it makes accessible. A small site near jobs, customers and transport can offer more than a large area far from them. People therefore compete for particular places, rather than for interchangeable pieces of ground.
 
@@ -27,6 +27,12 @@ Where one location gives better access to customers, businesses can gain more th
 Suppose a new station saves a commuter £1,000 a year in time and fares. If a landlord can raise the rent by £700, the commuter keeps £300 of the gain. At £1,000 the saving passes entirely to the landlord. Someone who works from home could face the same rise with no travel saving. An owner-occupier enjoys the better journey but cannot count both the full saving and the [higher value it gives the home](../choosing-land-arrangements/paying-for-a-new-station.md) as independent gains.
 
 A useful way to separate the gains is to compare a shop that changes its equipment with a similar shop that does not, then compare both with shops beyond the reach of a new station. [The bakery example](who-should-receive-site-rent.md) shows why the gain attributable to a project can be considerably smaller than the change in rent.
+
+## What would the next user pay?
+
+Imagine the baker earns £26,000 a year here after all other costs, including a normal reward for running the business. At the best available alternative the baker could keep £10,000 after paying for the site as well. The most the baker can offer here without losing out is £16,000. If the next best bidder offers £11,000 and others offer less, a competitive auction could leave the baker much of the difference. The value to the user, the market rent and the payment written into yesterday's lease can all differ.
+
+A unique recipe might raise this baker's earnings at every location. Counting that whole gain as rent would credit the address for the baker's work. To isolate location value, ask what other capable users could earn and what alternatives they have. A family caring for a relative nearby could value the same address greatly yet be unable to match either bid. That matters when [choosing how to allocate access](../planning-and-development/allocating-scarce-sites.md).
 
 ## From value creation to distribution
 

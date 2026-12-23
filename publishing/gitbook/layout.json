@@ -1,8 +1,11 @@
 {
   "fragments": {
-    "Superintelligence": "superintelligence-and-land",
-    "Access, leases and public works": "choosing-land-arrangements",
-    "The problem and the response": "problems-with-current-land-arrangements",
-    "Land tax systems and proposals": "real-world-land-tax-systems"
+    "Understanding land": "land-and-ownership",
+    "Land ownership and economic power": "problems-with-current-land-arrangements",
+    "Land allocation, planning and development": "planning-and-development",
+    "Access to homes and productive land": "access-to-land",
+    "Land value taxation": "the-land-value-tax-mechanism",
+    "Land systems around the world": "real-world-land-tax-systems",
+    "Choosing a land system": "choosing-a-reform"
   }
 }

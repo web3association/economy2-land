@@ -11,7 +11,7 @@ A town can change the terms of a lease, open a route or improve a valuation syst
 ## Politics2
 
 * [**Nationalism**](https://docs.nationalism.io) considers [devolution and territorial self-government](https://docs.nationalism.io/territorial-self-government-and-institutional-alternatives/devolution-federalism-and-regional-autonomy). [Differences in land revenue](../policy-design-and-transition/local-revenue-regional-inequality-and-equalisation.md) can limit which services a community can provide from its own tax base.
-* [**Law**](https://law.politics2.org) examines the rights people can enforce against one another and public authorities, including those at stake when an [earlier claim to land is contested](../policy-design-and-transition/land-rights-political-resistance-and-durable-reform.md).
+* [**Law**](https://law.politics2.org) examines the rights people can enforce against one another and public authorities, including those at stake when an [earlier claim to land is contested](../ownership-and-tenure/restitution-and-land-reform.md).
 * [**Governance**](https://governance.politics2.org) examines who decides and who can challenge a decision. A technical estimate of a site's value cannot settle [what should happen to a public plot](../superintelligence-and-land/comparing-land-uses.md).
 
 ## Each case stands on its own

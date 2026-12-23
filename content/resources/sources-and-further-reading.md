@@ -1,8 +1,24 @@
 # Sources and further reading
 
-This appendix collects background reading, supporting research, practical references and competing arguments. The first ten cover the argument, its strongest objections and the practical obstacles. The [evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
+This appendix collects background reading, supporting research, practical references and competing arguments. Start with the decision at issue. The material on rights, planning and access tests different proposals from the material on taxation. The [evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
 
 ## Core reading
+
+[**Property rights for the poor**](https://www.sciencedirect.com/science/article/abs/pii/S0047272710000654) **(2010), Sebastian Galiani and Ernesto Schargrodsky**
+
+The Buenos Aires comparison separates the effect of title on investment from its effect on borrowing. [The Deregularization of Land Titles](https://www.nber.org/papers/w22482) returns to the settlement to ask whether rights stay recorded through later transfers.
+
+[**Review of Scale and Concentration of Land Ownership**](https://www.landcommission.gov.scot/downloads/5dd7d77021f04_Report-to-Ministers-Scale-and-Concentration-Land-Ownership-FINAL-20190320.pdf) **(2019), Scottish Land Commission**
+
+Read alongside the [underlying investigation](https://landcommission.gov.scot/downloads/5dd7d6fd9128e_Investigation-Issues-Large-Scale-and-Concentrated-Landownership-20190320.pdf) to distinguish the area owned from the power to direct local decisions.
+
+[**Housebuilding market study**](https://www.gov.uk/government/publications/housebuilding-market-study-final-report/final-report) **(2024), Competition and Markets Authority**
+
+Examines development in Great Britain, how builders obtain land and why land held for future use can mean several different things.
+
+[**Family Options Study**](https://www.huduser.gov/portal/publications/Family-Options-Study.html) **(2016), US Department of Housing and Urban Development**
+
+Compares offers of different types of assistance to families who entered emergency shelters. Read the results for housing stability separately from employment and earnings.
 
 [**Land Is a Big Deal**](https://www.landisabigdeal.com/) **(2022), Lars Doucet**
 
@@ -31,6 +47,10 @@ One of two analyses of the same Danish municipal reform. The estimates of how fa
 [**Can the land tax help curb urban sprawl? Evidence from growth patterns in Pennsylvania**](https://www.sciencedirect.com/science/article/pii/S0094119009000576) **(2010), H. Spencer Banzhaf and Nathan Lavery**
 
 Empirical research on split-rate taxation, housing units and development density. Useful for understanding effects on land use, with attention to the particular jurisdictions and tax changes studied. Published in the Journal of Urban Economics.
+
+[**Evaluation of the Help to Buy scheme**](https://www.gov.uk/government/publications/evaluation-of-the-help-to-buy-scheme/evaluation-of-the-help-to-buy-scheme-evaluation-findings-report) **(2026), Ministry of Housing, Communities and Local Government**
+
+Chapters 5 and 7 revisit the border comparisons. The evaluation also finds no clear supply response to the higher London limit but gives reasons to be less certain about the estimated price increase.
 
 [**No Price Like Home: Global House Prices, 1870–2012**](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) **(2017), Katharina Knoll, Moritz Schularick and Thomas Steger**
 
@@ -297,7 +317,33 @@ The authors argue that taxing unimproved land value reduces the reward for disco
 
 An introduction to the community land trust model, which separates land, improvements and stewardship, and to how local governments can work with trusts.
 
+## Ownership, planning and use
+
+[**English Private Landlord Survey 2024**](https://www.gov.uk/government/statistics/english-private-landlord-survey-2024-main-report/english-private-landlord-survey-2024-main-report) **(2024), Ministry of Housing, Communities and Local Government**
+
+Figure 1.2 and annex table 1.14 distinguish the number of landlords, the tenancies they represent and how recent purchases were financed. The sampling limits matter for all three.
+
+[**United Nations Declaration on the Rights of Indigenous Peoples**](https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2019/01/UNDRIP_E_web.pdf) **(2007), United Nations General Assembly**
+
+Articles 25 to 28 and 32 address relationships to land, recognition, redress and decisions about development. Compare the [practical decisions involved in restitution](../ownership-and-tenure/restitution-and-land-reform.md).
+
+[**Moral Hazard: Experimental Evidence from Tenancy Contracts**](https://academic.oup.com/qje/article/134/1/281/5106373) **(2019), Konrad Burchardi and colleagues**
+
+Tests how the share a farmer keeps affects production choices during a season. A longer-lived improvement also requires a decision about renewal or compensation.
+
+[**Unlocking land for housing**](https://www.nao.org.uk/reports/unlocking-land-for-housing/) **(2026), National Audit Office**
+
+Distinguishes expected capacity from the homes that would have appeared later or elsewhere without the intervention.
+
 ## Rights, housing access and practical comparisons
+
+[**Creating Moves to Opportunity**](https://www.aeaweb.org/articles?id=10.1257/aer.20200407) **(2024), Peter Bergman and colleagues**
+
+The Seattle and King County experiment tests whether practical assistance changes the neighbourhoods voucher holders can reach. The package included help with search and contact with landlords.
+
+[**Shared Equity Homeownership Evaluation**](https://www.urban.org/research/publication/shared-equity-homeownership-evaluation-case-study-dos-pinos-housing-cooperative) **(2010), Urban Institute**
+
+The Dos Pinos case follows admission, financing, monthly charges and resale in a limited-equity cooperative. Compare the terms facing people who could afford the monthly payment but could not borrow for the initial share.
 
 [**Environmental and gender impacts of land tenure regularization in Africa**](https://www.sciencedirect.com/science/article/pii/S0304387813001818) **(2014), Daniel Ayalew Ali, Klaus Deininger and Markus Goldstein**
 
@@ -305,7 +351,7 @@ The Rwanda pilot study separates households by marital status. Read section 5.3 
 
 [**Can zoning reform reduce housing costs? Evidence from rents in Auckland**](https://onlinelibrary.wiley.com/doi/full/10.1111/ecin.70075) **(2026), Ryan Greenaway-McGrevy and Yun So**
 
-The comparison follows rents for new tenancies after the 2016 planning reform. [Greenaway-McGrevy and Phillips](https://elischolar.library.yale.edu/cowles-discussion-paper-series/2689/) and [the later citywide permit comparison](https://www.auckland.ac.nz/assets/business/our-research/docs/economic-policy-centre/EPC-WP017.pdf) examine the same reform through building activity. These are related tests of one policy.
+The comparison follows rents for new tenancies after the 2016 planning reform. [Greenaway-McGrevy and Phillips](https://elischolar.library.yale.edu/cowles-discussion-paper-series/2689/) and [the later citywide permit comparison](https://www.sciencedirect.com/science/article/pii/S0264999326001215) examine the same reform through building activity. These are related tests of one policy.
 
 [**The impact of taxing vacancy on housing markets**](https://www.sciencedirect.com/science/article/pii/S0047272719301409) **(2020), Mariona Segú**
 

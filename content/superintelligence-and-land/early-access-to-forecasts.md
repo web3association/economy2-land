@@ -2,7 +2,7 @@
 description: "Compare a quicker assessment with releasing a forecast earlier and opening access to a scarce connection."
 ---
 
-# Who can buy before the town sees the gain?
+# Early forecasts and control of land
 
 Someone who learns early that a place will become more valuable can buy at today's price and keep the gain. A land value tax recovers part of it once assessments catch up. It does nothing about control. By then the buyer may own every route to the site.
 
@@ -21,6 +21,12 @@ Suppose each of the six plots gains £10,000 a year in site rent. The town colle
 Faster assessment recovers it only if the gain lasts and can be measured. The fund may not have kept all of it anyway. If every buyer knew that reviews were slow, they would have offered more for the plots and part of the benefit would have gone to the sellers.
 
 Under either schedule the fund still owns all six plots. If the scarce thing is the connection to the grid, allocate that capacity separately from ownership of the land. This can open the market more than another revaluation would.
+
+## What would give others time to act?
+
+An open forecast can arrive too late. If one buyer already has an option to acquire each plot, the owners may be unable to accept a later offer. Publish public decisions, the assumptions behind them and dates when bids will be accepted together. Allow enough time for independent applicants to check the connection offer, raise finance and submit a bid.
+
+A waiting period on every private sale would delay moves and could reward speculators who already know where to look. Concentrate disclosure on public information and on transactions that could close the last viable route. For publicly controlled sites, compare offering separate lots, [limiting how many a related group can win](../ownership-and-power/progressive-rates-and-ownership-limits.md) and allocating connection rights with a deadline for use. A group that needs several plots to build a substation should be able to explain why.
 
 ## Who controls the information?
 

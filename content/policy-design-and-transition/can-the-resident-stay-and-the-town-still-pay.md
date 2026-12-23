@@ -2,7 +2,7 @@
 description: "Follow one deferred bill through the household budget, the town accounts, a mortgage and a later sale."
 ---
 
-# Can the resident stay and the town still pay?
+# Deferred tax bills, mortgages and the cost of staying
 
 The [three-site town](../introduction/a-simple-worked-example.md) replaces a combined property tax with a land value tax. The owner of the house used to pay £6,000 a year and can still afford that much. The new bill is £7,000. The household plans to stay for at least five more years.
 

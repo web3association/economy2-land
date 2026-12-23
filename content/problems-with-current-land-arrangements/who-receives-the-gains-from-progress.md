@@ -30,9 +30,11 @@ Now suppose the same improvement is available everywhere, including on sites who
 
 Communities help create value that becomes attached to particular titles. People who own little land may contribute to that development while receiving little of its location return.
 
-## The response: share location value
+## Sharing the location gain
 
 A person can securely use a location while contributing part of its value to the community. Private possession and public collection of site value are separate choices.
+
+If the town retains title it can [review lease payments](../choosing-land-arrangements/sell-a-site-or-lease-it.md) as access improves. It can also dedicate a site to a [lasting affordable use](../ownership-and-tenure/community-land-trusts-and-cooperatives.md), passing part of the benefit to successive occupants. Where other people hold the land, the town needs a different route to the same gain.
 
 A land value tax can share the advantages that nature, neighbours, public institutions and infrastructure give a site. The owner may also have contributed to making the place valuable. Allow for that work when judging the gain available to share.
 

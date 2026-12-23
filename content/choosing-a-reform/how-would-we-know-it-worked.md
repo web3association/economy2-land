@@ -2,7 +2,7 @@
 description: "Decide what to measure, whose experience to follow and when to expand, repair or reverse a land reform."
 ---
 
-# How would we know it worked?
+# Evaluating a land reform
 
 A town publishes a fall in the proportion of households struggling to pay their bills after a land reform. That could mean the reform worked. It could also mean the households most affected have left.
 
@@ -50,6 +50,14 @@ A term investment promising £100,000 next month can leave the full £115,000 un
 If a public lease already yields the full site rent, its accounts can settle whether collecting another charge would count the same advantage twice. A right of way agreed today can open a blocked route tomorrow. Neither decision depends on measuring local changes in house prices.
 
 Uncertainty about whether assessors confuse an extension with a more valuable site can justify issuing sample bills first. If the question is whether landlords raise rents at renewal, nobody's liability changes under sample bills. Follow real changes through comparable leases, including terminated ones. Where a right is already established, maintain it while investigating the best way to administer it.
+
+## Follow a second transaction
+
+For a subsidised home, find the next household. Check what it paid for the building and land, how long it waited, whether the first resident could afford to leave and how much fresh public support was needed. For a workshop, check the rent and the treatment of improvements at the first renewal. For a farm, ask what becomes of the soil and the investment when the first tenant retires.
+
+For a restriction on large holdings, [look through companies and leases](../ownership-and-power/distribution-of-land-ownership.md). Count independent offers a new user could take up within the deadline. If the number of registered owners rises but the same body can veto all transfers, change the remedy. If a new connection solves the problem, reconsider whether the restriction still justifies the loss of useful combinations.
+
+Check the people who make the rules too. Who receives income from refusing permission? Can an applicant challenge a decision before the opportunity disappears? Compare the published reasons with what happened in similar cases. Where the authority both benefits and decides, test independent review before widening its powers.
 
 ## What justifies the next step?
 

@@ -1,12 +1,24 @@
 ---
-description: >-
-  A practical workflow for assembling parcel baselines, choosing modelling tools
-  and evaluating complete local shifts to a land value tax.
+description: "Build a record of who can use each site and test access, investment, control and public budgets through a change."
 ---
 
 # Data, tools and implementation workflows
 
-A practical land value tax proposal needs a reproducible path from parcel records to assessments, tax bills and an evaluation plan. A map or a model is useful when its inputs, assumptions and limits can be inspected.
+Begin with one decision, such as whether to release a site, change the terms for tenants or replace a tax on buildings. Record who can use each site now, what would happen under the existing rules and which observation could change the decision.
+
+## Trace a site and the people affected
+
+| Record | What to collect | What to check |
+| --- | --- | --- |
+| Site and rights | Boundaries, use, term, renewal, earlier claims and access | A sale of the title may leave several rights in place |
+| Effective control | Who can authorise a transfer, refuse a tenant or veto a connection | Separate financial interests from [power to act together](../ownership-and-power/distribution-of-land-ownership.md) |
+| Feasible alternatives | Permission, service capacity, travel time, hazard and date available | Count a place once even if it has several obstacles |
+| Applicants | Needs, offers, refusals, delays, deposits, appeals and moves | Include non-applicants through a separate survey and publish uncertainty |
+| Finance | Land and improvement costs, debt, annual rent, public support, taxes, premiums and services | [Count each contribution once](../sharing-land-value/comparing-ways-to-share-land-value.md) |
+
+Preserve the date of each change. Keep personal records restricted to the people resolving claims or carrying out authorised checks. Publish aggregate results and a way to correct a record. A unique property or dispute can identify someone even after a name is removed.
+
+Compare the same holding before a transfer and at the first renewal afterwards. If three legal owners all use the same company to collect rent, check who can set it. If a service connection was promised, record both the offer date and the first day a family could move in. [Revisit the households that left](../choosing-a-reform/how-would-we-know-it-worked.md) before inferring improvement.
 
 ## Build the baseline
 
