@@ -10,6 +10,14 @@ Here, superintelligence means the capacity of advanced AI systems to perform a w
 
 In [Noy and Zhang's experiment](https://pubmed.ncbi.nlm.nih.gov/37440646/), access to a language model helped professionals complete selected writing tasks more quickly. A construction cost forecast needs separate evidence. Compare the cost of completed buildings of the same quality, including software, checking, delays and repairs. The following figures illustrate what could happen if a genuine saving reaches the builder.
 
+## Why would scarce sites gain?
+
+A home near the station needs design, building work and a site. If machines can supply much more of the first two, more builders can compete to put homes there. The number of sites stays the same. When several things are needed together and all but one become easy to produce, the one that stays scarce can command more of the value.
+
+[Korinek and Stiglitz](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Joseph_Stiglitz/The%20Economics%20of%20Artificial%20Intelligence%20-%20Chapter%2014_0.pdf#page=38) work through this in an economic model. If machines can do the work of people and be reproduced freely, while something else needed for production such as land cannot, workers end up worse off in the long run and the gains go to owners of the scarce input. Competition for housing land can leave workers worse off even if their wages hold up. The authors also find that taxing the return on such inputs could pay for compensation without discouraging production, because the supply of land does not depend on the reward for owning it.
+
+These are results from a model, and they depend on sites being hard to replace. Better transport, taller buildings or remote work can give people good alternatives to a particular place. Then competition passes more of the saving to households and land can lose value. The bids below show both outcomes.
+
 ## Follow the next bid
 
 Near a station, permission covers 20 flats. At £250,000 each the completed flats would bring £5 million. Suppose construction, finance and a normal return absorb £4 million, leaving builders able to offer £1 million for the plot. A £400,000 saving on construction raises that maximum offer to £1.4 million if the flats still sell for £250,000 each.
@@ -19,6 +27,19 @@ If other sites can now compete, a fall of £15,000 per flat absorbs £300,000 of
 What the owner actually receives depends on competing bids and contracts. A builder who secured the site at the old price may keep the gain. A supplier with no rival may raise its fee. A family whose wages fell as tasks were automated may struggle to buy even at the lower price.
 
 Elsewhere the direction can reverse. An office district loses tenants as firms need less space. Remote workers bid up homes in a rural town. A site with cooling water and a firm grid connection attracts computing facilities while neighbouring plots without power remain vacant.
+
+## What would a land value tax share?
+
+Use the two bids above. Suppose each reflects a permanent site rent, buyers want a 4% return and the town collects half the rent.
+
+| What happens to flat prices | Rise in the bid without a charge | Extra site rent each year | Extra receipts for the town each year |
+| --- | ---: | ---: | ---: |
+| Permission stays at 20 flats and prices hold | £400,000 | £16,000 | £8,000 |
+| Other sites compete and each flat falls by £15,000 | £100,000 | £4,000 | £2,000 |
+
+The charge collects most when buyers of the flats gain least. Where competition passes the saving on, there is little extra rent to share and little need to share it. The town does not have to predict which will happen, provided it revalues the site.
+
+The charge does not make the 20 flats cheaper. If the land could otherwise fetch £1.4 million, builders who expect to pay half the rent would offer £700,000 and the flats would still sell for £250,000. [Allowing or connecting more homes](../problems-with-current-land-arrangements/what-keeps-people-out-of-a-neighbourhood.md) lowers their price. [The receipts](../policy-design-and-transition/who-benefits-from-the-revenue.md) can reach people whose earnings fell, including those who never live by the station.
 
 ## Can the same household still buy?
 
@@ -30,7 +51,9 @@ For a workshop the benefit could take a different form. Suppose cheaper fit-out 
 
 ## What could P = NP change for this plot?
 
-A practical advance following [P = NP](https://www.claymath.org/millennium/p-vs-np/) might help a team find designs that use less steel. Separately, lenders could lose confidence in the digital records of a transfer. [Resolving the mathematical question](https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf#page=91) would leave the scale and timing of both effects open.
+[P versus NP](https://www.claymath.org/millennium/p-vs-np/) is an unsolved question in mathematics. It asks whether every problem whose answer is quick to check is also quick to solve. If the two turned out to be equal and someone found a practical method, it could help a team find designs that use less steel. It could also [break the codes that protect digital records](https://www.claymath.org/wp-content/uploads/2022/06/pvsnp.pdf#page=6), including the signatures on a transfer of land.
+
+Superintelligence might find such a method if one exists. The example matters for land because it pulls in two directions: building gets cheaper while ownership becomes harder to prove. A mathematical proof alone would leave the scale and timing of both effects open.
 
 Keep the 20 flats and £5 million in receipts. Suppose delays, an independent check of title and a guarantee together add £250,000 when the transfer is disputed. These are illustrative costs for the whole development.
 

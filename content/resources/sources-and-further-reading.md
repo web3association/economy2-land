@@ -1,6 +1,6 @@
 # Sources and further reading
 
-This appendix collects background reading, supporting research, practical references and competing arguments. The first ten cover the argument, its strongest objections and the practical obstacles. The [evidence register](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
+This appendix collects background reading, supporting research, practical references and competing arguments. The first ten cover the argument, its strongest objections and the practical obstacles. The [evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
 
 ## Core reading
 
@@ -109,6 +109,10 @@ A central-bank primer on the theory, the Pennsylvania history and the studies me
 
 Model-based comparison ranking stamp duty on property transfers among the least efficient major taxes and a broad-based land tax as the most efficient. Results depend on the model's assumptions, including foreign ownership of land.
 
+[**Policies and Mechanisms on Land Value Capture: Taiwan Case Study**](https://www.lincolninst.edu/app/uploads/2024/04/144_lamtsui98.pdf) **(1998), Alven H.S. Lam and Steve Wei-cho Tsui**
+
+Compares Taiwan's annual land value tax with its tax on gains at sale. Useful for the gap between the rates in law and the share of land value collected. A Lincoln Institute working paper with data up to the mid-1990s, so check current rates with [the local tax authority](https://tytax.tycg.gov.tw/en/cp.aspx?n=4794).
+
 ## Land values, housing, credit and local examples
 
 [**Rethinking the Economics of Land and Housing**](https://www.bloomsbury.com/us/rethinking-the-economics-of-land-and-housing-9781350374270/) **(2017), Josh Ryan-Collins, Toby Lloyd and Laurie Macfarlane**
@@ -118,6 +122,10 @@ Broadens the problem statement to ownership, mortgage credit, financialisation a
 [**Land and Credit**](https://www.nber.org/papers/w21192) **(2015), Joseph E. Stiglitz**
 
 Models linking land prices, finance and wealth distribution. The models explain how lending can influence the distribution of wealth. An NBER working paper.
+
+[**Availability, Affordability and Volatility: the case of Hong Kong Housing Market**](https://mpra.ub.uni-muenchen.de/58770/) **(2014), Charles Ka Yui Leung and Edward Chi Ho Tang**
+
+Tests whether government land sales help to predict house prices and completions, for readers concerned that a public landlord might profit from scarcity.
 
 [**Metropolitan Land Values**](https://doi.org/10.1162/rest_a_00710) **(2018), David Albouy, Gabriel Ehrlich and Minchul Shin**
 
@@ -254,6 +262,10 @@ A cross-country ranking of tax types by their effect on growth, placing recurren
 [**A Tax on Land Value Is Neutral**](https://doi.org/10.1086/NTJ41862425) **(1982), T. Nicolaus Tideman**
 
 Part of the technical debate on whether a land tax changes the timing of development, published in the National Tax Journal. Richard Arnott's [Neutral Property Taxation](https://www.nber.org/papers/w8913) (2002), an NBER working paper, continues it. The answer depends on how site value is defined after development.
+
+[**Artificial Intelligence and Its Implications for Income Distribution and Unemployment**](https://nber.org/papers/w24174) **(2019), Anton Korinek and Joseph E. Stiglitz**
+
+A model of who gains when machines can replace labour. It explains why the return can move to factors that cannot be reproduced, such as land, and why a tax on that return could compensate workers. These are theoretical results. [The published chapter](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Joseph_Stiglitz/The%20Economics%20of%20Artificial%20Intelligence%20-%20Chapter%2014_0.pdf) is free to read.
 
 ## Alternatives, critiques and wider debates
 

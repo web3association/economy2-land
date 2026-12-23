@@ -58,7 +58,7 @@ A [later Urban Institute study of applicants](https://www.urban.org/sites/defaul
 
 ## Who gets in?
 
-Suppose the second family needs to live close to a child they care for. They can pay £190,000. A family that has waited longer can pay the full £195,000 and has a secure home elsewhere. With £5,000 available, giving priority to the care need makes the first move possible. Giving priority to time on the list honours an earlier expectation and saves the £5,000 for another household. Without the extra help, placing the first family at the top of the list still leaves them unable to buy.
+Suppose a parent needs to live close to a child they care for and can pay £190,000. A family that has waited longer can pay the full £195,000 and has a secure home elsewhere. With £5,000 available, giving priority to the care need makes the parent's move possible. Giving priority to time on the list honours an earlier expectation and saves the £5,000 for another household. Without the extra help, placing the parent at the top of the list still leaves them unable to buy.
 
 Where the aim is to prevent serious harm, give priority to documented need and allow applicants to establish it in more than one way. Use a published waiting rule or a ballot among equivalent claims. A waiting rule favours people who knew about the programme early. A ballot gives a newcomer a chance but can leave someone waiting indefinitely. Check the outcomes for applicants who decline an offer because they cannot afford it.
 

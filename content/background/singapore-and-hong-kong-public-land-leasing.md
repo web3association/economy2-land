@@ -32,6 +32,14 @@ Retaining public title does not automatically ensure ongoing public collection o
 
 These are complete land, housing and fiscal systems. Their growth or affordability outcomes cannot be attributed to public title alone, or transferred directly to an annual tax on privately held sites.
 
+## Could a government gain from keeping land scarce?
+
+A public body that lives on site rent has a reason to want rent to be high. Suppose a town can lease 10 sites at £12,000 a year each, or 20 at £5,000 because the extra sites bring rents down. Releasing all 20 cuts its income from £120,000 to £100,000, even though twice as many people gain a place at less than half the rent. The same conflict can affect a land value tax when one authority grants permission to build and also receives the money.
+
+Hong Kong is the usual example, and its evidence is mixed. Payments for land provided 15.7% of government revenue in 2012–13, and critics blamed a policy of high land prices for expensive homes. [Leung and Tang](https://mpra.ub.uni-muenchen.de/58770/) found that government land sales did not help predict later house prices or completed homes, while accepting that too few homes might still be built. [An earlier study by Tse](https://econpapers.repec.org/RePEc:sae:urbstu:v:35:y:1998:i:8:p:1377-1392) concluded that the government acted to maximise land revenue but found no causal link from the supply of land to house prices. Neither result shows that the motive is harmless elsewhere.
+
+Keep the decision apart from the money. Publish how many sites will be released and why, let an independent body review refusals and avoid giving the receipts to the department that decides. Judge a release by the access people gain. A town that opens up good alternatives may collect less rent and be doing its job well.
+
 ## Community land trusts
 
 Community land trusts can retain land while households or other occupiers hold rights to buildings and use the site through long-term leases. Resale restrictions can preserve affordability across successive occupiers.
@@ -42,7 +50,7 @@ Its lease payments need not equal full market site rent. It is a tenure and affo
 
 ## Development and infrastructure value capture
 
-Charges connected to permissions, development or infrastructure can collect part of a specific gain. Their timing differs from an annual charge on the continuing value of all covered sites.
+Charges connected to permissions, development or infrastructure can collect part of a specific gain. [A tax on the gain at sale](../the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md#why-not-wait-and-tax-the-gain-on-sale) waits until the owner has received it. Their timing differs from an annual charge on the continuing value of all covered sites.
 
 The [OECD and Lincoln Institute compendium](https://www.oecd.org/en/publications/global-compendium-of-land-value-capture-policies_4f9559ee-en.html) compares these instruments. Upfront charges can fund investment but may also affect project finance and the timing of development. Their effects depend on the base, trigger and surrounding rules.
 
@@ -66,6 +74,7 @@ The strongest case is a transferable commercial right whose present holder can b
 | Public land leasing                         | Public body retains title and leaseholder has defined use rights | Rent, premium or both                                  | Lease security, review of rents and treatment of improvements |
 | Community land trust                        | Trust retains land within its portfolio                       | Lease and resale arrangements                          | Stewardship, affordability and the cost of expanding coverage |
 | Infrastructure or development value capture | Depends on the instrument                                     | Charge linked to investment, permission or development | Attribution of gains, timing and project finance              |
+| Tax on gains at sale                        | Existing land interest usually continues                      | Charge on the increase in value at transfer            | Owners who hold on to avoid the bill, and rent that goes untaxed |
 | Harberger arrangement                       | Holder must accept sale at the declared value                 | Recurring charge on self-assessment                    | Forced sale and investment incentives                         |
 
 These arrangements can be compared against [the objectives for reform](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md). Useful criteria include security of occupation, treatment of improvements, public revenue, financing, administration, accountability and transition. A mechanism that works well on newly acquired public land may be harder to apply to established private interests.

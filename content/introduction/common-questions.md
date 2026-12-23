@@ -1,12 +1,12 @@
 ---
-description: "Find out who pays, who can stay and what a site charge can change for the next buyer or tenant."
+description: "Find out who pays, who can stay and what a land value tax can change for the next buyer or tenant."
 ---
 
 # Common questions
 
 ## Must the community own all the land to share its value?
 
-No. A recurring contribution can share income while the title stays with an owner. A community might still [retain an important site](../choosing-land-arrangements/sell-a-site-or-lease-it.md) to guarantee public access or [protect an affordable home through resale](../choosing-land-arrangements/who-gets-the-next-affordable-home.md). Buying a site already privately held also means paying for the rights it carries.
+No. A land value tax can share income while the title stays with an owner. A community might still [retain an important site](../choosing-land-arrangements/sell-a-site-or-lease-it.md) to guarantee public access or [protect an affordable home through resale](../choosing-land-arrangements/who-gets-the-next-affordable-home.md). Buying a site already privately held also means paying for the rights it carries.
 
 ## Does an empty site mean land is being wasted?
 
@@ -20,11 +20,7 @@ It can collect a share of location value for public use. If it replaces a charge
 
 An annual site bill payable either way can make the owner more willing to sell. It leaves the extra earnings from building unchanged if the bill stays the same. Removing a tax on the new building or [ending a surcharge once work begins](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) changes the comparison directly.
 
-## Would a charge on idle money make homes cheaper?
-
-A saver might finance a new home, buy an existing one or lend to someone bidding for it. Only the first directly finances more space. [Follow the next payment](../problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability.md#what-changes-when-holding-money-costs-something) and check the deposit, repayments and site bill. A town can share rent and secure access under existing monetary arrangements.
-
-## Why keep a site charge after paying for a station?
+## Why keep a land value tax after paying for a station?
 
 The station debt can end while the location remains valuable. [Sharing that continuing advantage](../land-and-ownership/who-should-receive-site-rent.md#what-survives-once-the-station-is-paid-for) gives people excluded from the site a stake in its use. Count any public lease rent or earlier payment for the same benefit. Protect the value of buildings, genuine improvements and prior rights.
 
@@ -36,13 +32,21 @@ That depends on the budget. When receipts replace a tax, the saving first goes t
 
 The assessed value of a site, excluding buildings and qualifying improvements. It is a tax on value rather than area. See [what is taxed](../the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md).
 
+## Why not tax earnings instead?
+
+An income tax is usually cheaper to run and falls when earnings fall. It also takes part of the reward for every extra hour of work and, if it covers only wages, collects nothing from an owner who lives on site rent. [Compare the two on the same services](../choosing-a-reform/should-the-town-change-its-tax.md#what-if-the-money-came-from-earnings-instead).
+
+## Why not wait and tax the gain when a site is sold?
+
+The seller has the money at that point, which makes the bill easier to pay. An owner who never sells pays nothing, and one who might sell has a reason to hold on. [Taiwan's experience](../the-land-value-tax-mechanism/what-is-taxed-land-buildings-and-split-rates.md#why-not-wait-and-tax-the-gain-on-sale) shows that such a tax can raise large sums and still miss most of the gain.
+
 ## Is it another tax on my home?
 
 It applies to the land under a home. Whether the total bill rises depends on the rate, relief and taxes replaced. See [the budget choices](../policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md).
 
 ## Would a land value tax stop one owner buying up the neighbourhood?
 
-It can reduce the income the owner keeps and the price a newcomer has to pay. If both fall by half, the remaining rent still buys [just as many sites](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). Collecting all the rent removes that source of funds. A buyer with income from elsewhere can still acquire the next plot, and someone who controls the only road can still refuse access.
+It can reduce the income the owner keeps and the price a newcomer has to pay. If both fall by half, the remaining rent still buys [just as many sites](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). An owner who also spends some of the rent falls behind as [the town collects more of it](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#how-much-rent-would-stop-the-expansion), and collecting all of it removes that source of funds. Sharing the receipts helps newcomers catch up. A buyer with income from elsewhere can still acquire the next plot, and someone who controls the only road can still refuse access.
 
 ## Would most homeowners pay more or less?
 
@@ -58,11 +62,11 @@ A recurring charge need not transfer title or remove ordinary use rights. Paymen
 
 ## Will landlords pass it to tenants?
 
-A higher owner cost does not automatically change what tenants will pay. The standard fixed-supply model places the burden on the landowner, but rent rules, contracts and the wider fiscal package can affect outcomes. See [who pays](../the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants.md) and [the Danish evidence](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md).
+A higher owner cost does not automatically change what tenants will pay. The standard fixed-supply model places the burden on the landowner, but rent rules, contracts and the wider fiscal package can affect outcomes. The authors of one Danish study conclude that tenants bear part of the tax there, without direct evidence on rents. See [who pays](../the-land-value-tax-mechanism/who-pays-owners-buyers-and-tenants.md) and [the Danish evidence](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md).
 
 ## What if two people claim the same home?
 
-Preserve access and urgent repairs while an independent reviewer [hears the competing claims](../superintelligence-and-land/checking-an-assessment.md#who-can-stay-while-ownership-is-disputed). A reliable estimate of rent cannot tell a tenant whom to pay. If the problem arose from a disputed digital transfer, establish what each person authorised and whether a payment already made discharges the bill. [A guarantee](../superintelligence-and-land/who-gains-from-cheaper-building.md#who-benefits-if-the-town-guarantees-the-transfer) can cover a financial loss while leaving the right to stay unresolved.
+Whoever lives there keeps access and urgent repairs while an independent reviewer [hears the competing claims](../superintelligence-and-land/checking-an-assessment.md#who-can-stay-while-ownership-is-disputed). A valuation cannot settle who holds the right. [A disputed sale](../land-and-ownership/when-the-register-misses-a-right.md#what-if-the-register-shows-a-sale-the-owner-disputes) needs evidence of what each person agreed to, beyond what the register shows.
 
 ## What if my assessment rises but my income does not?
 
@@ -70,7 +74,7 @@ A higher assessment need not mean a higher bill. If every site rises together an
 
 ## If land prices fall, why would building increase?
 
-The return to a building and the price of acquiring a site are different. Removing a building tax can improve investment incentives while future land charges reduce the private land price. Actual construction still needs demand, permission and finance. See [investment incentives](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md).
+The return to a building and the price of acquiring a site are different. Removing a building tax can improve investment incentives while future tax bills reduce the price of land. Actual construction still needs demand, permission and finance. See [investment incentives](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md).
 
 ## Can land be valued separately?
 
@@ -79,6 +83,10 @@ Operating systems do so, using sales, representative sites, models and professio
 ## What about farms and conservation?
 
 A protected field cannot command the rent of a site ready for homes. Exclude the farmer's drainage and equipment, then assess the uses actually available. If building is feasible but the field protects neighbours from flooding, [compare the homes with the protection lost](../policy-design-and-transition/agriculture-conservation-and-restricted-uses.md). A concession for token farming may secure neither.
+
+## Would the council gain from keeping homes scarce?
+
+It could. Scarce sites earn more rent, so an authority that both collects the money and grants permission to build has a conflict of interest. [Keep the two decisions apart](../background/singapore-and-hong-kong-public-land-leasing.md#could-a-government-gain-from-keeping-land-scarce), publish how many sites will be released and judge the authority by the access people gain.
 
 ## Did some places abandon land-based taxation?
 
@@ -94,4 +102,4 @@ Stop enforcement if a resident could lose a home before an appeal is heard. Reco
 
 ## As superintelligence makes design and building cheaper, who receives the saving on a new home?
 
-With room to build, competing suppliers can pass savings to occupants. With fixed building rights, higher bids for [the remaining sites](../superintelligence-and-land/who-gains-from-cheaper-building.md) can pass them to landowners. A family can also face a lower price and [still lose the ability to buy](../superintelligence-and-land/who-gains-from-cheaper-building.md#can-the-same-household-still-buy) if its earnings fall further.
+With room to build, competing suppliers can pass savings to occupants. With fixed building rights, higher bids for [the remaining sites](../superintelligence-and-land/who-gains-from-cheaper-building.md) can pass them to landowners. [A land value tax](../superintelligence-and-land/who-gains-from-cheaper-building.md#what-would-a-land-value-tax-share) then shares part of that gain. A family can also face a lower price and [still lose the ability to buy](../superintelligence-and-land/who-gains-from-cheaper-building.md#can-the-same-household-still-buy) if its earnings fall further.

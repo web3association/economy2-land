@@ -18,7 +18,9 @@ For example, a [2005 account of a second study](https://www.london-se1.co.uk/new
 
 For a different set of eight prospective schemes, a [2017 report for Transport for London and the Greater London Authority](https://www.london.gov.uk/sites/default/files/land_value_capture_executive_summary_transport_for_london.pdf) put the cost at about £36 billion and the potential increase in land values at £87 billion. The team modelled a charge tied to improved transport access that could yield £13 billion to £28 billion. These were projections in present values over 30 years.
 
-Even the higher estimate for that charge left £8 billion to find. A project could raise location values by more than twice its cost and still need other funding. Whether it is worth building also depends on travel benefits, environmental effects and the alternatives.
+Even the higher estimate for that charge left £8 billion to find. The report added about £6 billion from growth in stamp duty, £7 billion from growth in business rates and £3 billion from auctioning development rights. Together the four sources could raise about £29 billion to £44 billion, from £7 billion short of the cost to £8 billion above it. About £13 billion of that is growth in existing taxes, so a town would need to check that it was not already promised to other services.
+
+A project could raise location values by more than twice its cost and still need other funding. Whether it is worth building also depends on travel benefits, environmental effects and the alternatives.
 
 To turn an estimated uplift into a funding plan, deduct any loss at displaced stops and identify the payments already due from those sites. [The station budget](../choosing-land-arrangements/paying-for-a-new-station.md) shows what remains if the trains arrive late.
 

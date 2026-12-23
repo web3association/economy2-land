@@ -28,7 +28,7 @@ These definitions describe how terms are used in this documentation. Legal and a
 | Land readjustment | Combining and rearranging plots for services or development, then returning agreed shares to the right holders. |
 | Land value capture     | An umbrella term for mechanisms collecting value associated with land, infrastructure or development opportunities. The instruments are not interchangeable.                 |
 | Land value return      | A contemporary term emphasising collection of location value for public benefit. It does not by itself specify the legal instrument, rate or use of revenue.                 |
-| Land value tax         | A recurring tax on assessed site value, excluding buildings and other qualifying improvements from that tax base.                                                            |
+| Land value tax         | A recurring tax on assessed site value, excluding buildings and other qualifying improvements from that tax base. The amount due on one site is its site bill.                                                            |
 | Liability              | The legal obligation to pay. It is separate from the question of who ultimately bears the economic burden.                                                                   |
 | Limited-equity cooperative | A housing cooperative that limits what a departing member can receive for their share to preserve affordability for later members. |
 | Location value         | Value associated with access to a particular place, including surrounding activity, services, infrastructure and natural characteristics.                                    |

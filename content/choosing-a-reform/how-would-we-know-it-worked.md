@@ -43,7 +43,7 @@ Imagine the town has £100,000 in reserve. A weak market would require £70,000 
 
 Model the dates on which each payment can be demanded. Count only cash and credit that remain available under those conditions. Secure another £15,000 before making both promises, reduce the proposed commitments or postpone one. A town that has already guaranteed the right to sell back must honour existing claims.
 
-If the reserve itself carries a 5% annual holding charge, £100,000 set aside a year earlier leaves £95,000 without replenishment. The gap is then £20,000. A term investment promising £100,000 next month can leave the full £115,000 unfunded today if it cannot be sold or borrowed against. Cost each way of keeping funds available. Do the same for the existing service as well as the replacement.
+A term investment promising £100,000 next month can leave the full £115,000 unfunded today if it cannot be sold or borrowed against. Cost each way of keeping funds available. Do the same for the existing service as well as the replacement.
 
 ## Which decisions need a trial?
 

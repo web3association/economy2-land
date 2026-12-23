@@ -1,7 +1,7 @@
 ---
 description: >-
   How rising land prices and mortgage lending reinforce each other in credit
-  cycles and how a recurring land charge interacts with financial stability.
+  cycles and how a land value tax interacts with financial stability.
 ---
 
 # Land, mortgage credit and economic instability

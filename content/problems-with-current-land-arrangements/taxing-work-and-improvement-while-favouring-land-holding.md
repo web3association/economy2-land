@@ -27,7 +27,7 @@ How much land is held back for this reason is disputed. In England, the [Letwin 
 
 ## Compare building now with waiting
 
-Consider an owner who can build today or next year and keep the site in either case. Both choices receive any general rise in the site's value and both incur the same annual site charge. Those amounts cancel when comparing the two choices. Completing today earns a year's use and may incur a building tax sooner. Waiting postpones the outlay and preserves the option of a different design if demand changes.
+Consider an owner who can build today or next year and keep the site in either case. Both choices receive any general rise in the site's value and both incur the same annual site bill. Those amounts cancel when comparing the two choices. Completing today earns a year's use and may incur a building tax sooner. Waiting postpones the outlay and preserves the option of a different design if demand changes.
 
 An owner who can sell now faces a different comparison. A new recurring bill can make holding difficult, yet buyers may also reduce what they offer. Work through the [return to a project](what-keeps-people-out-of-a-neighbourhood.md) separately from the owner's ability to finance the wait. If one owner controls the only route, [a sale can leave the obstacle intact](../choosing-land-arrangements/when-one-owner-can-block-a-town.md).
 
@@ -35,9 +35,9 @@ An owner who can sell now faces a different comparison. A new recurring bill can
 
 Suppose an owner could sell an empty plot for £100,000 today or keep it for a year and sell for an expected £104,000, after allowing for any effect of future bills on the offers. Ignore other costs and compare end-of-year amounts. Keeping the plot brings no income this year. If the owner can sell and finish the year with £102,000 elsewhere, a site bill above £2,000 tips the choice towards sale.
 
-Change just the alternative. Suppose the sale proceeds would have to stay in a payment account for a year, with a 5% charge on balances, called demurrage. The owner would finish with £95,000. Even a £7,000 site bill leaves an expected £97,000 from waiting. In practice the owner could use the money, invest or lend. A reliable offer of £99,000 at year end would bring the threshold back to £5,000. The relevant comparison is the best available use of the proceeds with comparable risk, including the value of having funds available sooner.
+Change just the alternative. If the best use of the proceeds would leave the owner with £99,000 at the end of the year, the site bill has to exceed £5,000 before selling looks better. The relevant comparison is the best available use of the money with comparable risk, including the value of having it sooner. [A charge on idle money](land-mortgage-credit-and-economic-instability.md#what-changes-when-holding-money-costs-something) is one thing that could change it.
 
-These are choices at given offers. A price paid by the next buyer also responds to both policies. If several savers prefer sites to cash, today's offer could rise. If buyers expect larger future bills it could fall. Check [how the two changes interact](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#when-does-a-lower-return-offset-the-charge) before predicting a sale. The bill still cancels when comparing two uses by the same continuing holder.
+These are choices at given offers. The price paid by the next buyer also responds. If several savers prefer sites to cash, today's offer could rise. If buyers expect larger future bills it could fall. Check [how the two changes interact](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#when-does-a-lower-return-offset-the-charge) before predicting a sale. The bill still cancels when comparing two uses by the same continuing holder.
 
 ## Taxes on earnings and enterprise
 
@@ -53,7 +53,7 @@ An owner compares a project's expected benefits with construction, finance, main
 
 An equally valuable empty site no longer receives a lower bill because it lacks a building. Its charge follows the site's value, not the amount already constructed. An owner can develop, lease, transfer or continue holding it.
 
-[Tideman](https://doi.org/10.1086/NTJ41862425) and [Arnott](https://www.nber.org/papers/w8913) examine how the valuation rule affects development incentives. A charge that ends as soon as work starts creates a further incentive. [The Finnish and French comparisons](when-should-an-empty-site-cost-more.md) show why evidence about development or vacancy charges needs to be distinguished from a uniform site tax.
+[Tideman](https://doi.org/10.1086/NTJ41862425) and [Arnott](https://www.nber.org/papers/w8913) examine how the valuation rule affects development incentives. A charge that ends as soon as work starts creates a further incentive. [The Finnish and French comparisons](when-should-an-empty-site-cost-more.md) show why evidence about development or vacancy charges needs to be distinguished from a uniform land value tax.
 
 This does not prescribe one use everywhere. Conservation, recreation, farming and infrastructure can also be appropriate, and genuine restrictions must be reflected in the assessment.
 

@@ -44,7 +44,7 @@ A shared right can be just as important as an individual title. A family that lo
 
 ## What reform should preserve
 
-A recurring land charge can leave title and day-to-day use with the existing holder, changing only the public contribution. Secure possession and private retention of all location rent are separable choices.
+A land value tax can leave title and day-to-day use with the existing holder, changing only the public contribution. Secure possession and private retention of all location rent are separable choices.
 
 The objective is dependable access and rewards for useful work alongside a fair contribution from valuable locations. That needs predictable rules, defensible assessments, accessible appeals and safeguards against avoidable hardship. Formal title also leaves customary, collective and restitution claims to be resolved separately.
 

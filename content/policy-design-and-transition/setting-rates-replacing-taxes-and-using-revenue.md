@@ -30,6 +30,8 @@ Start with a simple calculation for one year.
 
 `annual rate = target revenue ÷ covered assessed land value`
 
+This formula suits a modest charge on sale value. Where the town intends to collect a large share of site rent, [set the rate on annual rent instead](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#which-base-should-a-town-use). Report the share of rent collected in either case.
+
 Then account for exemptions, relief, collection losses and administration. If the assessment is a post-tax sale value, the charge can change the denominator, as the [rate definitions](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md) explain.
 
 Suppose a tax due to be abolished brings in £21,000 and costs £400 a year to run. That leaves £20,600 for services. Its replacement costs £700. The town expects to collect 95% of the amount due after granting £500 of relief across the town. To preserve services it needs £21,300 in cash.
@@ -49,6 +51,8 @@ A town charging rent on its own plot, a tax on other sites and a [station contri
 ## Plan for changing values
 
 A location cannot move, but its value can change with demand, interest rates and permissions. With a fixed rate, receipts change with the base. With a fixed revenue target, the rate adjusts instead. Averaging and reserves can moderate fluctuations, so stress-test the base, collection and relief, and state how shortfalls would be handled.
+
+Receipts also rise when good sites are scarce. An authority that sets planning rules and spends the money should [keep those decisions apart](../background/singapore-and-hong-kong-public-land-leasing.md#could-a-government-gain-from-keeping-land-scarce).
 
 ## Keep the single-tax question separate
 

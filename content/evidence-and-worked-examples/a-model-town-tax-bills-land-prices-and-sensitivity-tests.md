@@ -10,15 +10,15 @@ All figures are illustrative. The model is a tool for reasoning, not evidence of
 
 ## The fixed-revenue comparison
 
-Each site initially has £300,000 of assessed land. The buildings are assessed at £300,000, £900,000 and zero respectively. A 1 per cent combined property tax collects £21,000.
+Each site initially has £300,000 of assessed land. The buildings are assessed at £300,000, £900,000 and zero respectively. A 1% combined property tax collects £21,000.
 
-Replacing it using the initial £900,000 land base requires a rate of 2⅓ per cent. Each site pays £7,000. The home pays £1,000 more, the apartment property £5,000 less and the empty plot £4,000 more.
+Replacing it using the initial £900,000 land base requires a rate of 2⅓%. Each site pays £7,000. The home pays £1,000 more, the apartment property £5,000 less and the empty plot £4,000 more.
 
 ## Vary the relative site values
 
 Now suppose the sites are assessed at £240,000, £360,000 and £300,000 while the total land base remains £900,000. The target stays at £21,000, so each property's share of the total value determines its share of the bill.
 
-| Property           | Assessed site value | Annual land bill |
+| Property           | Assessed site value | Annual site bill |
 | ------------------ | ------------------: | ---------------: |
 | Home               |            £240,000 |           £5,600 |
 | Apartment building |            £360,000 |           £8,400 |
@@ -29,19 +29,19 @@ This changes the allocation compared with the equal-site version. Holding the or
 
 ## Vary the budget rule
 
-If all land assessments fell by 20 per cent, a fixed rate of 2⅓ per cent would collect £16,800 from a £720,000 base. A fixed-revenue policy would instead require a rate of approximately 2.917 per cent to retain £21,000.
+If all land assessments fell by 20%, a fixed rate of 2⅓% would collect £16,800 from a £720,000 base. A fixed-revenue policy would instead require a rate of approximately 2.917% to retain £21,000.
 
 The two policies respond differently to market conditions. Neither result demonstrates how the land market would actually adjust to the tax.
 
 ## Examine sale-price adjustment separately
 
-In a simplified model, assume a fixed annual site rent of £12,000, a 4 per cent discount rate, no growth and no other costs. Without tax, capital value is £12,000 ÷ 0.04 = £300,000.
+In a simplified model, assume a fixed annual site rent of £12,000, a 4% discount rate, no growth and no other costs. Without tax, capital value is £12,000 ÷ 0.04 = £300,000.
 
 Let _t_ be the annual tax rate on the adjusted sale value _P_. Rent covers the buyer's return and the tax together.
 
 `P = annual site rent ÷ (discount rate + t)`
 
-At a 1 per cent tax rate, the value becomes £240,000 and the annual tax is £2,400. Applying 1 per cent to the original £300,000 would ignore the model's price adjustment.
+At a 1% tax rate, the value becomes £240,000 and the annual tax is £2,400. Applying 1% to the original £300,000 would ignore the model's price adjustment.
 
 That calculation adds a tax. The three-site town is replacing one, so the starting £300,000 per site may already reflect the old charge. To see the difference, take the following illustrative assumptions.
 
@@ -81,7 +81,7 @@ Now compare [relief and collection losses](../policy-design-and-transition/setti
 
 ## Following four households through one reform
 
-Now take a larger town, separate from the three-site example above. It replaces its 1 per cent tax on combined property value with a land-only tax raising the same total. Across this town, land makes up half of all assessed value, so the land rate needed is 2 per cent. Assume collection and administration cost the same and the town keeps services unchanged. The four properties below illustrate different positions within the larger town. They are a sample, so their gains and losses need not sum to zero.
+Now take a larger town, separate from the three-site example above. It replaces its 1% tax on combined property value with a land value tax raising the same total. Across this town, land makes up half of all assessed value, so the land rate needed is 2%. Assume collection and administration cost the same and the town keeps services unchanged. The four properties below illustrate different positions within the larger town. They are a sample, so their gains and losses need not sum to zero.
 
 | Property                       | Land value | Building value | Old tax (1% of total) | New tax (2% of land) |  Change |
 | ------------------------------ | ---------: | -------------: | --------------------: | -------------------: | ------: |

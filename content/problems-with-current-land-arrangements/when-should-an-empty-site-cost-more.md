@@ -21,7 +21,7 @@ For this illustration, treat each rule as a separate change to the present one. 
 | Charge £2,000 only while the plot remains undeveloped | −£1,000 | +£2,000 | +£1,000 |
 | Make the owner pay £2,000 less for a connection each year | −£1,000 | +£2,000 | +£1,000 |
 
-A general site charge can make it harder to finance the wait or encourage a sale. A charge that ends on development changes the owner's calculation even with ample finance. Sharing the cost of a connection can do the same, with a different bill for someone else.
+A land value tax can make it harder to finance the wait or encourage a sale. A charge that ends on development changes the owner's calculation even with ample finance. Sharing the cost of a connection can do the same, with a different bill for someone else.
 
 These comparisons isolate the incentive. [Balance the town budget](../choosing-a-reform/should-the-town-change-its-tax.md) before choosing. If every owner builds, the surcharge brings in nothing. If a second builder pays half the connection cost, check that the second project can afford it. If an exemption requires only a token building, the owner may put up a shed and leave a good site unavailable for years.
 
@@ -37,7 +37,7 @@ Now suppose the flat needs major repairs. Charging extra could consume the money
 
 ## What has happened in practice?
 
-[Teemu Lyytikäinen's Finnish study](https://www.sciencedirect.com/science/article/pii/S0094119009000114) compares municipalities that introduced an extra charge on undeveloped residential land with others that retained their previous rates. It estimates an increase of about 12% in single-family housing starts where the extra charge applied. The municipalities chose whether to adopt it. Compare their underlying demand for homes and ask how many starts were brought forward, what was eventually built and how densely the land was used. The incentive disappeared on development. A uniform site tax leaves that particular incentive absent.
+[Teemu Lyytikäinen's Finnish study](https://www.sciencedirect.com/science/article/pii/S0094119009000114) compares municipalities that introduced an extra charge on undeveloped residential land with others that retained their previous rates. It estimates an increase of about 12% in single-family housing starts where the extra charge applied. The municipalities chose whether to adopt it. Compare their underlying demand for homes and ask how many starts were brought forward, what was eventually built and how densely the land was used. The incentive disappeared on development. A uniform land value tax leaves that particular incentive absent.
 
 [Mariona Segú's study of France](https://www.sciencedirect.com/science/article/pii/S0047272719301409) compared changes in vacancy in taxed municipalities with changes in similar untaxed ones around the introduction of a tax in 1999. It estimates a reduction of about 0.8 percentage points in the vacancy rate between 1997 and 2001, around 13% of the starting rate. That comparison concerns existing housing. It would be a mistake to combine the two percentages or to treat either as an estimate of how much rents would fall.
 

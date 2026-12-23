@@ -44,7 +44,7 @@ A [September 2025 study by Greenaway-McGrevy](https://www.auckland.ac.nz/assets/
 
 Permits can lapse, a new block can displace existing homes and construction can take years. Did the family actually face a lower rent? [Greenaway-McGrevy and So](https://onlinelibrary.wiley.com/doi/full/10.1111/ecin.70075) compared rents for new tenancies with those in a weighted combination of other New Zealand urban areas. Rents rose in Auckland but more slowly than in the comparison. The authors' preferred estimate puts them 23% below where they would have been in 2024 without the reform.
 
-In [Table 1](https://onlinelibrary.wiley.com/doi/full/10.1111/ecin.70075), Rotorua accounts for 74.1% of the initial comparison. Leaving it out reduced the estimated gap from 26.3% to 23%. The difference survived that test. Changes in demand peculiar to Auckland could still affect the comparison. All three studies examine the same reform and share an author. They strengthen the case for trying broader permissions where rules restrict supply, but provide no forecast that another town will achieve the same saving.
+In [Table 1](https://onlinelibrary.wiley.com/doi/full/10.1111/ecin.70075), Rotorua accounts for 74.1% of the initial comparison. Leaving it out reduced the estimated gap from 26.3% to 23%. The authors prefer that lower figure because it is the more cautious. The difference survived the test. Changes in demand peculiar to Auckland could still affect the comparison. All three studies examine the same reform and share an author. They strengthen the case for trying broader permissions where rules restrict supply, but provide no forecast that another town will achieve the same saving.
 
 ## Would helping the family borrow be quicker?
 

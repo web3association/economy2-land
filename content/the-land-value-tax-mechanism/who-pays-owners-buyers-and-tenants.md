@@ -26,7 +26,7 @@ A landlord can ask for more rent. Whether tenants will pay depends on their alte
 
 Suppose a landlord can let a shop for £20,000 a year. A demand for £21,000 would leave it empty. The town adds a £1,000 annual site bill payable even when vacant. Taking £20,000 now leaves the landlord £19,000. Holding out for £21,000 and finding nobody leaves a £1,000 loss. The advantage of accepting the available offer stays at £20,000. If tenants would have paid £21,000 anyway, the landlord already had a reason to ask.
 
-That is the fixed-supply argument. It assumes the same space is offered, tenants' alternatives and budgets stay the same and the site charge applies whatever the letting decision. The physical area alone cannot establish that these conditions hold. If owners can avoid the charge by taking a property out of rental use, for example, the remaining tenants may have fewer options.
+That is the fixed-supply argument. It assumes the same space is offered, tenants' alternatives and budgets stay the same and the site bill applies whatever the letting decision. The physical area alone cannot establish that these conditions hold. If owners can avoid the charge by taking a property out of rental use, for example, the remaining tenants may have fewer options.
 
 A building tax differs because it can discourage supplying additional space. Removing it can improve construction incentives, with possible effects on rents over time where development is feasible.
 
@@ -44,4 +44,4 @@ Spending the receipts on better transport or lower taxes can increase demand for
 
 Analyse existing owners, future buyers and tenants separately, test more than one price-adjustment scenario and measure rents independently of sale prices.
 
-The [Danish studies](denmark-conflicting-evidence-on-incidence-and-capitalisation.md) reach conflicting estimates of the price response. [Transition protections](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) address debt and cash flow, and [common questions](../introduction/common-questions.md) give shorter answers.
+The [Danish studies](denmark-conflicting-evidence-on-incidence-and-capitalisation.md) reach conflicting estimates of the price response. The authors of the later one conclude that [tenants and future buyers share the burden](denmark-conflicting-evidence-on-incidence-and-capitalisation.md#who-owned-homes-afterwards), although they had no direct evidence on rents. Plan for that possibility: check what tenants pay before and after, and keep part of the receipts available to protect those with low incomes. [Transition protections](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) address debt and cash flow, and [common questions](../introduction/common-questions.md) give shorter answers.

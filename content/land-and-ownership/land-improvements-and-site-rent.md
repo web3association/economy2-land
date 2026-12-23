@@ -18,7 +18,7 @@ A site offers a particular position in relation to jobs, customers, transport an
 
 ## The location part of rent
 
-Take two identical shops. Their annual rents are £36,000 beside a station and £26,000 on a quieter road. Suppose £20,000 a year in each case would cover the building, including upkeep, replacement, services and a normal return on the investment. Assume the shops could both be let on these terms today and there are no land charges.
+Take two identical shops. Their annual rents are £36,000 beside a station and £26,000 on a quieter road. Suppose £20,000 a year in each case would cover the building, including upkeep, replacement, services and a normal return on the investment. Assume the shops could both be let on these terms today and there is no land value tax.
 
 That leaves **site rent** of £16,000 a year by the station and £6,000 on the quiet road. The £10,000 difference tells us how much more one location commands. Knowing that difference alone would leave us unable to say what either site was worth on its own.
 

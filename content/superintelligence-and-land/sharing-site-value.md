@@ -4,53 +4,57 @@ description: "Why sharing site rent still matters when productive systems and la
 
 # Would a land value tax still be needed?
 
-Keep a way to share the rent of scarce sites while that rent persists. An annual land tax can recover part of a gain even if the site stays empty. If the same bill falls due after building, [the incentive to wait](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) may survive. A profitable owner may still buy the whole district and pay every bill.
+Yes, for as long as scarce sites earn rent. Superintelligence can make buildings cheaper, but it cannot add sites beside the station. A land value tax shares part of that advantage every year, even if the site stays empty.
+
+It does not solve everything. If the same bill falls due before and after building, [the reason to wait](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) may survive. A profitable owner may still buy the whole district and pay every bill.
 
 ## Hold demand constant
 
-Consider the same station precinct, building rights and demand for homes under four arrangements.
+Consider the same sites around a station, with the same building rights and demand for homes, under four arrangements.
 
 | Arrangement | Where the gain goes | What can still go wrong |
 | --- | --- | --- |
 | No recurring charge | The holder keeps the location gain, subject to existing contracts | Waiting may pay better than building |
-| A recurring site charge | Part funds public services even on an empty site | A buyer with cheap finance can outbid many households |
+| A land value tax | Part funds public services even on an empty site | A buyer with cheap finance can outbid many households |
 | Public leasing | Rent returns to the community as leases reset | One firm could win many leases and tenants face renewal risk |
 | A community land trust | The trust retains land and can limit resale prices | Entry depends on allocation rules and who controls the trust |
 
-If the tax reduces purchase prices, compare the buyer's deposit and continuing bill together. Count forced moves, time to develop empty sites and rent returned to residents. Separately measure the share of titles, leases and practical access controlled by related parties. Ten companies may answer to one owner.
+If the tax lowers purchase prices, compare the buyer's deposit and yearly bill together. Count forced moves, how long empty sites take to develop and how much rent returns to residents. Measure control separately. What share of titles, leases and practical access belongs to people acting together? Ten companies may answer to one owner.
 
 ## What if the scarce asset changes?
 
-Imagine two otherwise identical plots beside a substation. One carries a transferable right to draw power. The other has no connection. If that right always travels with the site, a buyer may pay more for the land and a revaluation may share some of the premium.
+Imagine two otherwise identical plots beside a substation. One carries a right to draw power. The other has no connection. If the right always goes with the site, a buyer will pay more for that plot and a revaluation can share some of the difference.
 
-Now let the operator sell the connection separately. The plot's assessed value may fall while the same operator continues to control who can connect. Taxing bare sites more heavily will miss the separate payment. Charging for both the connection and a site assessed as though it still included the connection can count it twice.
+Now suppose the operator can sell the connection separately. The plot may be assessed at less, while the operator still decides who can connect. Taxing bare sites more heavily would miss the payment for the connection. Taxing the connection as well as a site still assessed as though it had one would count the same value twice.
 
-Identify who can exclude a rival and which right commands the extra payment. Where a scarce connection is separately transferable, compare open access, published allocation rules and competitive time-limited rights. Deduct any real cost of providing capacity before treating a payment as a return to scarcity.
+So find out who can keep a rival out and which right people are paying for. Where a scarce connection can be sold separately, compare open access, published rules for allocating it and rights that are put out to competition every few years. Part of any payment covers the real cost of providing capacity. Deduct that before treating the rest as a return to scarcity.
 
-Even buying the next plot can remain just as easy if both private rent and prices fall in proportion. [Follow the bids from a holder of 25 sites and a saver without land](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). An owner who also earns income from automated production can use those proceeds to buy land even where the town collects every pound of site rent. Check the source of funds before attributing a purchase to the return on land.
+An owner can keep buying land too. If private rent and site prices fall in proportion, [retained rent buys as many sites as before](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). Collecting more of the rent [weakens that source of funds](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#how-much-rent-would-stop-the-expansion). An owner with income from automated production can still buy sites even where the town collects every pound of site rent. Check where the money came from before blaming the return on land.
 
 ## Decide what to keep
 
-Start with independently checked assessments and predictable bills. Offer temporary relief when income falls before a review. Where idle holding falls but control continues to concentrate, compare lease limits, transparent allocation and trusts with a direct ownership rule. Check whether each also prevents useful assembly of small sites for housing.
+Start with assessments that are independently checked and bills that people can predict. Offer temporary relief when someone's income falls before a review.
 
-Where demand vanishes and site rent approaches zero, reduce collection costs and the charge accordingly. Cheaper buildings leave the case for sharing gains strongest where access to a place still commands a premium.
+If fewer sites stand idle but control still concentrates, compare limits on leases, open allocation and trusts with a direct rule on how much one owner may hold. Check whether each would also stop small sites being combined for housing.
 
-Test that distinction on [the only road into a development](../choosing-land-arrangements/when-one-owner-can-block-a-town.md). An accurate estimate of its owner's income can support a fair bill while the next builder still cannot reach the site.
+Where nobody wants a place any more and its site rent approaches zero, reduce the charge and the cost of collecting it. The case for sharing gains is strongest where a particular place still commands a premium even though buildings are cheap.
+
+[The only road into a development](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) shows the limit of any charge. An accurate estimate of its owner's income can support a fair bill while the next builder still cannot reach the site.
 
 ## What if software moves savings into sites?
 
-An agent can compare leaving money in an account with buying a plot or a share in a property company. A charge on balances can make the latter look attractive. Buying from another holder transfers the money to the seller and the decision about the site to the buyer. Follow beneficial ownership through companies and common voting instructions. A hundred independent accounts can delegate control of a street to one purchaser.
+Software can move a saver's money into a plot or a share in a property company as soon as that looks better than [leaving it in an account](../problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability.md#what-changes-when-holding-money-costs-something). Buying from another owner passes the money to the seller and the decision about the site to the buyer. Nothing is built. Follow who really owns the sites through companies and shared voting instructions, because a hundred separate accounts can hand control of a street to one purchaser.
 
-Compare the price offered, the rent still available after the site charge and the work financed. Report new usable space separately from resales. If one agent secures every option on a necessary route, [protect access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) directly. Faster revaluation can share a gain after the transfer while leaving the options intact.
+Compare the price offered, the rent left after tax and any work the money pays for. Report new usable space separately from resales. If one buyer secures options on every necessary route, [protect access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) directly. Faster revaluation can share a gain after the transfer, but it leaves the options in place.
 
 ## Can location still matter when most essentials are free?
 
-Suppose a community can supply a standard home to every household with little paid work. Thirty households still want the ten homes by the station. A waiting list records scarcity. It cannot tell an assessor how many pounds a year the location is worth.
+Suppose a community can supply a standard home to every household with little paid work. Thirty households still want the ten homes by the station. The waiting list shows that the place is scarce. It does not tell a valuer how many pounds a year the location is worth.
 
-Where comparable leases still change hands for money, estimate the location premium separately from the home and its upkeep. If the community already receives the full premium through a public lease, leave it out of any additional site bill. Where reliable prices have disappeared, avoid carrying yesterday's valuation into a cash demand that an occupant has no practical means to meet.
+Where similar leases still change hands for money, estimate the premium for the location separately from the home and its upkeep. If the community already receives the full premium through a public lease, leave it out of any additional site bill. Where no reliable prices remain, do not turn an old valuation into a demand for cash that the occupant has no practical way to find.
 
-For homes the community already controls, compare a secure tenancy allocated by need, a draw among equally placed households and a lease whose proceeds support residents elsewhere. A parent needing frequent journeys may value the site more than someone who wins a draw. A lease can exclude that parent if cash income has disappeared. Protect urgent needs first and offer voluntary exchanges that preserve the agreed terms. Review restrictions on passing the tenancy to others. Otherwise a scarce place can become a permanent family privilege even when nobody pays rent.
+For homes the community already controls, compare three ways to choose who lives there. It can allocate secure tenancies by need, draw lots among households in similar positions or lease the homes and use the proceeds to support residents elsewhere. A parent who makes frequent journeys may need the place more than someone who wins a draw. A lease can shut that parent out if they have no cash income. Meet urgent needs first, then allow voluntary swaps that keep the agreed terms. Review the rules for passing on a tenancy, or a scarce place can become a permanent family privilege even when nobody pays rent.
 
-For existing private rights, protect occupation and appeal during reassessment. Compare affordable deferral with the risk that an unsupported bill keeps building up. Where there is no defensible monetary assessment, keep the disputed amount out of the spending budget and require fresh evidence before collecting it. Changing who may occupy the site requires its own authority and a fair hearing.
+Existing private rights need protection as well. Let people stay and appeal during a reassessment. Deferral can help, but a bill without good evidence does harm if it keeps growing. Where there is no defensible valuation, leave the disputed amount out of the spending budget and find fresh evidence before collecting it. Changing who may live there needs its own legal authority and a fair hearing.
 
-If better transport later makes another thirty sites equally useful, check whether a waiting list or a premium survives. End the special allocation rule where there is no longer a competing claim. An authority that still needs money for transport must identify a source it can actually collect.
+If better transport later makes another thirty sites just as useful, check whether the waiting list or the premium survives. End the special allocation rule once nobody is competing for the place. A community that still needs money for transport must then find a source it can actually collect.

@@ -31,7 +31,11 @@ Exemptions, relief, non-collection and administration affect the amount availabl
 
 Capitalisation can reduce land's sale value without reducing the underlying site rent by the same amount. It changes the relationship between an asset estimate and a proposed tax on capital value. Multiplying an old stock estimate by a rate can therefore be internally inconsistent.
 
-[Dan Neidle's 2026 model](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) provides a UK example of the rates and distribution involved in replacing council tax and stamp duty on homes in England. Model results depend on their assumptions and are not observed outcomes.
+[Dan Neidle's 2026 model](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) provides a UK example. It replaces council tax and stamp duty on homes in England with an annual tax on the land under them. In the central case a flat rate of 1.28% of land value raises the same money, and 68.4% of homes pay less than their current council tax. The largest increases fall on prime London and the commuter belt.
+
+Protecting people through the change raises the rate. Crediting stamp duty that owners paid recently takes it to 1.41%. Letting households defer part of a large increase as well takes it to 1.46%. Neidle supports taxing land but concludes that a full switch is not viable without measures like these, and prefers to phase it in over a long period.
+
+The study covers homes only and replaces two taxes. It says little about whether land could replace every tax. Its results depend on assumptions about land's share of property values and are not observed outcomes.
 
 ## An immobile base can still fluctuate
 
@@ -55,4 +59,4 @@ Identify the revenue target, covered base, taxes removed, relief and administrat
 
 An incremental reform can succeed by improving a specified fiscal package. A programme to replace all other taxes needs an additional transparent argument.
 
-[Rates and revenue use](setting-rates-replacing-taxes-and-using-revenue.md) contains the core design reasoning. The evidence page identifies the further work needed.
+[Rates and revenue use](setting-rates-replacing-taxes-and-using-revenue.md) contains the core design reasoning. The [evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) identifies the further work needed.

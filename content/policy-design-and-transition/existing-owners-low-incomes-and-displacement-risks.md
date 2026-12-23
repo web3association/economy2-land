@@ -22,7 +22,7 @@ Suppose a permanent increase of £1,000 a year is fully reflected in what buyers
 
 Discount those four savings to today by dividing each by 1.04 raised to the number of years until payment. Together they are worth about £1,851. The price could still fall by about £23,149 on announcement. A slower start eases the first bills but does little for someone who must refinance immediately. [The Danish evidence](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md) gives reasons to test smaller price movements too.
 
-If the town wants to recognise reliance on the old rules, compare a temporary credit for the original household with a lower charge for everyone who keeps the same property. A credit that travels with the household allows a move. A concession lost on sale can keep a family in the wrong home. Budget for the credit until it expires, including payments to people who move. [Compensating the full loss](../choosing-land-arrangements/sell-a-site-or-lease-it.md#what-if-existing-owners-receive-the-same-protection) can absorb the entire return available to fund other changes.
+If the town wants to recognise reliance on the old rules, compare a temporary credit for the original household with a lower charge for everyone who keeps the same property. A credit that travels with the household allows a move. A concession lost on sale can keep a family in the wrong home. Denmark offers a current example. When its housing taxes changed in 2024, people who already owned a home and would have paid more received [a rebate that lasts as long as they own it](https://skat.dk/en-us/individuals/property/charging-property-tax/housing-tax-in-your-tax-assessment-notice). It protects existing owners, but it gives them a reason not to move and leaves a buyer next door with a higher bill. Budget for the credit until it expires, including payments to people who move. [Compensating the full loss](../choosing-land-arrangements/sell-a-site-or-lease-it.md#what-if-existing-owners-receive-the-same-protection) can absorb the entire return available to fund other changes.
 
 ## Coordinate the taxes being replaced
 
@@ -55,6 +55,12 @@ Age and tenure alone are incomplete measures of need. Some older owners have sub
 If redevelopment requires a move, give tenants notice, a way to challenge it and a funded offer of suitable temporary accommodation. State what a right to return will cost at the new rent. An offer at a rent the household cannot pay provides little security. [Compare renewal rights, limits on increases and support](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-tenants-stay-through-the-change) for those who stay and those still looking.
 
 A household may qualify for relief and miss the payment deadline while waiting for a decision. Offer help before the first bill, accept applications without an internet connection and protect eligible applicants from enforcement while they wait. Compare take-up with an independent estimate of need and publish the time to payment. If the authority cannot bridge the delay, scale back the next increase.
+
+## What happened to owners in Denmark?
+
+Losing a home to a higher bill is one of the strongest fears about land taxes. [A 2024 study of Denmark's earlier municipal reform](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md#who-owned-homes-afterwards) found that people who owned homes before the reform were just as likely to still own them in 2019 whether their land tax rose or fell. Retired owners could borrow on subsidised terms to pay it.
+
+That supports offering deferral. It does not show that owners would stay without it or at much higher rates. The same study found fewer owners over 60 in areas with higher tax, which the authors attribute to older people choosing other areas when they moved.
 
 ## Show the trade-offs
 

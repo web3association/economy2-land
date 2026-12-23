@@ -4,7 +4,7 @@ description: "How automated appraisal could keep site estimates current and how 
 
 # Can a model value the land separately?
 
-A model can estimate thousands of site values together and still put the cost of a new kitchen on the land bill. Test the land estimate separately before using it.
+A model can estimate thousands of site values together and still put the cost of a new kitchen on the site bill. Test the land estimate separately before using it.
 
 ## Two estimates that both fit a sale
 
