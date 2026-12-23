@@ -1,7 +1,7 @@
 ---
 description: >-
   How rising land prices and mortgage lending reinforce each other in credit
-  cycles and how a recurring land charge interacts with financial stability.
+  cycles and how a land value tax interacts with financial stability.
 ---
 
 # Land, mortgage credit and economic instability
@@ -20,7 +20,7 @@ Where access to desirable locations is constrained:
 
 The strength of the loop depends on lending rules, interest rates, expectations and the ability to supply additional housing.
 
-[Jordà, Schularick and Taylor](https://www.nber.org/papers/w20501) traced mortgage lending across 17 advanced economies back to 1870. Their study associates mortgage credit booms with worse subsequent downturns. Mortgage lending covers buildings as well as land, and a credit boom can accompany other changes. That history is a reason to examine leverage. It does not identify how much a change in site taxation would prevent.
+[Jordà, Schularick and Taylor](https://www.nber.org/papers/w20501) traced mortgage lending across 17 advanced economies back to 1870. Their study associates mortgage credit booms with worse subsequent downturns. Mortgage lending covers buildings as well as land, and a credit boom can accompany other changes. That history is a reason to examine leverage. It does not identify how much a land value tax would prevent.
 
 ## Buying land is different from building
 
@@ -53,14 +53,14 @@ Imagine a buyer pays £300,000 with a £270,000 mortgage. A 10% fall in the whol
 
 The payment due on the mortgage need not change on either day. A forced move or a lender's refusal to refinance can make the loss urgent. [Follow a claim through a sale](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) to see why earlier debt matters when the town offers to postpone a bill.
 
-## Why this matters for land taxation
+## Why this matters for a land value tax
 
-Suppose a recurring charge reduces the same home's price from £300,000 to £270,000. A new buyer borrowing 90% now owes £243,000 and needs £27,000 down. Borrowing is £27,000 lower, yet another 10% fall would still exhaust the deposit. If the bank also deducts the new annual charge from the income available for repayments, the buyer might still fail its test.
+Suppose a land value tax reduces the same home's price from £300,000 to £270,000. A new buyer borrowing 90% now owes £243,000 and needs £27,000 down. Borrowing is £27,000 lower, yet another 10% fall would still exhaust the deposit. If the bank also deducts the new annual bill from the income available for repayments, the buyer might still fail its test.
 
 The original owner with the £270,000 mortgage is in a different position. The price change alone has already exhausted their equity. A policy that reduces the debt needed by new buyers can make the existing loan book more exposed during transition. [How far prices actually change](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md) matters to both.
 
 If the purpose is to prevent excessive borrowing, compare a direct loan limit. Requiring a 20% deposit on the original £300,000 home would leave £30,000 of equity after a 10% fall. It would also double the cash needed to buy, favouring people with family wealth. A limit tied to income or a repayment test at a higher interest rate tackles a different risk. Check whether borrowers take on unsecured debt to bridge the gap.
 
-A predictable charge on sites can share rent even if it does little to stabilise credit. Use lending safeguards where repayment risk warrants them and test the effect on people excluded from ownership. A town with no power over lenders can still check for exposed borrowers and agree how deferred bills rank at sale.
+A predictable land value tax can share rent even if it does little to stabilise credit. Use lending safeguards where repayment risk warrants them and test the effect on people excluded from ownership. A town with no power over lenders can still check for exposed borrowers and agree how deferred bills rank at sale.
 
-An abrupt fall in collateral values could also leave existing borrowers exposed, so [transition design](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) matters. [The evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) separates research on property-credit cycles from the question of how a particular LVT would affect them.
+An abrupt fall in collateral values could also leave existing borrowers exposed, so [transition design](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) matters. [The evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) separates research on property-credit cycles from the question of how a particular land value tax would affect them.

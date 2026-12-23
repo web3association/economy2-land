@@ -24,7 +24,7 @@ The important starting point is scale and variation. Site value can account for 
 
 ## Land prices and the growth of housing wealth
 
-[Knoll, Schularick and Steger](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) study 14 advanced economies and attribute about 80% of the postwar house-price boom to rising land prices. They separate changes in land prices from changes in the cost of replacing buildings. A historical breakdown of prices cannot estimate how much a new site tax would change them.
+[Knoll, Schularick and Steger](https://www.aeaweb.org/articles?id=10.1257/aer.20150501) study 14 advanced economies and attribute about 80% of the postwar house-price boom to rising land prices. They separate changes in land prices from changes in the cost of replacing buildings. A historical breakdown of prices cannot estimate how much a new land value tax would change them.
 
 ## The range of US estimates
 

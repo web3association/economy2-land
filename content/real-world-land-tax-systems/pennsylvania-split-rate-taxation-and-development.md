@@ -8,7 +8,7 @@ description: >-
 
 Pennsylvania provides an important body of evidence because several municipalities have taxed land more heavily than buildings. These reforms allow researchers to examine actual changes in the relative taxation of sites and improvements.
 
-The studies concern particular historical systems. They should be read as evidence about specified tax shifts rather than a general verdict on every form of LVT.
+The studies concern particular historical systems. They should be read as evidence about specified tax shifts rather than a general verdict on every form of land value tax.
 
 ## Construction across municipalities
 

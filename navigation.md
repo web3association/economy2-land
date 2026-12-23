@@ -27,12 +27,13 @@
 * [When should an empty site cost more?](content/problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md)
 * [Land, mortgage credit and economic instability](content/problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability.md)
 
-## Choosing land arrangements
+## Access, leases and public works
 
 * [Should a town sell a site or lease it?](content/choosing-land-arrangements/sell-a-site-or-lease-it.md)
 * [Who gets the next affordable home?](content/choosing-land-arrangements/who-gets-the-next-affordable-home.md)
 * [Who should pay for a new station?](content/choosing-land-arrangements/paying-for-a-new-station.md)
 * [When one owner can block a town](content/choosing-land-arrangements/when-one-owner-can-block-a-town.md)
+* [Public land leasing, community land trusts and value capture](content/background/singapore-and-hong-kong-public-land-leasing.md)
 
 ## The land value tax mechanism
 
@@ -44,7 +45,7 @@
 ## Valuing land
 
 * [Identifying owners and assessing site value](content/valuing-land/identifying-owners-and-assessing-site-value.md)
-* [When an improvement enters the land bill](content/valuing-land/when-an-improvement-enters-the-land-bill.md)
+* [When an improvement is taxed as land](content/valuing-land/when-an-improvement-enters-the-land-bill.md)
 * [Revaluation, assessment quality and appeals](content/valuing-land/revaluation-assessment-quality-and-appeals.md)
 
 ## Policy design and transition
@@ -67,6 +68,12 @@
 * [Who can buy before the town sees the gain?](content/superintelligence-and-land/early-access-to-forecasts.md)
 * [Would a land value tax still be needed?](content/superintelligence-and-land/sharing-site-value.md)
 
+## Choosing a reform
+
+* [Which land arrangements fit?](content/choosing-a-reform/which-land-arrangements-fit.md)
+* [Should the town change its tax?](content/choosing-a-reform/should-the-town-change-its-tax.md)
+* [How would we know it worked?](content/choosing-a-reform/how-would-we-know-it-worked.md)
+
 ## Evidence and worked examples
 
 * [What the evidence establishes and what remains uncertain](content/evidence-and-worked-examples/evidence-register-and-research-priorities.md)
@@ -86,13 +93,6 @@
 ## Background
 
 * [Henry George and Progress and Poverty](content/background/henry-george-and-progress-and-poverty.md)
-* [Public land leasing, community land trusts and value capture](content/background/singapore-and-hong-kong-public-land-leasing.md)
-
-## Choosing a reform
-
-* [Which land arrangements fit?](content/choosing-a-reform/which-land-arrangements-fit.md)
-* [Should the town change its tax?](content/choosing-a-reform/should-the-town-change-its-tax.md)
-* [How would we know it worked?](content/choosing-a-reform/how-would-we-know-it-worked.md)
 
 ## Resources
 

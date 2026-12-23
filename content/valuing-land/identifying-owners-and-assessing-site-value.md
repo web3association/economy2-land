@@ -14,13 +14,7 @@ A parcel register connects boundaries and addresses to owners or other holders o
 
 Separately record who may live there, cross the site or use it seasonally. Naming one person to receive a bill should convey no power to sell another person's interest. [Disputed claims](../land-and-ownership/when-the-register-misses-a-right.md) need an independent route to resolution.
 
-## What if a recorded transfer is disputed?
-
-A buyer has paid and the register shows a sale. The person previously named in the register says nobody had permission to sell. A tax bill copied from the register repeats the same account. It gives no independent evidence of consent.
-
-[Check what the parties authorised](../land-and-ownership/when-the-register-misses-a-right.md#what-if-the-register-shows-a-sale-the-owner-disputes) before enforcing the disputed part of the bill. Keep occupation and essential access secure. Give both parties a date for independent review. Budget for delayed collection and decide who must put things right if an error costs the buyer a loan or a household its home.
-
-Correcting the name on the bill leaves two questions. Which interest changed hands, if any? What was that interest worth on the valuation date?
+A tax bill copied from the register cannot prove that a sale was authorised. Where [the owner disputes a recorded transfer](../land-and-ownership/when-the-register-misses-a-right.md#what-if-the-register-shows-a-sale-the-owner-disputes), wait for an independent review before enforcing the disputed part of the bill and budget for the delay.
 
 ## Ask a consistent valuation question
 

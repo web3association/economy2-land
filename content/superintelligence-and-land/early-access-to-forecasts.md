@@ -4,22 +4,26 @@ description: "Compare a quicker assessment with releasing a forecast earlier and
 
 # Who can buy before the town sees the gain?
 
-A buyer can secure tomorrow's location gain at today's price. A recurring charge shares more of that gain when assessments catch up quickly, yet the buyer may already control every route to the site.
+Someone who learns early that a place will become more valuable can buy at today's price and keep the gain. A land value tax recovers part of it once assessments catch up. It does nothing about control. By then the buyer may own every route to the site.
 
 ## The proposed grid extension
 
-In January a fund predicts a new connection and buys six plots. In June the town publishes the route. In December the authority confirms which sites can connect. An assessment every five years can leave years of increased rent with the buyer. An annual assessment captures changes sooner where comparable transactions support them. A forecast alone gives no site a right to connect.
+A town plans a new electricity connection that will make some sites much more useful. In January an investment fund predicts the route and buys six plots. In June the town publishes the route. In December the authority confirms which sites can connect.
 
-Reverse the sequence. Publish proposals and uncertainties to everyone before bids close. Residents with equally capable advisers can now question the route. They may still lack the finance to bid. A time-limited right of first refusal helps a trust only if it can raise the purchase price in time. The delay may also deter a developer ready to build.
+How much the town recovers depends partly on how often it reassesses. With a review every five years, the fund can keep years of higher rent. Annual reviews catch the change sooner, provided recent sales of similar sites show it. A forecast alone is no reason to charge more, because it gives no site a right to connect.
+
+Now suppose the town publishes its proposals, and how uncertain they are, before anyone can bid. Residents learn the same things as the fund at the same time and can question the route. They may still lack the money to bid. Giving a community trust first refusal for a limited time helps only if the trust can raise the price before the deadline. The wait may also put off a developer who is ready to build.
 
 ## Does a faster assessment prevent control?
 
-Suppose each of the six plots gains £10,000 a year in site rent. The town collects a quarter of any increase in annual site rent at the next review. If the change happens just after a review, the first new bill could come after one year or five. The four extra years of delay leave £60,000 with the holder across the six sites, before discounting. That is six times £2,500 a year for four years.
+Suppose each of the six plots gains £10,000 a year in site rent. The town collects a quarter of it, or £2,500 a plot, from the next review. If that review comes after one year instead of five, the town collects for four more years. That is £10,000 a plot and £60,000 across the six, before discounting. With the slower review the fund keeps the money.
 
-Faster assessment can recover that sum only if the gain lasts and can be measured. If every buyer expects the same schedule before bidding, part of the benefit of a slow review can already have gone to the seller. With either schedule the fund can retain all six plots. If access to the grid is the scarce right, allocating connection capacity independently of title may open the market more effectively than another revaluation.
+Faster assessment recovers it only if the gain lasts and can be measured. The fund may not have kept all of it anyway. If every buyer knew that reviews were slow, they would have offered more for the plots and part of the benefit would have gone to the sellers.
+
+Under either schedule the fund still owns all six plots. If the scarce thing is the connection to the grid, allocate that capacity separately from ownership of the land. This can open the market more than another revaluation would.
 
 ## Who controls the information?
 
-A private adviser working for both the town and the fund should disclose the conflict. Where a public utility supplies the only forecast, release the assumptions for independent review and preserve records if the service closes. Compare purchase dates and prices around each announcement.
+An adviser who works for both the town and the fund should say so. If only a public utility can make the forecast, publish its assumptions so that others can check them, and keep the records if the service closes. Compare who bought, when and at what price around each announcement.
 
-Now cancel the extension. The fund may have borne genuine risk. A public trust buying at the peak can leave residents with a loss. Compare completed projects, idle plots, entry costs and common control under both outcomes. Faster appraisal helps share realised gains. If connected plots remain blocked to new users, [compare leases and access rules](sharing-site-value.md) as well.
+Now suppose the extension is cancelled. The fund took a real risk and loses money. If a public trust had bought at the peak, residents would carry the loss instead. Compare completed projects, idle plots, the cost of entry and who controls the sites under both outcomes. Faster assessment helps to share gains that actually arrive. If new users still cannot reach a connected plot, [compare leases and access rules](sharing-site-value.md) as well.

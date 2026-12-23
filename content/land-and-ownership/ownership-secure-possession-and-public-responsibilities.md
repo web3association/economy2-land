@@ -18,7 +18,7 @@ People are more willing to maintain and improve premises when they expect to ben
 
 An occupier may rent from an owner. A leaseholder can hold long-term rights while another party retains the freehold. Easements, planning rules and conservation obligations can limit use.
 
-A land tax must therefore identify who is liable. It cannot assume that the person living or working on a site owns it.
+A land value tax must therefore identify who is liable. It cannot assume that the person living or working on a site owns it.
 
 ## Who should decide when circumstances change?
 
@@ -30,7 +30,7 @@ Start by leaving decisions with the people who have the information and bear the
 
 ## Who controls the only road?
 
-Forty builders can each own a plot and still depend on one person for access. A recurring charge on the road can share some of its value while leaving its owner free to refuse passage. Before buying the road, compare [a second route, an agreed crossing and regulated access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md). Who pays for repairs, who can challenge a refusal and will the next owner have to honour the agreement?
+Forty builders can each own a plot and still depend on one person for access. A land value tax on the road can share some of its value while leaving its owner free to refuse passage. Before buying the road, compare [a second route, an agreed crossing and regulated access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md). Who pays for repairs, who can challenge a refusal and will the next owner have to honour the agreement?
 
 ## Buying a claim and creating value
 
@@ -44,7 +44,7 @@ A shared right can be just as important as an individual title. A family that lo
 
 ## What reform should preserve
 
-A recurring land charge can leave title and day-to-day use with the existing holder, changing only the public contribution. Secure possession and private retention of all location rent are separable choices.
+A land value tax can leave title and day-to-day use with the existing holder, changing only the public contribution. Secure possession and private retention of all location rent are separable choices.
 
 The objective is dependable access and rewards for useful work alongside a fair contribution from valuable locations. That needs predictable rules, defensible assessments, accessible appeals and safeguards against avoidable hardship. Formal title also leaves customary, collective and restitution claims to be resolved separately.
 

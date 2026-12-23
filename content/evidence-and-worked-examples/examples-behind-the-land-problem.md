@@ -18,7 +18,9 @@ For example, a [2005 account of a second study](https://www.london-se1.co.uk/new
 
 For a different set of eight prospective schemes, a [2017 report for Transport for London and the Greater London Authority](https://www.london.gov.uk/sites/default/files/land_value_capture_executive_summary_transport_for_london.pdf) put the cost at about £36 billion and the potential increase in land values at £87 billion. The team modelled a charge tied to improved transport access that could yield £13 billion to £28 billion. These were projections in present values over 30 years.
 
-Even the higher estimate for that charge left £8 billion to find. A project could raise location values by more than twice its cost and still need other funding. Whether it is worth building also depends on travel benefits, environmental effects and the alternatives.
+Even the higher estimate for that charge left £8 billion to find. The report added about £6 billion from growth in stamp duty, £7 billion from growth in business rates and £3 billion from auctioning development rights. Together the four sources could raise about £29 billion to £44 billion, from £7 billion short of the cost to £8 billion above it. About £13 billion of that is growth in existing taxes, so a town would need to check that it was not already promised to other services.
+
+A project could raise location values by more than twice its cost and still need other funding. Whether it is worth building also depends on travel benefits, environmental effects and the alternatives.
 
 To turn an estimated uplift into a funding plan, deduct any loss at displaced stops and identify the payments already due from those sites. [The station budget](../choosing-land-arrangements/paying-for-a-new-station.md) shows what remains if the trains arrive late.
 
@@ -26,7 +28,7 @@ To turn an estimated uplift into a funding plan, deduct any loss at displaced st
 
 [Joe Minicozzi of Urban3](https://wordpress.smartgrowthamerica.org/wp-content/uploads/Evening-Presentation-Indianapolis.pdf#page=82) compared a large retail site and a mixed-use development in Asheville, North Carolina. The retail site produced about US$6,500 of property tax per acre and the downtown site US$634,000. Per acre the latter produced almost 98 times as much.
 
-Now multiply by the areas in the presentation. For 34 acres the store produced about US$221,000. For 0.2 acres the downtown site produced about US$126,800. The ranking reverses. A town budgeting for the loss of one taxpayer needs the totals. A town comparing ways to accommodate growth on scarce land needs equivalent areas, feasible uses and the cost of serving each. Neither calculation isolates bare site value or the effect of a land tax.
+Now multiply by the areas in the presentation. For 34 acres the store produced about US$221,000. For 0.2 acres the downtown site produced about US$126,800. The ranking reverses. A town budgeting for the loss of one taxpayer needs the totals. A town comparing ways to accommodate growth on scarce land needs equivalent areas, feasible uses and the cost of serving each. Neither calculation isolates bare site value or the effect of a land value tax.
 
 [Detroit's 2023 proposal](https://detroitmi.gov/news/city-detroit-launches-new-online-estimator-tool-demonstrates-property-tax-cut-97-homeowners-under) would have raised the tax on vacant land and projected lower bills for 97% of homeowners. That projection reflects the city's proposed rates and protections designed to prevent homeowner bill increases.
 
@@ -36,7 +38,7 @@ Those are model outputs for a particular proposed reform. They are not observed 
 
 Research by Carozzi, Hilber and Yu found that [Help to Buy](https://doi.org/10.1016/j.jue.2023.103611) raised house prices without a detectable increase in construction in Greater London, where supply was tight. Near the English–Welsh border, the same study found more construction and no clear price increase.
 
-The comparison shows why the local ability to build matters. The study measures house prices and construction. The share of a price increase that goes to land, and the effect of an LVT, are separate questions.
+The comparison shows why the local ability to build matters. The study measures house prices and construction. The share of a price increase that goes to land, and the effect of a land value tax, are separate questions.
 
 The policy question is how purchasing support, feasible supply and collection of location value interact.
 
@@ -48,6 +50,6 @@ The [occupation condition](https://www.gov.uk/business-rates-relief/improvement-
 
 ## What to take from the examples
 
-Each example makes a mechanism concrete. Evaluating a proposed LVT still requires the actual base, rates, tax replacements, assessment quality and local conditions.
+Each example makes a mechanism concrete. Evaluating a proposed land value tax still requires the actual base, rates, tax replacements, assessment quality and local conditions.
 
 Return to [who receives the gains from progress](../problems-with-current-land-arrangements/who-receives-the-gains-from-progress.md), [how taxes treat work and land](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md) or [the evidence page](evidence-register-and-research-priorities.md).

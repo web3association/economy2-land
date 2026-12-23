@@ -29,7 +29,7 @@ Where the distribution of errors is uncertain, compare a year of proposed bills 
 | Promise | Measure and comparison | Action if it fails |
 | --- | --- | --- |
 | Keep possession secure | Contested titles, enforcement before review, forced sales and displaced tenants, including those who move | Suspend the disputed action, restore the right where possible and fund redress |
-| Keep improvements out of site bills | [Changes after comparable renovations](../valuing-land/when-an-improvement-enters-the-land-bill.md), including sites whose owners never appeal | Correct the class of affected bills and refund overpayments |
+| Keep improvements out of land value tax bills | [Changes after comparable renovations](../valuing-land/when-an-improvement-enters-the-land-bill.md), including sites whose owners never appeal | Correct the class of affected bills and refund overpayments |
 | Maintain services | Cash collected after appeals and hardship, borrowing headroom and arrears through a downturn | Fund the shortfall or reduce the next step before increasing exposure |
 | Improve access | Occupied homes, waiting times, full housing costs and access to work for comparable households | Test connections, finance and allocation rules before enlarging the tax shift |
 | Share location gains | Net rent retained by different holders, benefits received and who controls entry after resale | Revisit the lease, tax base or access terms if control or gains simply move to another intermediary |
@@ -43,7 +43,7 @@ Imagine the town has £100,000 in reserve. A weak market would require £70,000 
 
 Model the dates on which each payment can be demanded. Count only cash and credit that remain available under those conditions. Secure another £15,000 before making both promises, reduce the proposed commitments or postpone one. A town that has already guaranteed the right to sell back must honour existing claims.
 
-If the reserve itself carries a 5% annual holding charge, £100,000 set aside a year earlier leaves £95,000 without replenishment. The gap is then £20,000. A term investment promising £100,000 next month can leave the full £115,000 unfunded today if it cannot be sold or borrowed against. Cost each way of keeping funds available. Do the same for the existing service as well as the replacement.
+A term investment promising £100,000 next month can leave the full £115,000 unfunded today if it cannot be sold or borrowed against. Cost each way of keeping funds available. Do the same for the existing service as well as the replacement.
 
 ## Which decisions need a trial?
 

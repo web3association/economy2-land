@@ -32,6 +32,18 @@ The authors also follow sites that were empty in 1995. [Figure 10A](https://ckwr
 
 They explore whether rent regulation allowing certain tax increases to feed into rent could change the prediction. This is a possible mechanism. The paper does not directly measure an equivalent increase in rents paid by tenants. Its owner-occupied results also need an explanation.
 
+## Who owned homes afterwards?
+
+[The same 2024 paper](https://ckwroblewski.github.io/research/LVT_draft.pdf#page=28) asks whether higher land taxes changed who owned homes in each area.
+
+* **Existing owners stayed.** People who owned their home in 1995 were just as likely to still own it in 2019 whether their land tax rose or fell. Retired owners could take a subsidised loan to cover land tax, which may explain part of this.
+* **Entry did not widen.** The authors found no detectable effect on the number of homeowners, the share under 35 or the share working on a below-median income.
+* **Older owners became rarer in areas with higher tax.** The share over 60 fell. Because existing owners were no more likely to leave, the authors read this as older people choosing areas with lower tax when they moved.
+
+These results count against two common claims. Higher land tax did not visibly force existing owners out at Danish rates, with that loan available. It did not visibly open ownership to younger or poorer buyers either. If sale prices barely moved, a new buyer took on the higher bill without a lower price to offset it.
+
+The authors conclude that tenants and future buyers share the burden with existing owners, which makes the tax more regressive than the standard theory predicts. In each of the five lowest-earning tenths of the population, more than 60% of people own no property, so any part passed into rents would fall on many people with low incomes. That conclusion is an inference from prices. The paper has no direct evidence on what tenants paid.
+
 ## How to read the disagreement
 
 The most revealing check is in [Appendix C, figures A3 to A5](https://ckwroblewski.github.io/research/LVT_draft.pdf). Places where rates fell tended to have more holiday homes. If demand for holiday homes grew independently, prices in those places could rise relative to the others even if the tax had no effect.
@@ -46,6 +58,8 @@ Why do both? Removing holiday homes still leaves ordinary homes in areas affecte
 This check weakens the case for treating the earlier estimate as a general rule. It also gives a local researcher a specific test. Compare trends before the change, separate housing markets with different sources of demand and show how the estimate changes as each group and adjustment is added.
 
 ## Implications for policy design
+
+If prices respond little, a town cannot rely on cheaper sites to help newcomers. The help has to come from [how the receipts are used](../policy-design-and-transition/who-benefits-from-the-revenue.md), and tenants need protection from any part of the bill that reaches their rent.
 
 A small price response would also change [what retained rents can buy](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site). If the town takes half the annual rent but prices fall by only a quarter, an owner's savings from 25 sites buy £150,000 ÷ £225,000, or two thirds of another site. That compares with a whole site if prices halve. Treat the smaller fall as a possible adjustment path. At £225,000 the annual £6,000 left on a site yields only 2⅔%, so a buyer requiring 4% would need some other benefit or expect the terms to change.
 

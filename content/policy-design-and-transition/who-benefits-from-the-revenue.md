@@ -10,7 +10,7 @@ First establish what the money replaces. If the town has already promised to cut
 
 ## Give four proposals the same budget
 
-Suppose the town has 1,000 residents, including 100 households eligible for housing support. Consider a household of two eligible residents. They rent their home and pay £180 a year in a separate local charge. Their landlord pays the tax on the site. The town can choose any one of the following schemes. All figures are illustrative. Assume administration costs the same initially.
+Suppose the town has 1,000 residents, including 100 households eligible for housing support. Consider a household of two eligible residents. They rent their home and pay £180 a year in a separate local charge. Their landlord pays the land value tax. The town can choose any one of the following schemes. All figures are illustrative. Assume administration costs the same initially.
 
 | Use of the £120,000 | First effect on the household | What to check next |
 | --- | --- | --- |

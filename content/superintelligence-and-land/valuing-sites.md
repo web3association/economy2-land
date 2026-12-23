@@ -4,7 +4,7 @@ description: "How automated appraisal could keep site estimates current and how 
 
 # Can a model value the land separately?
 
-A model can estimate thousands of site values together and still put the cost of a new kitchen on the land bill. Test the land estimate separately before using it.
+A model can estimate thousands of site values together and still count the cost of a new kitchen as land. Test the land estimate separately before using it.
 
 ## Two estimates that both fit a sale
 
@@ -12,7 +12,7 @@ A renovated house sells for £500,000. One estimate assigns £200,000 to the bui
 
 Use vacant sales and ground rents where available. For developed plots, subtract an independently estimated contribution from improvements and vary depreciation and construction costs. Satellite images and sensor records can flag a new roof or flooding. They cannot settle a disputed access right. Inspect the property or obtain the relevant record before changing the bill.
 
-An assessment can pass a test on overall prices and still tax useful work. [Follow one extension into the next bill](../valuing-land/when-an-improvement-enters-the-land-bill.md) to see how much misclassification would undo the advantage of a land-only charge.
+An assessment can pass a test on overall prices and still tax useful work. [Follow one extension into the next bill](../valuing-land/when-an-improvement-enters-the-land-bill.md) to see how much misclassification would undo the advantage of a land value tax.
 
 Check a change in technology too. If a new method cuts the cost of reproducing a building by £50,000 and the property's sale price falls by the same amount, subtracting the lower building value leaves the site estimate unchanged. If the entire property still sells for £500,000 and the building's contribution really fell by £50,000, the residual rises by £50,000. An outdated allowance for buildings would miss the change. Check the contribution of the actual structure, including its remaining useful life, before treating a cheaper construction quote as evidence about the land.
 
@@ -24,6 +24,6 @@ A second interface running the same model is a weak check. Give independent revi
 
 ## When a sale is less reliable than a rent
 
-Even a model that finds every split consistent with the £500,000 price needs evidence to choose between them. At an illustrative annual charge of 1% of the capital value of the site, £300,000 means £3,000 a year and £250,000 means £2,500. More precise arithmetic leaves £500 a year in dispute.
+Even a model that finds every split consistent with the £500,000 price needs evidence to choose between them. At an illustrative land value tax of 1% a year on the capital value of the site, £300,000 means £3,000 a year and £250,000 means £2,500. More precise arithmetic leaves £500 a year in dispute.
 
 Check whether the price was paid in full, whether the parties could spend the proceeds at face value and what rights the buyer obtained. A forced sale for restricted funds is a poor guide to an ordinary sale. Where transfers remain unreliable, compare actual rents for similar secure leases and allow for differences in length, permitted use and obligations. Publish how much those adjustments change the result. If neither source is dependable, keep a provisional assessment with a review date and explain who bears the cost of delay.

@@ -1,7 +1,7 @@
 ---
 description: >-
   A practical workflow for assembling parcel baselines, choosing modelling tools
-  and evaluating complete local land-tax shifts.
+  and evaluating complete local shifts to a land value tax.
 ---
 
 # Data, tools and implementation workflows
@@ -41,7 +41,7 @@ Vary assessment errors, rates, exemptions, phase-in schedules and price assumpti
 
 Prepare sample notices, correction procedures, staffing and an appeals budget before bills depend on the model. Before changing the rules, record assessments, appeals, arrears, sales, rents, construction and who benefits.
 
-Use [the evidence register](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) to distinguish a calculated scenario from a behavioural prediction or an observed result.
+Use [the evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) to distinguish a calculated scenario from a behavioural prediction or an observed result.
 
 Use separate records for plots, rights, people, bills and payments. A household can move while its old home keeps the same identifier. Keep access to personal records limited and publish results in groups large enough to protect individuals. [Follow households that move](../choosing-a-reform/how-would-we-know-it-worked.md) as well as the places they leave. A change in the average for a neighbourhood can conceal losses for its original residents.
 

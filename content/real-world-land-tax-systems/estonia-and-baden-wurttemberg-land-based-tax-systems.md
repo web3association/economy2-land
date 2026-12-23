@@ -8,7 +8,7 @@ description: >-
 
 Operating systems show how land-based taxation can be organised in practice. They also show why the details of assessment, relief and local authority matter.
 
-Estonia and Baden-Württemberg are useful administrative examples, but neither should be treated as an experiment proving every proposed benefit of a high-rate LVT.
+Estonia and Baden-Württemberg are useful administrative examples, but neither should be treated as an experiment proving every proposed benefit of a high-rate land value tax.
 
 ## Estonia
 

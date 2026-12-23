@@ -14,13 +14,13 @@ These definitions describe how terms are used in this documentation. Legal and a
 | Counterfactual | What would have happened without the change. A comparison group or model helps estimate it. |
 | Customary right | A claim recognised through established practice within a community. Formal law may recognise all, some or none of its terms. |
 | Deferral               | Postponing collection of a liability under specified terms. It differs from cancelling or exempting the charge.                                                              |
-| Demurrage              | A holding charge on monetary balances. It has a different base and mechanism from land taxation.                                                                             |
+| Demurrage              | A holding charge on monetary balances. It has a different base and mechanism from a land value tax.                                                                             |
 | Easement | A right over land held by someone else, such as a right to use a particular path. Its scope and enforceability depend on the terms and local law. |
 | Economic rent          | A return above what is required to keep a resource in its relevant use. It is different from the entire payment called rent in ordinary property contracts.                  |
 | Fiscal equalisation    | Transfers or other arrangements addressing differences in revenue capacity and spending needs between jurisdictions.                                                         |
 | Georgism               | The tradition associated with Henry George, particularly public collection of land rent and protection of returns to labour and produced capital. Specific proposals differ. |
 | Ground rent | A recurring payment under a lease for using the land. Its contractual amount may differ from the rent the site would command today. |
-| Harberger tax          | A self-assessed tax combined with an obligation to sell at the declared price. It changes transfer and possession rights and is distinct from ordinary LVT.                  |
+| Harberger tax          | A self-assessed tax combined with an obligation to sell at the declared price. It changes transfer and possession rights and is distinct from an ordinary land value tax.                  |
 | Improvement            | A produced addition such as a building or qualifying investment in the site. Its exact treatment must be specified in assessment rules.                                      |
 | Incidence              | The distribution of a tax's economic burden after relevant adjustments, rather than simply the identity of the statutory payer.                                              |
 | Land                   | A location and the relevant natural opportunity it provides. The wider economic category can include other natural resources. The focus here is on sites.           |
@@ -28,7 +28,7 @@ These definitions describe how terms are used in this documentation. Legal and a
 | Land readjustment | Combining and rearranging plots for services or development, then returning agreed shares to the right holders. |
 | Land value capture     | An umbrella term for mechanisms collecting value associated with land, infrastructure or development opportunities. The instruments are not interchangeable.                 |
 | Land value return      | A contemporary term emphasising collection of location value for public benefit. It does not by itself specify the legal instrument, rate or use of revenue.                 |
-| Land value tax         | A recurring tax on assessed site value, excluding buildings and other qualifying improvements from that tax base.                                                            |
+| Land value tax         | A recurring tax on assessed site value, excluding buildings and other qualifying improvements from that tax base. Often shortened to LVT elsewhere.                                                            |
 | Liability              | The legal obligation to pay. It is separate from the question of who ultimately bears the economic burden.                                                                   |
 | Limited-equity cooperative | A housing cooperative that limits what a departing member can receive for their share to preserve affordability for later members. |
 | Location value         | Value associated with access to a particular place, including surrounding activity, services, infrastructure and natural characteristics.                                    |

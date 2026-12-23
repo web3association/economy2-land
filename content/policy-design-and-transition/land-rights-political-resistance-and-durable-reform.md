@@ -1,7 +1,8 @@
 ---
 description: >-
-  Why land-tax reform faces organised opposition across owners, lenders and
-  councils, and what transparent design makes reform politically durable.
+  Why reform to introduce a land value tax faces organised opposition across
+  owners, lenders and councils, and what transparent design makes reform
+  politically durable.
 ---
 
 # Land rights, political resistance and durable reform
@@ -36,7 +37,7 @@ It matters who holds power after a successful challenge. A corrected valuation l
 
 There are two different reasons to transfer a holding. One is to restore a right lost through dispossession. A separate one is to give people a fairer opportunity to use land now. A payment shared with everyone may serve the second aim without ever addressing the first.
 
-Consider a valley where one estate owns every field. Giving the tenants enforceable long leases could make it worthwhile to plant orchards. It would do little for families the estate refuses to admit. A public purchase followed by leases open to new entrants changes admission, but leaves the public landlord in charge. Transferring plots or cooperative shares gives recipients a stronger say over the next sale, subject to the terms. A charge on site rent can be sensible in any of those settlements. It cannot by itself decide who gets an orchard.
+Consider a valley where one estate owns every field. Giving the tenants enforceable long leases could make it worthwhile to plant orchards. It would do little for families the estate refuses to admit. A public purchase followed by leases open to new entrants changes admission, but leaves the public landlord in charge. Transferring plots or cooperative shares gives recipients a stronger say over the next sale, subject to the terms. A land value tax can be sensible in any of those settlements. It cannot by itself decide who gets an orchard.
 
 What would the town have left to run the estate? On a plot worth £300,000, [borrowing the purchase price at 4%](../choosing-land-arrangements/sell-a-site-or-lease-it.md#should-the-town-buy-privately-owned-sites) uses £12,000 a year in interest. If the rent is £12,000, the town still has to fund management and eventually repay the loan. Selling the plot to repay it could give up the control that justified the purchase. Compare securing the orchard leases and opening future lettings to newcomers by agreement first.
 

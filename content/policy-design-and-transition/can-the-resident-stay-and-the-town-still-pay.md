@@ -4,7 +4,7 @@ description: "Follow one deferred bill through the household budget, the town ac
 
 # Can the resident stay and the town still pay?
 
-The [three-site town](../introduction/a-simple-worked-example.md) replaces a combined property tax with a tax on land. The owner of the house used to pay £6,000 a year and can still afford that much. The new bill is £7,000. The household plans to stay for at least five more years.
+The [three-site town](../introduction/a-simple-worked-example.md) replaces a combined property tax with a land value tax. The owner of the house used to pay £6,000 a year and can still afford that much. The new bill is £7,000. The household plans to stay for at least five more years.
 
 A deferral lets the family postpone payment. The town still has teachers, carers or contractors to pay this year. Who provides the missing £1,000, and on what terms?
 
@@ -30,7 +30,7 @@ Charge no interest to the household and the town still owes £5,309.14. The £30
 
 Keep the five £1,000 instalments. If borrowing costs the town nothing and the family owes no interest, the £5,000 limit just covers them. The town still needs £1,000 on each due date. If prices fall 3% a year and the nominal bill stays fixed, the final £1,000 costs about £1,164.50 in the first year's opening purchasing power. A fall in prices helps someone who saved a fixed sum. It can hurt a borrower whose income falls with prices while the debt stays fixed.
 
-Alternatively a lender might accept repayments declining by 3% a year because leaving money idle costs more. If the town passes those terms through, the five debts at year five total £1,000 × (1 + 0.97 + 0.97² + 0.97³ + 0.97⁴), or £4,708.87. The reduction comes from the loan agreement. The charge on money held by a recipient belongs to whoever collects that charge. The town cannot count the same reduction as revenue for services.
+Alternatively a lender might accept repayments declining by 3% a year. If the town passes those terms through, the five debts at year five total £1,000 × (1 + 0.97 + 0.97² + 0.97³ + 0.97⁴), or £4,708.87. The reduction comes from the loan agreement, so the town cannot also count it as revenue for services.
 
 Secure the actual terms before offering deferral. If only short loans are available, check refinancing at a higher rate and what happens when new lenders decline. [A change to banking](../problems-with-current-land-arrangements/land-mortgage-credit-and-economic-instability.md#does-full-backing-prevent-a-property-boom) gives the town no guarantee that a lender will accept its timing or its risk.
 

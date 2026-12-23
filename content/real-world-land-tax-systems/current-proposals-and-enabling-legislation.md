@@ -1,7 +1,7 @@
 ---
 description: >-
   A dated overview of recent US enabling legislation in Virginia and Kentucky
-  alongside Detroit's unpassed land-tax proposal.
+  alongside Detroit's unpassed land value tax proposal.
 ---
 
 # Current proposals and enabling legislation

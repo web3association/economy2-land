@@ -18,7 +18,7 @@ A site offers a particular position in relation to jobs, customers, transport an
 
 ## The location part of rent
 
-Take two identical shops. Their annual rents are £36,000 beside a station and £26,000 on a quieter road. Suppose £20,000 a year in each case would cover the building, including upkeep, replacement, services and a normal return on the investment. Assume the shops could both be let on these terms today and there are no land charges.
+Take two identical shops. Their annual rents are £36,000 beside a station and £26,000 on a quieter road. Suppose £20,000 a year in each case would cover the building, including upkeep, replacement, services and a normal return on the investment. Assume the shops could both be let on these terms today and there is no land value tax.
 
 That leaves **site rent** of £16,000 a year by the station and £6,000 on the quiet road. The £10,000 difference tells us how much more one location commands. Knowing that difference alone would leave us unable to say what either site was worth on its own.
 
@@ -32,6 +32,6 @@ A right can be valuable even if its holder never collects cash. Someone living i
 
 ## Why the distinction matters
 
-A combined property tax falls on both components. A land value tax (LVT) excludes qualifying improvements. If £2,000 of the extra annual rent from a new shopfront is mistakenly attributed to the site, a tax intended to spare improvements can still [reduce the return to building](../valuing-land/when-an-improvement-enters-the-land-bill.md).
+A combined property tax falls on both components. A land value tax excludes qualifying improvements. If £2,000 of the extra annual rent from a new shopfront is mistakenly attributed to the site, a tax intended to spare improvements can still [reduce the return to building](../valuing-land/when-an-improvement-enters-the-land-bill.md).
 
 [Valuing land](../valuing-land/identifying-owners-and-assessing-site-value.md) explains how to estimate the split. [Annual rent and sale value](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md) explains how a stream of payments relates to a purchase price.

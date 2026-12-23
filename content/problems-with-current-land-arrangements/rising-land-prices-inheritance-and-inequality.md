@@ -25,11 +25,48 @@ Suppose one owner has 25 debt-free sites among 100 identical plots. Each brings 
 
 In both cases one year's income buys another site. The holding grows from 25% to 26% of the town. Next year the 26 sites earn enough for 1.04 sites at the same prices. Collecting half the rent helps the newcomer compete and reduces the value of the existing owner's assets. It leaves that owner's ability to expand out of retained rent unchanged in this example.
 
-What if the owner spends £60,000 each year? Before the charge, £240,000 remains, enough for 80% of another site. Afterwards £90,000 covers 60%. If owners change their spending and buyers revise their bids, the result depends on how much rent is saved and how far prices fall. Buyers of whole properties must also pay for the buildings. Sellers may refuse, lenders may limit borrowing and tenants may have first refusal.
+If owners change their spending and buyers revise their bids, the result depends on how much rent is saved and how far prices fall. Sellers may refuse, lenders may limit borrowing and tenants may have first refusal.
 
-Collecting the full £12,000 would remove this source of funds. At that point the model gives a zero price for the bare income claim. It cannot tell us who gets the next site. People could still value control of a route, use their other wealth or earn a return on buildings. An assessment above the true rent could consume the return to improvements.
+## What happens to the rent the town collects?
 
-If widening access is the aim, compare [rights for the next user](../choosing-land-arrangements/who-gets-the-next-affordable-home.md) and [limits on control of essential sites](../choosing-land-arrangements/when-one-owner-can-block-a-town.md). Follow who actually buys, who funds the purchase and who can refuse access afterwards. A fall in aggregate site prices settles none of those questions.
+Half the rent from all 100 sites is £600,000 a year. Suppose 100 households live in the town and share it equally. Leave out the cost of collecting it for now. Each household receives £6,000, so the newcomer can save £12,000 a year instead of £6,000.
+
+| What the town does | Price of one site | Newcomer's annual saving | Years of saving for one site |
+| --- | ---: | ---: | ---: |
+| Collects nothing | £300,000 | £6,000 | 50 |
+| Collects half and spends it elsewhere | £150,000 | £6,000 | 25 |
+| Collects half and shares it equally | £150,000 | £12,000 | 12½ |
+
+The owner of 25 sites receives £6,000 too. It adds 4% to the £150,000 that owner can invest each year and doubles what the newcomer can. The tax lowers the price of entry. Sharing the receipts is what lets someone without land catch up.
+
+Payments can also raise what households bid for the same few homes, which returns part of the money to landholders as higher rent. The town collects half of any such rise. A family that needs its £6,000 for food or care cannot save it at all. [Services or lower taxes on earnings](../policy-design-and-transition/who-benefits-from-the-revenue.md) can help the newcomer in the same way if they leave more to save.
+
+## How much rent would stop the expansion?
+
+An owner who spends some of the rent loses ground as the town collects more of it. Suppose the owner of 25 sites spends £60,000 a year.
+
+| Share of site rent collected | Rent left after spending £60,000 | Price of one site | Sites bought in a year |
+| --- | ---: | ---: | ---: |
+| None | £240,000 | £300,000 | 0.8 |
+| Half | £90,000 | £150,000 | 0.6 |
+| Three quarters | £15,000 | £75,000 | 0.2 |
+| 80% | £0 | £60,000 | 0 |
+
+At 80% the remaining rent only covers the owner's spending. An owner who needs just £15,000 a year reaches that point at 95%. If superintelligence makes everyday life cheaper, owners can save more of whatever rent they keep, so the share that stops the expansion moves towards the whole rent.
+
+Collecting all of it removes site rent as a source of funds. The model then gives a zero price for the bare income claim, so it cannot tell us who gets the next site. Owners could still use other wealth, borrow or earn a return on buildings.
+
+Suppose each property also has a £200,000 building that earns 4%, or £8,000 a year after upkeep. An owner who saves everything receives £350,000 from 25 properties when the town takes half the site rent, which is the price of one more. When the town takes all of it, they receive £200,000, which is again the price of one more. The return on buildings can fund growth at any rate of land value tax. Where land and permission allow, others can respond by putting up more buildings. Nobody can respond by adding another site beside the station.
+
+## What should a town do about it?
+
+Collect as much of the site rent as the town can [measure reliably](../policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md#what-if-services-are-already-funded). Stopping at half can leave the advantage of existing owners in place. Going beyond the true rent would take part of the return to improvements, so leave a margin for errors in the assessment.
+
+Use the receipts to widen who can buy or rent. A land value tax whose proceeds never reach people without land gives them a lower price and a continuing bill, with no more money to meet either.
+
+Where one owner still gathers sites, add [a higher charge or a limit on combined holdings](#should-a-large-owner-pay-more-for-the-next-site). Deal with control separately. No rate of tax opens [a blocked route](../choosing-land-arrangements/when-one-owner-can-block-a-town.md) or gives [the next user](../choosing-land-arrangements/who-gets-the-next-affordable-home.md) a right to a home.
+
+These conclusions rest on constant rents and prices that adjust fully. If [prices fall by less](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md#implications-for-policy-design), retained rent buys fewer sites but newcomers gain less from the lower price. Follow who actually buys, who funds the purchase and who can refuse access afterwards.
 
 ## Should a large owner pay more for the next site?
 
@@ -37,7 +74,11 @@ Keep the first 25 sites on the same terms. Suppose the town collects half the fi
 
 The large owner has the cash to match the higher bid. It now has less reason to do so for the income alone. An extra £3,000 of annual value from joining neighbouring plots could restore that reason. Check whether the gain comes from a better use, such as shared access for two workshops, or from gaining control of the only route. The first buyer still needs finance.
 
-[New South Wales](https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/understanding-land-tax/how-land-tax-is-calculated) applies thresholds to the combined taxable land value of an owner. This shows how holdings can be assessed together. The rent bands here are illustrative. Enforcing them across related companies or family members calls for evidence of common control, a way to challenge mistakes and limits on the personal information collected.
+[New South Wales](https://www.revenue.nsw.gov.au/taxes-duties-levies-royalties/land-tax/understanding-land-tax/how-land-tax-is-calculated) applies thresholds to the combined taxable land value of an owner. In Taiwan, [an owner's land within the same city or county is added together](https://tytax.tycg.gov.tw/en/cp.aspx?n=4793) and charged at rates rising from 1% to 5.5% of its assessed value, with 0.2% for qualifying owner-occupied homes. Both show that holdings can be assessed together.
+
+The rate on paper is not enough. [A 1998 study of Taiwan](https://www.lincolninst.edu/app/uploads/2024/04/144_lamtsui98.pdf#page=17) reported estimates that the annual tax took only about 0.07% of land value in practice, after low assessments and concessions, and concluded that it did little to discourage accumulating land. A progressive charge needs assessments close to market value and few exemptions.
+
+The rent bands in the example above are illustrative. Enforcing them across related companies or family members calls for evidence of common control, a way to challenge mistakes and limits on the personal information collected.
 
 Compare a higher rate with admitting new bidders, securing access rights and opening finance to people who lack collateral. Consider the higher rate only where concentration still restricts access, common control can be established fairly and the gains outweigh the loss of useful combinations. Budget for no extra receipts if nobody buys above the threshold.
 
@@ -51,9 +92,9 @@ Construction costs, interest rates and planning also shape affordability.
 
 A useful test is to follow one more household. Does an extra dwelling become available, does someone else lose access or does the payment simply change hands? [A permitted block of flats](what-keeps-people-out-of-a-neighbourhood.md) shows how to identify the barrier to adding homes. [A discounted resale](../choosing-land-arrangements/who-gets-the-next-affordable-home.md) shows when the same stock can serve a different household.
 
-## The response: what a land tax changes for households
+## The response: what a land value tax changes for households
 
-**Lower entry costs.** Where future land charges are reflected in sale prices, a buyer pays less upfront. A smaller price can reduce the deposit and initial borrowing required. The annual tax remains, so entry can become easier without the total ongoing cost falling by the same amount.
+**Lower entry costs.** Where future tax bills are reflected in sale prices, a buyer pays less upfront. A smaller price can reduce the deposit and initial borrowing required. The annual tax remains, so entry can become easier without the total ongoing cost falling by the same amount. The effect may also be small. The later of [two studies of Denmark](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md#who-owned-homes-afterwards) found no detectable change in the share of homeowners who were under 35 or in the share who were working on a below-median income.
 
 **Better treatment of new housing.** Removing a building tax increases the return to providing and maintaining homes. Where development is feasible, additional supply and better premises can improve occupiers' choices over the longer term.
 
@@ -69,7 +110,7 @@ A convincing proposal should compare the new bill, taxes removed, relief, transf
 
 ## Can tenants stay through the change?
 
-Consider a family paying £900 a month. After the station opens, a similar flat lets for £1,200. The family can pay £1,000 at most. The landlord's site bill could rise, fall or stay the same. Even a tax cut leaves a reason to seek a new tenant at the going rent.
+Consider a family paying £900 a month. After the station opens, a similar flat lets for £1,200. The family can pay £1,000 at most. The landlord's land value tax bill could rise, fall or stay the same. Even a tax cut leaves a reason to seek a new tenant at the going rent.
 
 A right to renew with a limited increase could protect access to school, work and care immediately. It would matter little if the landlord could end the tenancy without review or make the flat uninhabitable. Tie protection to enforceable repair obligations, a fair process for recovering possession and a route back after necessary works. Decide how the landlord can recover the cost of genuine improvements.
 

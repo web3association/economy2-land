@@ -1,6 +1,6 @@
 # Sources and further reading
 
-This appendix collects background reading, supporting research, practical references and competing arguments. The first ten cover the argument, its strongest objections and the practical obstacles. The [evidence register](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
+This appendix collects background reading, supporting research, practical references and competing arguments. The first ten cover the argument, its strongest objections and the practical obstacles. The [evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) links claims to the findings and their limits.
 
 ## Core reading
 
@@ -22,7 +22,7 @@ A modern academic statement of the case. In its model the best outcome is reache
 
 [**A Land Value Tax for Wales? Claims and contexts**](https://www.gov.wales/sites/default/files/publications/2026-02/testing-land-valuation-methods-a-land-value-tax-for-wales-claims-and-contexts-report.pdf) **(2026), Bryonny Goodwin-Hawkins**
 
-Examines how far evidence supports claims that land taxation could transform housing and development. The report is working-paper version 3.0, January 2026, released with the [full government programme](https://www.gov.wales/testing-land-valuation-methods) in March. The companion technical reports involve several organisations. Commissioned research is not a statement that Wales has adopted LVT.
+Examines how far evidence supports claims that a land value tax could transform housing and development. The report is working-paper version 3.0, January 2026, released with the [full government programme](https://www.gov.wales/testing-land-valuation-methods) in March. The companion technical reports involve several organisations. Commissioned research is not a statement that Wales has adopted a land value tax.
 
 [**Land Tax Changes and Full Capitalisation**](https://onlinelibrary.wiley.com/doi/full/10.1111/1475-5890.12163) **(2018), Anne Kristine Høj, Mads Rahbek Jørgensen and Poul Schou**
 
@@ -59,7 +59,7 @@ The Center's Substack publication, a companion to the book for practical valuati
 * [Mass Appraisal for the Masses: The Basics](https://blog.landeconomics.org/p/mass-appraisal-for-the-masses-the): valuation methods and checks on assessment fairness.
 * [Valuing Land: The Simplest Viable Method](https://blog.landeconomics.org/p/valuing-land-the-simplest-viable): a practical approach to usable land assessments.
 * [How do assessors value land right now?](https://blog.landeconomics.org/p/how-appraisers-value-land): existing assessment practice.
-* [How to Value Land: Korean style!](https://blog.landeconomics.org/p/how-to-value-land-korean-style): a detailed account of South Korea's valuation system. Valuation capacity is distinct from proof of a high-rate LVT's effects.
+* [How to Value Land: Korean style!](https://blog.landeconomics.org/p/how-to-value-land-korean-style): a detailed account of South Korea's valuation system. Valuation capacity is distinct from proof of the effects of a high-rate land value tax.
 * [The Housing Ladder's Broken Promise](https://blog.landeconomics.org/p/the-housing-ladders-broken-promise): the tension between housing affordability and asset appreciation.
 * [Enacting Land Value Return in your hometown](https://blog.landeconomics.org/p/enacting-land-value-return-in-your): local analysis, coalitions and policy implementation.
 
@@ -91,7 +91,7 @@ Compares construction in 15 split-rate Pennsylvania municipalities with 204 othe
 
 [**Land Valuation using Public Records and Kriging: Implications for Land versus Property Taxation in Cities**](https://www.fhfa.gov/sites/default/files/documents/wp2001.pdf) **(2021 version), William D. Larson and Jessica Shui**
 
-Finds valuation differences between vacant and developed land and greater simulated land-tax revenue cyclicality in its Phoenix-area case. A useful challenge to claims that LVT revenues are automatically more stable. An FHFA working paper, later published in the [Journal of Housing Economics](https://doi.org/10.1016/j.jhe.2022.101871).
+Finds valuation differences between vacant and developed land and greater simulated land value tax revenue cyclicality in its Phoenix-area case. A useful challenge to claims that land value tax revenues are automatically more stable. An FHFA working paper, later published in the [Journal of Housing Economics](https://doi.org/10.1016/j.jhe.2022.101871).
 
 [**Detroit could be the largest U.S. city with land value tax, if the state legislature allows it**](https://www.niskanencenter.org/detroit-could-be-the-largest-u-s-city-with-land-value-tax-if-the-state-legislature-allows-it/) **(2023), Andrew Justus and Alex Armlovich, Niskanen Center**
 
@@ -99,7 +99,7 @@ The authors consider Detroit and Pittsburgh. For Altoona, compare [the federal a
 
 [**Three-rate property taxation and housing construction**](https://ideas.repec.org/a/eee/juecon/v65y2009i3p305-313.html) **(2009), Teemu Lyytikäinen**
 
-Finds that Finnish municipalities adding a tax on undeveloped housing land saw single-family housing starts rise by about 12%. Evidence on a charge for holding unbuilt land, not on a general LVT. Published in the Journal of Urban Economics.
+Finds that Finnish municipalities adding a tax on undeveloped housing land saw single-family housing starts rise by about 12%. Evidence on a charge for holding unbuilt land, not on a general land value tax. Published in the Journal of Urban Economics.
 
 [**An Introduction to Two-Rate Taxation of Land and Buildings**](https://ideas.repec.org/a/fip/fedlrv/y2005imayp359-374nv.87no.3.html) **(2005), Jeffrey P. Cohen and Cletus C. Coughlin**
 
@@ -108,6 +108,10 @@ A central-bank primer on the theory, the Pennsylvania history and the studies me
 [**Understanding the economy-wide efficiency and incidence of major Australian taxes**](https://treasury.gov.au/publication/understanding-the-economy-wide-efficiency-and-incidence-of-major-australian-taxes) **(2015), Australian Treasury**
 
 Model-based comparison ranking stamp duty on property transfers among the least efficient major taxes and a broad-based land tax as the most efficient. Results depend on the model's assumptions, including foreign ownership of land.
+
+[**Policies and Mechanisms on Land Value Capture: Taiwan Case Study**](https://www.lincolninst.edu/app/uploads/2024/04/144_lamtsui98.pdf) **(1998), Alven H.S. Lam and Steve Wei-cho Tsui**
+
+Compares Taiwan's annual land value tax with its tax on gains at sale. Useful for the gap between the rates in law and the share of land value collected. A Lincoln Institute working paper with data up to the mid-1990s, so check current rates with [the local tax authority](https://tytax.tycg.gov.tw/en/cp.aspx?n=4794).
 
 ## Land values, housing, credit and local examples
 
@@ -119,6 +123,10 @@ Broadens the problem statement to ownership, mortgage credit, financialisation a
 
 Models linking land prices, finance and wealth distribution. The models explain how lending can influence the distribution of wealth. An NBER working paper.
 
+[**Availability, Affordability and Volatility: the case of Hong Kong Housing Market**](https://mpra.ub.uni-muenchen.de/58770/) **(2014), Charles Ka Yui Leung and Edward Chi Ho Tang**
+
+Tests whether government land sales help to predict house prices and completions, for readers concerned that a public landlord might profit from scarcity.
+
 [**Metropolitan Land Values**](https://doi.org/10.1162/rest_a_00710) **(2018), David Albouy, Gabriel Ehrlich and Minchul Shin**
 
 Transaction-based estimates across US metropolitan areas. Useful for explaining scale, spatial variation and measurement, with explicit historical dates and coverage. Published in the Review of Economics and Statistics, with a [free author manuscript](https://static1.squarespace.com/static/62f1eb5aa4471e693f087c96/t/63059716fa08022c8d214926/1661310748868/landvalue_index.pdf).
@@ -129,7 +137,7 @@ Accessible history of land, collateral and financial systems. Consider how a cha
 
 [**Housing Taxation in OECD Countries**](https://www.oecd.org/en/publications/2022/07/housing-taxation-in-oecd-countries_1ee79763/full-report.html) **(2022), OECD**
 
-Comparative evidence on housing taxation, wealth, age and tenure. Places LVT within the wider system of transaction taxes, recurrent taxes and housing tax privileges. The related tax-growth literature concerns broad recurrent immovable-property categories. It leaves open the effect of charging only for sites.
+Comparative evidence on housing taxation, wealth, age and tenure. Places a land value tax within the wider system of transaction taxes, recurrent taxes and housing tax privileges. The related tax-growth literature concerns broad recurrent immovable-property categories. It leaves open the effect of charging only for sites.
 
 [**The Price of Residential Land for Counties, ZIP Codes, and Census Tracts in the United States**](https://www.fhfa.gov/research/papers/wp1901) **(2019), Morris A. Davis, William D. Larson, Stephen D. Oliner and Jessica Shui**
 
@@ -145,7 +153,7 @@ Finds that the main limit on large housing sites in England is how fast the loca
 
 [**Speculative Vacancies reports**](https://www.prosper.org.au/speculative-vacancy-reports/)**, Prosper Australia**
 
-Useful research questions and Australian data. Low water use is a vacancy proxy, not proof of speculative intent. The related [Total Resource Rents of Australia](https://www.prosper.org.au/2013/12/total-resource-rents-of-australia-2/) (2013) gives broad resource-rent estimates, which are not identical to collectible site-tax revenue.
+Useful research questions and Australian data. Low water use is a vacancy proxy, not proof of speculative intent. The related [Total Resource Rents of Australia](https://www.prosper.org.au/2013/12/total-resource-rents-of-australia-2/) (2013) gives broad resource-rent estimates, which are not identical to collectible land value tax revenue.
 
 [**What's the value of a great downtown? Joe Minicozzi can tell you exactly, in dollars and cents**](https://www.smartgrowthamerica.org/knowledge-hub/news/whats-the-value-of-a-great-downtown-joe-minicozzi-can-tell-you-exactly-in-dollars-and-cents/)**, Smart Growth America**
 
@@ -175,7 +183,7 @@ The city's proposal, projections and estimator guidance. It illustrates how a lo
 
 [**Standard on Mass Appraisal of Real Property**](https://www.iaao.org/wp-content/uploads/Standard_on_Mass_Appraisal.pdf) **(revised 2025), International Association of Assessing Officers**
 
-The professional reference for assessment methods, quality, equity and accuracy. Useful for describing an accountable valuation system and its audit requirements. A professional standard does not itself establish the effects of LVT.
+The professional reference for assessment methods, quality, equity and accuracy. Useful for describing an accountable valuation system and its audit requirements. A professional standard does not itself establish the effects of a land value tax.
 
 [**Official land valuation guidance**](https://www.nsw.gov.au/housing-and-construction/land-values-nsw/why-land-values)**, NSW Valuer General**
 
@@ -191,7 +199,7 @@ A real land-tax administration covering assessed values, local rates, liabilitie
 
 [**Grundsteuer B guidance**](https://fm.baden-wuerttemberg.de/de/steuern/grundsteuer/faq-zur-grundsteuer)**, Baden-Württemberg Ministry of Finance**
 
-The official FAQ, in German, on a contemporary land-value-based model operating from 2025. Useful for seeing assessment by land area and standard land value, together with residential adjustments. Distinguish it from the agricultural tax and from a uniform pure LVT.
+The official FAQ, in German, on a contemporary land-value-based model operating from 2025. Useful for seeing assessment by land area and standard land value, together with residential adjustments. Distinguish it from the agricultural tax and from a uniform land value tax.
 
 [**Local reports, implementation and tools**](https://landeconomics.org/)**, Center for Land Economics**
 
@@ -221,7 +229,7 @@ Technical background for the relationship between local public spending, populat
 
 [**Agrarian Justice**](https://thomaspaine.org/major-works/agrarian-justice/) **(1797), Thomas Paine**
 
-An accessible ethical argument distinguishing natural inheritance from improvements and connecting compensation for exclusion to universal provision. Paine's proposed funding instrument is not identical to a modern annual LVT.
+An accessible ethical argument distinguishing natural inheritance from improvements and connecting compensation for exclusion to universal provision. Paine's proposed funding instrument is not identical to a modern annual land value tax.
 
 [**Principles of Political Economy and Taxation, chapter 2, On Rent**](https://www.econlib.org/library/Ricardo/ricP.html?chapter_num=3) **(1817), David Ricardo**
 
@@ -233,7 +241,7 @@ One of two jurisdiction-specific ownership histories, with Andy Wightman's [The 
 
 [**Rentier Capitalism**](https://www.versobooks.com/products/871-rentier-capitalism) **(2020), Brett Christophers**
 
-Context on income from controlling scarce assets. His earlier book, The New Enclosure (2018), covers public land disposal. The broader rentier concept extends beyond site rent and LVT.
+Context on income from controlling scarce assets. His earlier book, The New Enclosure (2018), covers public land disposal. The broader rentier concept extends beyond site rent and a land value tax.
 
 [**Evaluating the permanence of forest conservation following the end of payments for environmental services in Uganda**](https://documents1.worldbank.org/curated/en/867301589223292444/pdf/Evaluating-the-permanence-of-forest-conservation-following-the-end-of-payments-for-environmental-services-in-Uganda.pdf) **(2018), Seema Jayachandran and colleagues**
 
@@ -249,17 +257,21 @@ Primary and archival context for the politics inspired by George. Winston Church
 
 [**Tax Policy Reform and Economic Growth**](https://www.doi.org/10.1787/9789264091085-en) **(2010), OECD**
 
-A cross-country ranking of tax types by their effect on growth, placing recurrent taxes on immovable property as the least harmful. It concerns property taxes broadly, not a pure LVT.
+A cross-country ranking of tax types by their effect on growth, placing recurrent taxes on immovable property as the least harmful. It concerns property taxes broadly, not a pure land value tax.
 
 [**A Tax on Land Value Is Neutral**](https://doi.org/10.1086/NTJ41862425) **(1982), T. Nicolaus Tideman**
 
-Part of the technical debate on whether a land tax changes the timing of development, published in the National Tax Journal. Richard Arnott's [Neutral Property Taxation](https://www.nber.org/papers/w8913) (2002), an NBER working paper, continues it. The answer depends on how site value is defined after development.
+Part of the technical debate on whether a land value tax changes the timing of development, published in the National Tax Journal. Richard Arnott's [Neutral Property Taxation](https://www.nber.org/papers/w8913) (2002), an NBER working paper, continues it. The answer depends on how site value is defined after development.
+
+[**Artificial Intelligence and Its Implications for Income Distribution and Unemployment**](https://nber.org/papers/w24174) **(2019), Anton Korinek and Joseph E. Stiglitz**
+
+A model of who gains when machines can replace labour. It explains why the return can move to factors that cannot be reproduced, such as land, and why a tax on that return could compensate workers. These are theoretical results. [The published chapter](https://business.columbia.edu/sites/default/files-efs/imce-uploads/Joseph_Stiglitz/The%20Economics%20of%20Artificial%20Intelligence%20-%20Chapter%2014_0.pdf) is free to read.
 
 ## Alternatives, critiques and wider debates
 
 [**Global Compendium of Land Value Capture Policies**](https://www.oecd.org/en/publications/global-compendium-of-land-value-capture-policies_4f9559ee-en.html) **(2022), OECD and Lincoln Institute of Land Policy**
 
-A comparative reference for distinguishing recurring LVT from development charges, infrastructure levies, land readjustment and public land leasing. Related mechanisms should not be treated as identical evidence.
+A comparative reference for distinguishing a land value tax from development charges, infrastructure levies, land readjustment and public land leasing. Related mechanisms should not be treated as identical evidence.
 
 [**The Natural Economic Order, Part II: Free-Land**](https://www.silvio-gesell.de/the-natural-economic-order.html) **(1916), Silvio Gesell**
 
