@@ -20,7 +20,7 @@ within Economy2.
 ## Checking both sites
 
 The pull request workflow checks navigation, relative page links, images,
-GitBook spacing and Mintlify generation and style. Download the `land-sites`
+GitBook spacing and Mintlify generation and style. Download the `published-sites`
 artifact to inspect both complete outputs, including GitBook's hidden files.
 
 To build locally, use Python 3.11 and a checkout of
@@ -29,7 +29,7 @@ revision pinned in [the workflow](.github/workflows/docs-check.yml).
 Choose an output directory that does not already exist.
 
 ```sh
-PYTHONPATH=/path/to/docs-tooling python3.11 scripts/build.py build
+python3.11 /path/to/docs-tooling/build_sites.py build
 ```
 
 ## Publishing
