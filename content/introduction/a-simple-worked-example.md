@@ -42,9 +42,9 @@ Assume for now that everyone pays on time and the two taxes cost the same to col
 
 Under the original tax, an improvement adding £100,000 to building value adds £1,000 to the annual bill. Under the land value tax it adds nothing, provided site value and the rate stay the same.
 
-For the same improvement the half shift adds £500 if rates stay fixed. The owner of the empty plot pays the same site bill whether it stays empty or gains a building. Removing the extra bill for building can make a project worthwhile. A site bill due either way may change the decision to sell while leaving the choice between [building and waiting](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md#compare-building-now-with-waiting) unchanged.
+For the same improvement the half shift adds £500 if rates stay fixed. The owner of the empty plot pays the same land value tax whether it stays empty or gains a building. Removing the extra bill for building can make a project worthwhile. A bill due either way may change the decision to sell while leaving the choice between [building and waiting](../problems-with-current-land-arrangements/taxing-work-and-improvement-while-favouring-land-holding.md#compare-building-now-with-waiting) unchanged.
 
-That depends on valuing the site accurately. If the valuer counts part of a new extension as land, the family still pays for building it. [When an improvement enters the site bill](../valuing-land/when-an-improvement-enters-the-land-bill.md) works out how much, and [Should the town change its tax?](../choosing-a-reform/should-the-town-change-its-tax.md) shows when the mistake is large enough to stop the work.
+That depends on valuing the site accurately. If the valuer counts part of a new extension as land, the family still pays for building it. [When an improvement is taxed as land](../valuing-land/when-an-improvement-enters-the-land-bill.md) works out how much, and [Should the town change its tax?](../choosing-a-reform/should-the-town-change-its-tax.md) shows when the mistake is large enough to stop the work.
 
 This compares tax bills. It does not forecast rents, prices or development. The [expanded model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) follows different households and tests other assumptions.
 

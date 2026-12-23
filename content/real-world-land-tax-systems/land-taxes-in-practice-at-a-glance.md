@@ -21,4 +21,4 @@ A system for valuing parcels, a tax that changes what owners pay and a power to 
 | [Singapore and Hong Kong](../background/singapore-and-hong-kong-public-land-leasing.md) | Public leases, premiums and government rent. | A lease can reserve control over future use. A tax on privately held sites serves a different function. |
 | [Virginia, Kentucky and Detroit](current-proposals-and-enabling-legislation.md) | State powers for specified places in Virginia and Kentucky, and a proposed change in Detroit. | Authority to adopt a tax and household projections both precede any measured results. |
 
-An operating system shows that land can be assessed and billed. It does not by its existence show what a higher-rate land tax would do. [The evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) covers measured effects.
+An operating system shows that land can be assessed and billed. It does not by its existence show what a higher-rate land value tax would do. [The evidence page](../evidence-and-worked-examples/evidence-register-and-research-priorities.md) covers measured effects.

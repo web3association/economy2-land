@@ -31,9 +31,9 @@ Exemptions, relief, non-collection and administration affect the amount availabl
 
 Capitalisation can reduce land's sale value without reducing the underlying site rent by the same amount. It changes the relationship between an asset estimate and a proposed tax on capital value. Multiplying an old stock estimate by a rate can therefore be internally inconsistent.
 
-[Dan Neidle's 2026 model](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) provides a UK example. It replaces council tax and stamp duty on homes in England with an annual tax on the land under them. In the central case a flat rate of 1.28% of land value raises the same money, and 68.4% of homes pay less than their current council tax. The largest increases fall on prime London and the commuter belt.
+[Dan Neidle's 2026 model](https://taxpolicy.org.uk/2026/07/12/what-would-a-land-value-tax-actually-do/) provides a UK example. It replaces council tax and stamp duty on homes in England with a land value tax on the same homes. In the central case a flat rate of 1.28% of land value raises the same money, and 68.4% of homes pay less than their current council tax. The largest increases fall on prime London and the commuter belt.
 
-Protecting people through the change raises the rate. Crediting stamp duty that owners paid recently takes it to 1.41%. Letting households defer part of a large increase as well takes it to 1.46%. Neidle supports taxing land but concludes that a full switch is not viable without measures like these, and prefers to phase it in over a long period.
+Protecting people through the change raises the rate. Crediting stamp duty that owners paid recently takes it to 1.41%. Letting households defer part of a large increase as well takes it to 1.46%. Neidle supports a land value tax but concludes that a full switch is not viable without measures like these, and prefers to phase it in over a long period.
 
 The study covers homes only and replaces two taxes. It says little about whether land could replace every tax. Its results depend on assumptions about land's share of property values and are not observed outcomes.
 
@@ -43,7 +43,7 @@ Interest rates, demand, permissions and economic conditions affect site values.
 
 A fixed percentage of current sale value produces changing receipts. A fixed-revenue system can adjust rates, but then household burdens and effective rates respond differently. Averaging and reserves can moderate particular changes while creating lags and costs.
 
-[Larson and Shui's Phoenix-area study](https://www.fhfa.gov/sites/default/files/documents/wp2001.pdf) finds greater cyclicality in simulated land-tax receipts than in a base-period revenue-neutral property tax. This is setting-specific evidence against assuming automatic stability.
+[Larson and Shui's Phoenix-area study](https://www.fhfa.gov/sites/default/files/documents/wp2001.pdf) finds greater cyclicality in simulated land value tax receipts than in a base-period revenue-neutral property tax. This is setting-specific evidence against assuming automatic stability.
 
 ## What the Henry George theorem establishes
 

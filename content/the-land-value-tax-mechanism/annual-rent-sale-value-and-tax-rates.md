@@ -18,7 +18,7 @@ The bills match in these examples, but the percentages refer to different things
 
 ## The tax can change the sale value
 
-Buyers can offer less for land that comes with a permanent annual tax. If the charge is based on sale value, that lower price can also reduce the amount the tax raises at a fixed rate. The [model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) shows the calculation.
+Buyers can offer less for land that comes with a permanent annual tax. If the tax is based on sale value, that lower price can also reduce the amount the tax raises at a fixed rate. The [model town](../evidence-and-worked-examples/a-model-town-tax-bills-land-prices-and-sensitivity-tests.md) shows the calculation.
 
 Suppose the site yields £12,000 every year forever. A buyer needs a 4% annual return after tax. If the tax takes 1% of the sale price each year, the same £12,000 must cover both 4% for the buyer and 1% for the town. Dividing £12,000 by 5% gives a sale price of £240,000.
 
@@ -49,11 +49,11 @@ Site rent usually has to be estimated. Ground leases provide direct evidence whe
 
 There is no exact share at which every town should switch. Compare the errors that survive appeal under each base at the rate proposed. Whichever is used, state the share of annual site rent collected. A rate of 4% on sale value sounds small and takes half the rent in the table above.
 
-## When does a lower return offset the charge?
+## When does a lower return offset the tax?
 
 Return to the £12,000 site and compare two changes separately. Suppose buyers accept a lower annual return on the price they pay. This might happen if the alternatives become less rewarding. The figures assume a constant rent, no expected growth and a positive required return. They describe four possible equilibria under those assumptions.
 
-| Buyers require | Annual site bill | Annual rent left to buyer | Price supported |
+| Buyers require | Annual land value tax | Annual rent left to buyer | Price supported |
 | --- | ---: | ---: | ---: |
 | 4% | £0 | £12,000 | £300,000 |
 | 4% | £6,000 | £6,000 | £150,000 |
@@ -70,7 +70,7 @@ As long as buyers require the same positive return and rents are constant, the r
 
 ## Keep calculations consistent
 
-A tax shift can remove another liability, change public services or affect demand, so its net effect differs from adding a new charge with no offset.
+A tax shift can remove another liability, change public services or affect demand, so its net effect differs from adding a new land value tax with no offset.
 
 A proposal should say whether it uses starting assessments, adjusted sale values or annual rental estimates. It should also distinguish a fixed rate, which lets receipts change with the base, from a fixed revenue target, which requires the rate to adjust.
 

@@ -34,9 +34,9 @@ Communities help create value that becomes attached to particular titles. People
 
 A person can securely use a location while contributing part of its value to the community. Private possession and public collection of site value are separate choices.
 
-A land value tax (LVT) can share the advantages that nature, neighbours, public institutions and infrastructure give a site. The owner may also have contributed to making the place valuable. Allow for that work when judging the gain available to share.
+A land value tax can share the advantages that nature, neighbours, public institutions and infrastructure give a site. The owner may also have contributed to making the place valuable. Allow for that work when judging the gain available to share.
 
-A recurring charge follows assessed site value. Under the same rate, a more valuable site contributes more and a less valuable one contributes less. Revaluation updates the relationship as locations change. The authority does not need to identify every person's contribution to an increase. It assesses the site's combined value while excluding qualifying private improvements.
+The tax follows assessed site value. Under the same rate, a more valuable site contributes more and a less valuable one contributes less. Revaluation updates the relationship as locations change. The authority does not need to identify every person's contribution to an increase. It assesses the site's combined value while excluding qualifying private improvements.
 
 How much to share depends partly on the source of the gain. An owner may have organised the project or carried the risk that it would fail. Compare [the return to discovery](../land-and-ownership/who-should-receive-site-rent.md) with the benefit of exclusive access once the project exists. When a town wants to recover its own investment, [separate the gain caused by that investment](../choosing-land-arrangements/paying-for-a-new-station.md) from growth that would have happened anyway.
 

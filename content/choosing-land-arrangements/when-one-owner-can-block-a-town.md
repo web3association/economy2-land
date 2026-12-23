@@ -22,11 +22,11 @@ Take away the second route and divide the original road into two successive stre
 
 The difference is whether the builders need **either** route or **both** stretches. Independent owners of alternative routes can compete. Independent owners of indispensable stretches each have a veto. In the second case, negotiate a single price for the whole route conditional on obtaining every right. Agree how the money will be divided and how later users can get access. A joint agreement that leaves all future users at the mercy of a single gatekeeper has solved only the first project.
 
-## What does an annual charge change?
+## What does a land value tax change?
 
-Suppose the road owner owes £20,000 each year with or without an agreement. A bill can make delay harder to finance. It leaves the extra amount earned by agreeing to access today unchanged if the same bill is due either way. Selling the road merely transfers the power to refuse.
+Suppose the road owner owes £20,000 of land value tax each year with or without an agreement. A bill can make delay harder to finance. It leaves the extra amount earned by agreeing to access today unchanged if the same bill is due either way. Selling the road merely transfers the power to refuse.
 
-A charge assessed on the prospect of monopoly income might return some of that income to the community. If the authority finances a service from it, opening a competing route now threatens the service budget. A town seeking access should estimate revenue again **after** reducing the owner's power.
+A tax assessed on the prospect of monopoly income might return some of that income to the community. If the authority finances a service from it, opening a competing route now threatens the service budget. A town seeking access should estimate revenue again **after** reducing the owner's power.
 
 ## Is refusal itself the problem?
 
@@ -55,4 +55,4 @@ A council, trust or cooperative can favour insiders too. Publish access conditio
 
 ## Can a time limit on a veto do more than another tax?
 
-Suppose the town has secured an alternative route, but it takes two years to open. A permanent right over a neighbour's land could impose costs long after the need ends. Compare a paid two-year crossing agreement with the cost to users of waiting. Cover upkeep and damage, agree who can extend access if the project slips and provide a hearing for anyone whose prior rights are affected. If the second route is cancelled, reopen the permanent access decision. A higher site bill alone leaves the owner able to refuse the crossing throughout.
+Suppose the town has secured an alternative route, but it takes two years to open. A permanent right over a neighbour's land could impose costs long after the need ends. Compare a paid two-year crossing agreement with the cost to users of waiting. Cover upkeep and damage, agree who can extend access if the project slips and provide a hearing for anyone whose prior rights are affected. If the second route is cancelled, reopen the permanent access decision. A higher land value tax bill alone leaves the owner able to refuse the crossing throughout.

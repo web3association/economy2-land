@@ -29,7 +29,7 @@ Where the distribution of errors is uncertain, compare a year of proposed bills 
 | Promise | Measure and comparison | Action if it fails |
 | --- | --- | --- |
 | Keep possession secure | Contested titles, enforcement before review, forced sales and displaced tenants, including those who move | Suspend the disputed action, restore the right where possible and fund redress |
-| Keep improvements out of site bills | [Changes after comparable renovations](../valuing-land/when-an-improvement-enters-the-land-bill.md), including sites whose owners never appeal | Correct the class of affected bills and refund overpayments |
+| Keep improvements out of land value tax bills | [Changes after comparable renovations](../valuing-land/when-an-improvement-enters-the-land-bill.md), including sites whose owners never appeal | Correct the class of affected bills and refund overpayments |
 | Maintain services | Cash collected after appeals and hardship, borrowing headroom and arrears through a downturn | Fund the shortfall or reduce the next step before increasing exposure |
 | Improve access | Occupied homes, waiting times, full housing costs and access to work for comparable households | Test connections, finance and allocation rules before enlarging the tax shift |
 | Share location gains | Net rent retained by different holders, benefits received and who controls entry after resale | Revisit the lease, tax base or access terms if control or gains simply move to another intermediary |

@@ -1,5 +1,5 @@
 ---
-description: "Compare a charge on all sites with one that ends when a home is occupied or building begins."
+description: "Compare a land value tax on all sites with a charge that ends when a home is occupied or building begins."
 ---
 
 # When should an empty site cost more?
@@ -16,7 +16,7 @@ For this illustration, treat each rule as a separate change to the present one. 
 
 | Change | Difference before | Change in the advantage of building | Difference after |
 | --- | ---: | ---: | ---: |
-| Add £2,000 a year to the site bill under both uses | −£1,000 | £0 | −£1,000 |
+| Add £2,000 a year of land value tax under both uses | −£1,000 | £0 | −£1,000 |
 | Remove the extra £3,000 tax on the building | −£1,000 | +£3,000 | +£2,000 |
 | Charge £2,000 only while the plot remains undeveloped | −£1,000 | +£2,000 | +£1,000 |
 | Make the owner pay £2,000 less for a connection each year | −£1,000 | +£2,000 | +£1,000 |

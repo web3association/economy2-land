@@ -16,13 +16,13 @@ If an owner installs irrigation, the resulting increase in income may reflect th
 
 Compare three versions of that farm. For illustration the town charges half of estimated annual site rent.
 
-| What can the holder do? | Annual site rent for assessment | Annual charge |
+| What can the holder do? | Annual site rent for assessment | Annual land value tax |
 | --- | ---: | ---: |
 | Farm under a binding restriction with no credible prospect of conversion | £15,000 | £7,500 |
 | Build now on a serviced site where housing is feasible | £55,000 | £27,500 |
 | Build now but qualify for a concession while farming | £15,000 | £7,500 |
 
-In the second case a builder could pay £55,000 a year for the bare site after allowing for construction, finance, required works and risk. Continuing to farm leaves a £12,500 gap between the farm's site income and the charge. A private owner can meet it from other income, seek a tenant or sell. A tenant farmer with no power to change use has fewer choices. Check who controls conversion and who would receive the gain before deciding who owes the charge.
+In the second case a builder could pay £55,000 a year for the bare site after allowing for construction, finance, required works and risk. Continuing to farm leaves a £12,500 gap between the farm's site income and the tax. A private owner can meet it from other income, seek a tenant or sell. A tenant farmer with no power to change use has fewer choices. Check who controls conversion and who would receive the gain before deciding who owes the tax.
 
 In the third case the town gives up £20,000 a year while leaving the owner free to develop. Even token farming could be worthwhile if it secures that reduction. If the purpose is to give a family time to move, compare a temporary credit or [deferral](can-the-resident-stay-and-the-town-still-pay.md). If the purpose is to preserve the field, compare an enforceable restriction or a contract for the public benefit itself. Budget for any compensation and for the homes that would have to be built elsewhere.
 

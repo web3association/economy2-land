@@ -50,16 +50,16 @@ The town has also acquired an asset worth £300,000. Interest consumes the rent 
 
 ## What if existing owners receive the same protection?
 
-Compare that purchase with a permanent annual charge of £6,000 on the same privately held plot. Keep the £12,000 rent, 4% discount rate and borrowing cost. Assume the price adjusts fully and ignore administration. A buyer now keeps £6,000 a year, so offers £150,000. The existing owner loses £150,000 of sale value.
+Compare that purchase with a permanent land value tax of £6,000 a year on the same privately held plot. Keep the £12,000 rent, 4% discount rate and borrowing cost. Assume the price adjusts fully and ignore administration. A buyer now keeps £6,000 a year, so offers £150,000. The existing owner loses £150,000 of sale value.
 
 | Payment to the existing owner | Town's borrowing | Annual interest | Income left after interest |
 | --- | ---: | ---: | ---: |
 | Buy the whole plot | £300,000 | £12,000 | £0 of £12,000 rent |
-| Introduce the charge and compensate the full price fall | £150,000 | £6,000 | £0 of £6,000 tax |
+| Introduce the tax and compensate the full price fall | £150,000 | £6,000 | £0 of £6,000 tax |
 | Compensate half the price fall | £75,000 | £3,000 | £3,000 of £6,000 tax |
 | Pay no compensation | £0 | £0 | £6,000 of £6,000 tax |
 
-Under full compensation the town holds the future tax claim and the owner keeps a site worth £150,000 plus £150,000 in cash. Offering less gives the town income to spend because the existing owner bears more of the loss. A different purchase-price response, interest rate or [transition policy](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) changes that comparison. If the charge replaces an existing tax, value the **net** change before estimating any loss.
+Under full compensation the town holds the future tax claim and the owner keeps a site worth £150,000 plus £150,000 in cash. Offering less gives the town income to spend because the existing owner bears more of the loss. A different purchase-price response, interest rate or [transition policy](../policy-design-and-transition/existing-owners-low-incomes-and-displacement-risks.md) changes that comparison. If the new tax replaces an existing one, value the **net** change before estimating any loss.
 
 ## When is control worth acquiring?
 

@@ -32,7 +32,7 @@ Repeat the neighbourhood 100 times. The town has 300 sites, a combined assessmen
 | --- | ---: | ---: | --- |
 | Combined tax | £681.82 | £996.67 | No |
 | Half shift | £566.72 | £847.05 | No |
-| Site only, with the same £30,000 error | £451.61 | £697.43 | No |
+| Land value tax, with the same £30,000 error | £451.61 | £697.43 | No |
 | Full allowance for the work | £0 | £0 | Yes |
 
 For the land value tax, the new bill is £2,100,000 × £330,000 ÷ £90,030,000. Subtract £7,000 to get £697.43. For the combined tax use £700,000 ÷ £210,100,000 and subtract £6,000 from the resulting bill. The half shift takes the average.
@@ -69,9 +69,9 @@ Check how many additional projects each option delivers after these responses. I
 
 Return to the **three-site town** and the original £30,000 error. With a net benefit of **£500** instead of £600, the half shift no longer induces this extension. The full shift and the full allowance still do. With a benefit of **£800**, the project already proceeds. In that case none of the changes delivers an additional room.
 
-Now change the error. With £60,000 misallocated to land, the site-only increment becomes £875 at a fixed budget. The household now owes £21,000 × £360,000 ÷ £960,000, or £7,875, instead of £7,000. A move to land could stop even the £800 project.
+Now change the error. With £60,000 misallocated to land, the increment under the land value tax becomes £875 at a fixed budget. The household now owes £21,000 × £360,000 ÷ £960,000, or £7,875, instead of £7,000. A move to land could stop even the £800 project.
 
-Finally, suppose site valuation is accurate but the family has only £6,500 a year available for tax after financing the work. The extra room brings no cash income. Under the half shift the extra bill of £340.91 is worth paying for a £600 benefit, yet the family cannot pay the resulting £6,840.91. Would a smaller shift solve this? Even the combined bill after extending is £6,681.82. Every blend of that bill and the £7,000 site bill exceeds the cash limit. A sufficient allowance, direct support or [affordable deferral](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) could change the decision.
+Finally, suppose site valuation is accurate but the family has only £6,500 a year available for tax after financing the work. The extra room brings no cash income. Under the half shift the extra bill of £340.91 is worth paying for a £600 benefit, yet the family cannot pay the resulting £6,840.91. Would a smaller shift solve this? Even the combined bill after extending is £6,681.82. Every blend of that bill and the £7,000 land value tax bill exceeds the cash limit. A sufficient allowance, direct support or [affordable deferral](../policy-design-and-transition/can-the-resident-stay-and-the-town-still-pay.md) could change the decision.
 
 A lower bill for one site raises another's share of the budget. Count the value of the extra space less the real costs to provide it, the effects on neighbours and the resources used in assessment, disputes and finance. Treat the redistribution of bills separately. A saving of £5,000 on the flats is important to the recipient but adds no housing by itself.
 
@@ -87,17 +87,17 @@ This compares resources used when the project is the only additional benefit. Th
 
 Suppose every improvement proceeds anyway. A town might still favour collecting more from holders of high-value sites because [others also have a claim to the value of a location](../land-and-ownership/who-should-receive-site-rent.md). In the example each site offers the same advantages. In the original £21,000 comparison, charging £7,000 to each reflects that principle. A household that wants contributions more closely related to current income has a serious objection. A property with several flats may serve far more people and draw more on some services. The town has to defend its choice of base separately from the claim about building.
 
-For broad recurring revenue, favour a site base where valuations hold up, the town can administer protection and the burden better reflects the community's aims. A half shift is justified if it secures most of the gains within those limits. It need never lead to a full shift. Keep the combined tax where it performs as well after realistic costs or where the site estimate systematically charges for improvements.
+For broad recurring revenue, favour a land value tax where valuations hold up, the town can administer protection and the burden better reflects the community's aims. A half shift is justified if it secures most of the gains within those limits. It need never lead to a full shift. Keep the combined tax where it performs as well after realistic costs or where the site estimate systematically charges for improvements.
 
 ## What if every extension is built?
 
 Return to the original £21,000 budget and starting assessments. A complete allowance for new work leaves the original annual bills of £6,000 on the house, £12,000 on the flats and £3,000 on the empty plot. Each site offers the same location advantages. The allowance protects a new extension while continuing to charge the existing flats four times as much as the empty plot. The land value tax collects £7,000 from each. A town could reasonably prefer the latter even if the building count is identical.
 
-If the allowance extends to every existing building as well, what remains in the tax base? With accurate deductions for all improvements, the remaining £900,000 is the site base itself. The choice then turns on which assessment method is more dependable, how to handle mistakes and how to protect people through the transition. [Test the share of annual rent retained by owners](../policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md#what-if-services-are-already-funded) as well as the balance of the budget.
+If the allowance extends to every existing building as well, what remains in the tax base? With accurate deductions for all improvements, the remaining £900,000 is exactly the base a land value tax would use. The choice then turns on which assessment method is more dependable, how to handle mistakes and how to protect people through the transition. [Test the share of annual rent retained by owners](../policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md#what-if-services-are-already-funded) as well as the balance of the budget.
 
 ## What if the money came from earnings instead?
 
-An income tax collected through payroll is the strongest rival to a tax on sites. Employers already report wages, nobody has to value land and the bill falls when earnings fall. Compare the two on the same services.
+An income tax collected through payroll is the strongest rival to a land value tax. Employers already report wages, nobody has to value land and the bill falls when earnings fall. Compare the two on the same services.
 
 Take a separate town with 100 sites, each worth £12,000 a year in site rent. Seventy-five households own their homes. The other 25 rent from a landlord who lives elsewhere and owns 25 sites. All 100 households earn £30,000 a year and the town needs £600,000. It can tax earnings at 20% or collect half the site rent. Assume for now that rents stay the same and both taxes cost the same to run.
 
@@ -108,7 +108,7 @@ Take a separate town with 100 sites, each worth £12,000 a year in site rent. Se
 | Owner of 25 let sites | £0 | £150,000 |
 | Total from 25 renters, 75 homeowners and the landlord | £600,000 | £600,000 |
 
-**Work.** Someone is offered an extra shift worth £1,000. The time and travel are worth £850 to them. Under the income tax they keep £800 and turn it down. Under the land value tax they keep £1,000 and gain £150. A site bill stays the same whether they take the shift or not.
+**Work.** Someone is offered an extra shift worth £1,000. The time and travel are worth £850 to them. Under the income tax they keep £800 and turn it down. Under the land value tax they keep £1,000 and gain £150. A land value tax bill stays the same whether they take the shift or not.
 
 **Buying more sites.** If the households that rent can save £6,000 a year while paying income tax, they can save £12,000 without it. The price of a site falls from £300,000 to £150,000, so it takes 12½ years of saving instead of 50. The large owner can [still buy one site a year](../problems-with-current-land-arrangements/rising-land-prices-inheritance-and-inequality.md#can-rent-buy-the-next-site) unless the town collects more of the rent or the owner spends some of it.
 

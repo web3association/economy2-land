@@ -18,8 +18,8 @@ Replacing it using the initial £900,000 land base requires a rate of 2⅓%. Eac
 
 Now suppose the sites are assessed at £240,000, £360,000 and £300,000 while the total land base remains £900,000. The target stays at £21,000, so each property's share of the total value determines its share of the bill.
 
-| Property           | Assessed site value | Annual site bill |
-| ------------------ | ------------------: | ---------------: |
+| Property           | Assessed site value | Annual land value tax |
+| ------------------ | ------------------: | --------------------: |
 | Home               |            £240,000 |           £5,600 |
 | Apartment building |            £360,000 |           £8,400 |
 | Empty plot         |            £300,000 |           £7,000 |
@@ -71,7 +71,7 @@ Keep the old rate of 1% instead. At a 2% required return, the same £15,000 supp
 
 Hold the budget fixed too. Each site's price must leave the buyer 2% after the tax. At an old combined rate of about 0.7386%, £15,000 divided by 2.7386% gives about £547,700 per site. Check the bill by adding the three site prices to £1.2 million of buildings and multiplying by 0.7386%. It comes to about £21,000. Against that alternative, shifting the same bill entirely onto sites reduces each price by about £147,700. This assumes unchanged building values.
 
-Compare [the four combinations of rent and return](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#when-does-a-lower-return-offset-the-charge) before attributing an observed price change to the tax.
+Compare [the four combinations of rent and return](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#when-does-a-lower-return-offset-the-tax) before attributing an observed price change to the tax.
 
 ## What does the same service cost after prices change?
 
@@ -102,7 +102,7 @@ Now update the assessment. Keep the 2% land rate, the £150,000 building value a
 
 These are alternative estimates for the same buyer. If the town resets the rate to keep total revenue constant, repeat the calculation for the whole tax base. [The size of any actual price response is disputed](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md).
 
-**The car park owner** pays £5,000 more a year. Parking is itself a use. Any building proposal must cover the parking income forgone. The owner pays the same site bill in either case, while the extra tax previously due on a building disappears.
+**The car park owner** pays £5,000 more a year. Parking is itself a use. Any building proposal must cover the parking income forgone. The owner pays the same land value tax in either case, while the extra tax previously due on a building disappears.
 
 All the receipts here replace an existing tax. Funding another tax cut or extra services requires a larger contribution, savings elsewhere or another source of funds. Work out who pays before adding benefits to any household's account.
 

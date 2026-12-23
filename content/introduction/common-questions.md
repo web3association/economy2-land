@@ -12,13 +12,13 @@ No. A land value tax can share income while the title stays with an owner. A com
 
 A floodplain may protect a whole street. A derelict factory might need costly clean-up. A site beside a future station may be more useful if a permanent building waits for the route decision. Compare feasible uses and the cost of waiting. Where [one owner can block access](../choosing-land-arrangements/when-one-owner-can-block-a-town.md), the power to refuse may matter more than the bill.
 
-## Which problem would a land tax solve first?
+## Which problem would a land value tax solve first?
 
 It can collect a share of location value for public use. If it replaces a charge on buildings it can also improve the reward for investment. Neither step guarantees a home within a family's budget. Start with [what prevents the move](../problems-with-current-land-arrangements/what-keeps-people-out-of-a-neighbourhood.md) and compare [the available arrangements](../choosing-a-reform/which-land-arrangements-fit.md).
 
 ## Would a tax make the owner of an empty plot build?
 
-An annual site bill payable either way can make the owner more willing to sell. It leaves the extra earnings from building unchanged if the bill stays the same. Removing a tax on the new building or [ending a surcharge once work begins](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) changes the comparison directly.
+An annual land value tax bill payable either way can make the owner more willing to sell. It leaves the extra earnings from building unchanged if the bill stays the same. Removing a tax on the new building or [ending a surcharge once work begins](../problems-with-current-land-arrangements/when-should-an-empty-site-cost-more.md) changes the comparison directly.
 
 ## Why keep a land value tax after paying for a station?
 
@@ -50,7 +50,7 @@ It can reduce the income the owner keeps and the price a newcomer has to pay. If
 
 ## Would most homeowners pay more or less?
 
-Suppose a town replaces a uniform tax on land and buildings with a uniform tax on land alone that raises the same total. Using the same assessments and before reliefs, a property's bill rises if land accounts for a greater share of its value than it does across the tax base as a whole. Vacant lots and modest homes on valuable plots can therefore pay more. Homes with a smaller share of their value in land can pay less. How many homeowners gain depends on local property values and the design of the reform. The [worked example](a-simple-worked-example.md) shows how the bills change.
+Suppose a town replaces a uniform tax on land and buildings with a uniform land value tax that raises the same total. Using the same assessments and before reliefs, a property's bill rises if land accounts for a greater share of its value than it does across the tax base as a whole. Vacant lots and modest homes on valuable plots can therefore pay more. Homes with a smaller share of their value in land can pay less. How many homeowners gain depends on local property values and the design of the reform. The [worked example](a-simple-worked-example.md) shows how the bills change.
 
 ## I bought with taxed earnings. Why should I pay again?
 
@@ -58,7 +58,7 @@ The effort and commitments involved in buying are real. Buying a claim to future
 
 ## Does it undermine secure ownership?
 
-A recurring charge need not transfer title or remove ordinary use rights. Payment and enforcement obligations still matter, particularly where income is low or assessments are wrong. See [secure possession](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md) and [appeals](../valuing-land/revaluation-assessment-quality-and-appeals.md).
+A land value tax need not transfer title or remove ordinary use rights. Payment and enforcement obligations still matter, particularly where income is low or assessments are wrong. See [secure possession](../land-and-ownership/ownership-secure-possession-and-public-responsibilities.md) and [appeals](../valuing-land/revaluation-assessment-quality-and-appeals.md).
 
 ## Will landlords pass it to tenants?
 
@@ -98,7 +98,7 @@ That is a stronger proposal than shifting part of the existing burden. It needs 
 
 ## What would count as failure?
 
-Stop enforcement if a resident could lose a home before an appeal is heard. Reconsider a tax shift if the same improvements keep appearing in site bills or a simpler change delivers the same benefit at lower cost. [Follow the original households](../choosing-a-reform/how-would-we-know-it-worked.md) as well as those still in town. A fall in reported hardship may mean people had to leave.
+Stop enforcement if a resident could lose a home before an appeal is heard. Reconsider a tax shift if the same improvements keep being taxed as land or a simpler change delivers the same benefit at lower cost. [Follow the original households](../choosing-a-reform/how-would-we-know-it-worked.md) as well as those still in town. A fall in reported hardship may mean people had to leave.
 
 ## As superintelligence makes design and building cheaper, who receives the saving on a new home?
 

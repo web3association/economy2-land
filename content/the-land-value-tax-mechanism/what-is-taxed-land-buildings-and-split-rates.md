@@ -1,12 +1,12 @@
 ---
 description: >-
-  How land-only, split-rate and combined property tax bases differ and how land
-  value taxation compares with transaction, vacancy and development charges.
+  How a land value tax, a split-rate tax and a combined property tax differ and
+  how a land value tax compares with transaction, vacancy and development charges.
 ---
 
 # What is taxed: land, buildings and split rates
 
-A land value tax (LVT) applies to the assessed value of a site, excluding buildings and other qualifying improvements. A small valuable location can attract a higher charge than a large low-value one.
+A land value tax applies to the assessed value of a site, excluding buildings and other qualifying improvements. A small valuable location can attract a higher bill than a large low-value one.
 
 ## Define what is being valued
 
@@ -48,6 +48,6 @@ Selling triggers the bill, so the tax rewards staying put. Suppose a site bought
 
 Taiwan taxes both annual value and gains. Its [land value increment tax](https://tytax.tycg.gov.tw/en/cp.aspx?n=4794) takes 20% to 40% of the increase after inflation when land is transferred, or 10% for qualifying owner-occupied homes. Inherited land is exempt. The tax can raise a large sum: it provided about 60% of local tax revenue in 1995. It was much weaker at sharing gains. [A 1998 study](https://www.lincolninst.edu/app/uploads/2024/04/144_lamtsui98.pdf#page=25) found that it had collected about a third of the assessed increase in Taipei and probably less than a fifth of the market increase, when the rates on paper were 40% to 60%. Gains between yearly assessments escaped it.
 
-Prefer an annual charge where the aim is to share the continuing value of exclusive use. A tax on gains can help where yearly valuations are not yet reliable, or collect deferred bills when a site is sold. If both apply, count them together. A buyer who expects a higher annual bill offers less, which shrinks the gain left to tax.
+Prefer a land value tax where the aim is to share the continuing value of exclusive use. A tax on gains can help where yearly valuations are not yet reliable, or collect deferred bills when a site is sold. If both apply, count them together. A buyer who expects a higher annual bill offers less, which shrinks the gain left to tax.
 
 A complete proposal also identifies who is liable, payment rules, relief and the taxes replaced. [Assessment](../valuing-land/identifying-owners-and-assessing-site-value.md) and [rates and revenue use](../policy-design-and-transition/setting-rates-replacing-taxes-and-using-revenue.md) explain those choices.

@@ -6,7 +6,7 @@ A station opens. A baker gains customers, the landlord can ask for more rent and
 
 Protect the people who live, work and invest in a place. Give others a fair chance to use the locations they depend on. Where exclusive use brings a lasting advantage, share its value with the wider community even after the works that helped create it have been paid for.
 
-A land value tax is a yearly charge on [what a site is worth without its buildings](land-and-ownership/land-improvements-and-site-rent.md). It can share that value across many privately held sites, and [several places already tax land](real-world-land-tax-systems/land-taxes-in-practice-at-a-glance.md). A public lease or a community trust can also decide who gets to use a particular site. The choice depends on which problem people face and which promises the community can keep.
+A land value tax is a yearly tax on [what a site is worth without its buildings](land-and-ownership/land-improvements-and-site-rent.md). It can share that value across many privately held sites, and [several places already tax land](real-world-land-tax-systems/land-taxes-in-practice-at-a-glance.md). A public lease or a community trust can also decide who gets to use a particular site. The choice depends on which problem people face and which promises the community can keep.
 
 ## Desired outcomes
 

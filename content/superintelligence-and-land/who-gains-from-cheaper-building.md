@@ -32,14 +32,14 @@ Elsewhere the direction can reverse. An office district loses tenants as firms n
 
 Use the two bids above. Suppose each reflects a permanent site rent, buyers want a 4% return and the town collects half the rent.
 
-| What happens to flat prices | Rise in the bid without a charge | Extra site rent each year | Extra receipts for the town each year |
+| What happens to flat prices | Rise in the bid without the tax | Extra site rent each year | Extra receipts for the town each year |
 | --- | ---: | ---: | ---: |
 | Permission stays at 20 flats and prices hold | £400,000 | £16,000 | £8,000 |
 | Other sites compete and each flat falls by £15,000 | £100,000 | £4,000 | £2,000 |
 
-The charge collects most when buyers of the flats gain least. Where competition passes the saving on, there is little extra rent to share and little need to share it. The town does not have to predict which will happen, provided it revalues the site.
+The tax collects most when buyers of the flats gain least. Where competition passes the saving on, there is little extra rent to share and little need to share it. The town does not have to predict which will happen, provided it revalues the site.
 
-The charge does not make the 20 flats cheaper. If the land could otherwise fetch £1.4 million, builders who expect to pay half the rent would offer £700,000 and the flats would still sell for £250,000. [Allowing or connecting more homes](../problems-with-current-land-arrangements/what-keeps-people-out-of-a-neighbourhood.md) lowers their price. [The receipts](../policy-design-and-transition/who-benefits-from-the-revenue.md) can reach people whose earnings fell, including those who never live by the station.
+The tax does not make the 20 flats cheaper. If the land could otherwise fetch £1.4 million, builders who expect to pay half the rent would offer £700,000 and the flats would still sell for £250,000. [Allowing or connecting more homes](../problems-with-current-land-arrangements/what-keeps-people-out-of-a-neighbourhood.md) lowers their price. [The receipts](../policy-design-and-transition/who-benefits-from-the-revenue.md) can reach people whose earnings fell, including those who never live by the station.
 
 ## Can the same household still buy?
 

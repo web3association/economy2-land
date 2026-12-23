@@ -53,7 +53,7 @@ Keep a portion of existing revenue or secure a wider contribution where a credib
 
 ## Can the choices work together?
 
-Take three plots beside the station. The town leases the first for the full annual site rent. A trust receives the second for less in exchange for keeping homes affordable. A private builder buys the third and pays a land value tax. The first plot has no further rent left for the town to claim. On the second it has given up income for a defined benefit. On the third the buyer's offer should reflect the recurring bill. Put each contribution in a single account.
+Take three plots beside the station. The town leases the first for the full annual site rent. A trust receives the second for less in exchange for keeping homes affordable. A private builder buys the third and pays a land value tax. The first plot has no further rent left for the town to claim. On the second it has given up income for a defined benefit. On the third the buyer's offer should reflect the tax. Put each contribution in a single account.
 
 If an additional station levy is necessary, show whether it reduces the lease bid, breaks the affordability promise or changes what the builder can build. One extra payment might be affordable separately and impossible alongside the others. If the council also controls access, who can hear a challenge to a refusal from which the council benefits?
 

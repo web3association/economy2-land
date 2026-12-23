@@ -45,7 +45,7 @@
 ## Valuing land
 
 * [Identifying owners and assessing site value](content/valuing-land/identifying-owners-and-assessing-site-value.md)
-* [When an improvement enters the site bill](content/valuing-land/when-an-improvement-enters-the-land-bill.md)
+* [When an improvement is taxed as land](content/valuing-land/when-an-improvement-enters-the-land-bill.md)
 * [Revaluation, assessment quality and appeals](content/valuing-land/revaluation-assessment-quality-and-appeals.md)
 
 ## Policy design and transition

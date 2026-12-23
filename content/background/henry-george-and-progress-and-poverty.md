@@ -30,7 +30,7 @@ The ethical principle and economic mechanism are developed in his [primary text]
 
 ## A movement with different experiments
 
-George's ideas inspired political campaigns and communities. The [UK Parliament's account of the 1909 People's Budget](https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseoflords/parliamentacts/collections/budget/) records land taxation among its proposals. It provides historical context for the politics of collecting land value, rather than a straightforward modern LVT outcome study.
+George's ideas inspired political campaigns and communities. The [UK Parliament's account of the 1909 People's Budget](https://www.parliament.uk/about/living-heritage/evolutionofparliament/houseoflords/parliamentacts/collections/budget/) records land taxation among its proposals. It provides historical context for the politics of collecting land value, rather than a straightforward modern study of the results of a land value tax.
 
 Fairhope began in 1894 as a community inspired by single-tax ideas. Its corporation retained land and leased it with charges linked to site value, excluding improvements. The [historical material held by the Henry George School](https://hgarchives.org/historical-collections-2/material-related-to-single-tax-colonies-1895-1986/) describes the arrangement. A landholding community operating inside a wider tax system differs from a general municipal tax reform.
 

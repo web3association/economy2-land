@@ -16,7 +16,7 @@ Gradual introduction spreads bill changes but also delays the full incentive cha
 
 ## Bills and asset values move differently
 
-Buyers can reflect a credible future tax change in today's offers, so phasing payments may not postpone price adjustment. An existing owner can face a change in wealth before the full annual charge is payable, while mortgage debt stays the same.
+Buyers can reflect a credible future tax change in today's offers, so phasing payments may not postpone price adjustment. An existing owner can face a change in wealth before the full annual bill is payable, while mortgage debt stays the same.
 
 Suppose a permanent increase of £1,000 a year is fully reflected in what buyers offer. With year-end payments and a 4% discount rate, its value today is £25,000. Now introduce the increase in annual steps of £200. In the first four years the buyer saves £800, £600, £400 and £200 compared with an immediate switch. From year five the bills match.
 
@@ -28,7 +28,7 @@ If the town wants to recognise reliance on the old rules, compare a temporary cr
 
 The [five-year deferral example](can-the-resident-stay-and-the-town-still-pay.md) follows the same £1,000 annual increase through borrowing, interest and a sale with too little equity. It distinguishes a delay in payment from a transfer to the household.
 
-If one tax rises before another falls, an eventual offset may not prevent an immediate affordability problem. People who recently paid a transaction duty may also face a new recurring charge, so decide explicitly whether temporary credits recognise that overlap.
+If one tax rises before another falls, an eventual offset may not prevent an immediate affordability problem. People who recently paid a transaction duty may also face a new land value tax, so decide explicitly whether temporary credits recognise that overlap.
 
 ## Compare the whole household change
 
@@ -58,7 +58,7 @@ A household may qualify for relief and miss the payment deadline while waiting f
 
 ## What happened to owners in Denmark?
 
-Losing a home to a higher bill is one of the strongest fears about land taxes. [A 2024 study of Denmark's earlier municipal reform](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md#who-owned-homes-afterwards) found that people who owned homes before the reform were just as likely to still own them in 2019 whether their land tax rose or fell. Retired owners could borrow on subsidised terms to pay it.
+Losing a home to a higher bill is one of the strongest fears about a land value tax. [A 2024 study of Denmark's earlier municipal reform](../the-land-value-tax-mechanism/denmark-conflicting-evidence-on-incidence-and-capitalisation.md#who-owned-homes-afterwards) found that people who owned homes before the reform were just as likely to still own them in 2019 whether their land tax rose or fell. Retired owners could borrow on subsidised terms to pay it.
 
 That supports offering deferral. It does not show that owners would stay without it or at much higher rates. The same study found fewer owners over 60 in areas with higher tax, which the authors attribute to older people choosing other areas when they moved.
 

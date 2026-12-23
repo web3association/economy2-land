@@ -4,7 +4,7 @@ description: "Follow one deferred bill through the household budget, the town ac
 
 # Can the resident stay and the town still pay?
 
-The [three-site town](../introduction/a-simple-worked-example.md) replaces a combined property tax with a tax on land. The owner of the house used to pay £6,000 a year and can still afford that much. The new bill is £7,000. The household plans to stay for at least five more years.
+The [three-site town](../introduction/a-simple-worked-example.md) replaces a combined property tax with a land value tax. The owner of the house used to pay £6,000 a year and can still afford that much. The new bill is £7,000. The household plans to stay for at least five more years.
 
 A deferral lets the family postpone payment. The town still has teachers, carers or contractors to pay this year. Who provides the missing £1,000, and on what terms?
 

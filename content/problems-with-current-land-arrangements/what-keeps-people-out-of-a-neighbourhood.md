@@ -22,7 +22,7 @@ Suppose the plot can support a small block. The figures below describe one hypot
 | Extra tax on the completed building | −£3,000 |
 | Amount left above the required return | −£1,000 |
 
-A recurring site bill of £7,000 due either way cancels out of this calculation. It matters to whether the owner can afford to keep the site, and to what a buyer will offer. It does not by itself turn a loss of £1,000 from building into a gain.
+A land value tax bill of £7,000 a year due either way cancels out of this calculation. It matters to whether the owner can afford to keep the site, and to what a buyer will offer. It does not by itself turn a loss of £1,000 from building into a gain.
 
 Remove the tax on the building and the project clears the required return by £2,000. Alternatively, another builder could share the connection and halve its cost. The project now clears the original return by £1,000 even with the building tax. If permission is refused, neither financial change produces a lawful block. If the land currently earns £4,000 as parking, include that lost income and even removing the full building tax is insufficient on its own.
 
@@ -50,7 +50,7 @@ In [Table 1](https://onlinelibrary.wiley.com/doi/full/10.1111/ecin.70075), Rotor
 
 If a suitable home stands empty because a family with a reliable income lacks a deposit, a guarantee may help immediately. If ten families can already pay and only one home is available, more credit may change which family wins and how much the seller receives.
 
-[Carozzi, Hilber and Yu](https://doi.org/10.1016/j.jue.2023.103611) examined different levels of support in Britain's Help to Buy scheme. They found higher prices without a detectable increase in construction in the more constrained Greater London comparison. Near the English and Welsh border they found a construction response without a noticeable price effect. Neither comparison measures the effect of a land tax. They suggest checking how suppliers can respond before attributing a housing shortage to inadequate demand.
+[Carozzi, Hilber and Yu](https://doi.org/10.1016/j.jue.2023.103611) examined different levels of support in Britain's Help to Buy scheme. They found higher prices without a detectable increase in construction in the more constrained Greater London comparison. Near the English and Welsh border they found a construction response without a noticeable price effect. Neither comparison measures the effect of a land value tax. They suggest checking how suppliers can respond before attributing a housing shortage to inadequate demand.
 
 ## Where should a town start?
 

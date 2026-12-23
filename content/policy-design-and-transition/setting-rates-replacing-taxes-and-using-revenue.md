@@ -10,7 +10,7 @@ A land value tax specifies what is taxed. To set a rate, decide what needs to be
 
 A revenue-neutral reform replaces a stated amount of existing revenue. It might remove a building tax, reduce transaction duties or replace part of a tax on earnings. Each replacement changes different incentives, so the proposal should name the taxes reduced, the authorities responsible and the period over which neutrality is measured.
 
-A new charge funding additional services or transfers is another option. Its assessment must include both the extra payments and their benefits.
+A new land value tax funding additional services or transfers is another option. Its assessment must include both the extra payments and their benefits.
 
 ## What if services are already funded?
 
@@ -32,7 +32,7 @@ Start with a simple calculation for one year.
 
 This formula suits a modest charge on sale value. Where the town intends to collect a large share of site rent, [set the rate on annual rent instead](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md#which-base-should-a-town-use). Report the share of rent collected in either case.
 
-Then account for exemptions, relief, collection losses and administration. If the assessment is a post-tax sale value, the charge can change the denominator, as the [rate definitions](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md) explain.
+Then account for exemptions, relief, collection losses and administration. If the assessment is a post-tax sale value, the tax can change the denominator, as the [rate definitions](../the-land-value-tax-mechanism/annual-rent-sale-value-and-tax-rates.md) explain.
 
 Suppose a tax due to be abolished brings in £21,000 and costs £400 a year to run. That leaves £20,600 for services. Its replacement costs £700. The town expects to collect 95% of the amount due after granting £500 of relief across the town. To preserve services it needs £21,300 in cash.
 

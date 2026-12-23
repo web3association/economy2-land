@@ -1,7 +1,7 @@
 ---
 description: >-
   A practical workflow for assembling parcel baselines, choosing modelling tools
-  and evaluating complete local land-tax shifts.
+  and evaluating complete local shifts to a land value tax.
 ---
 
 # Data, tools and implementation workflows
