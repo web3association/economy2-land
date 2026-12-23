@@ -27,10 +27,10 @@ jobs:
         with:
           python-version: '3.11'
       - name: Generate and check both sites
-        run: PYTHONPATH="$PWD/tools" python scripts/build.py build
+        run: python tools/build_sites.py build
       - uses: actions/upload-artifact@v4
         with:
-          name: land-sites
+          name: published-sites
           path: build/
           include-hidden-files: true
           if-no-files-found: error
@@ -42,12 +42,18 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-    concurrency: land-publishing
+    concurrency: topic-publishing
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: web3association/docs-tooling
+          ref: 38d87b304008695e8fb1809d93f70d0e14a20e2a
+          path: tools
+          persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
-          name: land-sites
+          name: published-sites
           path: build
       - name: Update both publishing branches together
-        run: bash scripts/publish.sh build
+        run: bash tools/publish.sh build
