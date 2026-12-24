@@ -6,19 +6,21 @@ description: >-
 
 # South Korea: assessing land at scale
 
-South Korea provides a practical example of a system that separately assesses land across many parcels. Its relevance is administrative: representative sites, common comparisons and professional review can make individual land assessments feasible at scale.
+South Korea uses a set of reference sites to assess land across many parcels. The same comparison can affect many bills, so a mistake on one reference site may require a wider correction.
 
 ## From reference sites to individual parcels
 
 The [Korea Association of Property Appraisers](https://www.kapanet.or.kr/eng/sub/appraisers-scope.html) describes a process in which appraisers assess representative parcels and the minister announces reference land prices. Local authorities then use those reference prices, comparison tables and parcel characteristics to calculate individual land prices.
 
-The system connects detailed professional work on selected sites with a consistent process for a much larger population of parcels. Review includes appraisers, interested parties and the relevant committees. These institutional responsibilities matter as much as the calculation method.
+The association describes [600,000 reference parcels in 2026](https://www.kapanet.or.kr/eng/sub/work-land-price.html). These are selected benchmarks. Appraisers, interested parties and committees take part in review. An error on a reference site could affect many other assessments at once.
+
+Suppose a benchmark has road access and an indicative price of 100 per square metre. A comparison table gives a nearby plot without that access 80% of the benchmark. For a 500 square metre plot, the estimate is 40,000. Recording the same access by mistake gives 50,000, an overestimate of 25%. These are illustrative numbers. The first question on appeal is whether the route exists and the holder can use it. If the comparison factor is also unreliable, correcting the record for a single plot leaves similar errors elsewhere.
 
 ## An accessible account of the method
 
 [Doucet's Korean case study](https://blog.landeconomics.org/p/how-to-value-land-korean-style) explains the representative-site approach and its practical organisation. It is useful for understanding how common valuation principles can be translated into a recurring national process.
 
-The transferable idea is not that every country should copy the same formula. It is that land valuation can combine reference evidence, systematic adjustments, data maintenance and an accountable review process.
+A town can combine reference evidence, systematic adjustments and individual review. Where a disputed reference value changes, identify every linked bill and check the replacement against evidence from independent sales or leases.
 
 ## What the example establishes
 
